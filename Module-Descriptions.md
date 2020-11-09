@@ -17,15 +17,27 @@ are passed to the `ArchitectureRules` singleton class. Additionally, the paths o
 
 ## `owlify-main`
 
-
+Contains an interface (`OwlifyComponent`) which serves as an uniform interface to parsers which convert input artifacts other than the architecture/mapping rules to OWL ontology files, e.g. the `famix-parser` or `maven-parser`. The abstract class `AbstractOwlifyComponent` implements frequently used methods of this interface and can be used as a super class of new parsers.
 
 ## `famix-parser`
 
-Responsible for parsing source code files and converting them to an OWL ontology. The parser ('FamixOntologyTransformer') implements `OwlifyComponent`.
+Responsible for parsing source code files and converting them to an OWL ontology. The parser is implemented in the class `FamixOntologyTransformer`(implements `owlifiy-main.core.OwlifyComponent`).
 
 The path of the project to analyse is given to the parser, which will go through the files found there. Files that have a suffix corresponding to a supported programming language (e.g. `*.java`) are processed by a `{language}TypeVisitor`and `{language}ParserDelegator`. The parser uses these classes to convert the language-specific code to the language-independent Famix meta-model. As of 2020-11-09, only Java is supported. 
 
 Finally, the results are stored in an OWL ontology file. Its name can be queried via 'FamixOntologyTransformer::getResultPath()' (`results.owl`as of 2020-11-09).
+
+## history-parser
+
+Converts a git history to an OWL ontology. The parser is implemented in the class `GitOntologyTransformer` (implements `owlifiy-main.core.OwlifyComponent`). The results is stored at the path returned by 'GitOntologyTransformer::getResultPath()' (`git_result.owl` as of 2020-11-09).
+
+TODO: inputs
+
+## maven-parser
+
+Converts a Maven `pom.xml` to an OWL ontology. The parser is implemented in the class `MavenPOMFileParser` (implements `owlifiy-main.core.OwlifyComponent`). The results is stored at the path returned by 'MavenPOMFileParser::getResultPath()' (`maven_output.owl` as of 2020-11-09).
+
+TODO: inputs
 
 ## `architecture-reasoning`
 
