@@ -31,13 +31,13 @@ Finally, the results are stored in an OWL ontology file. Its name can be queried
 
 Converts a git history to an OWL ontology. The parser is implemented in the class `GitOntologyTransformer` (implements `owlifiy-main.core.OwlifyComponent`). The results is stored at the path returned by 'GitOntologyTransformer::getResultPath()' (`git_result.owl` as of 2020-11-09).
 
-TODO: inputs
+The parser takes the path to the project as input. When the project is a git repository, it extracts the information about commits, branches, and tags. They are transformed to the output OWL ontology. 
 
 ## maven-parser
 
 Converts a Maven `pom.xml` to an OWL ontology. The parser is implemented in the class `MavenPOMFileParser` (implements `owlifiy-main.core.OwlifyComponent`). The results is stored at the path returned by 'MavenPOMFileParser::getResultPath()' (`maven_output.owl` as of 2020-11-09).
 
-TODO: inputs
+The parser takes the path to the project as input. If a Maven project file with the name `pom.xml` exists in the project directory, the file is parsed. The results are stored in the output ontology. Extracted information includes the project ID, the parent project (if it exists), dependencies, and Maven modules.
 
 ## `architecture-reasoning`
 
@@ -64,3 +64,4 @@ The remaining source files are auto-generated and are used by `CNL2OWLGenerator`
 ## `conformance-checking`
 
 Accesses the database and the `ArchitectureRule`s stored in the `ArchitectureRules` singleton class to perform conformance checking. The results are stored in the database by the module itself.
+
