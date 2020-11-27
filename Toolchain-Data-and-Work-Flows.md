@@ -2,7 +2,7 @@ This site describes the data and work flow of the ArchCNL toolchain on a high le
 
 The behavior is summarised in the following figure: 
 
-![data and work flow chart of the toolchain](https://github.com/Mari-Wie/ArchCNL/blob/feature/documentation/doc/images/archcnl-toolchain-flowchart.svg)
+![data and work flow chart of the toolchain](https://raw.githubusercontent.com/Mari-Wie/ArchCNL/master/doc/images/archcnl-toolchain-flowchart.svg)
 
 Firstly, the toolchain calls the `AsciiDocArc24Parser` and passes the path of the asciidoc file to it which contains architecture rules and architecture-to-code mapping rules (both written in the CNL). The parser converts them to OWL ontologies and stores them in temporary files.
 The architecture rules are also stored in the `ArchitectureRules` singleton class.
