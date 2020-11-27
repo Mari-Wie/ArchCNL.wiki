@@ -2,4 +2,4 @@ See the following figure for the dependencies between modules in this project. T
 
 The common package contains some data types that are used by multiple other packages. 
 
-![Dependencies between modules](https://github.com/Mari-Wie/ArchCNL/blob/feature/documentation/doc/images/archcnl-dependencies.svg)
+![Dependencies between modules](https://raw.githubusercontent.com/Mari-Wie/ArchCNL/master/doc/images/archcnl-dependencies.svg)
