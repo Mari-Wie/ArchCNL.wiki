@@ -63,5 +63,12 @@ The remaining source files are auto-generated and are used by `CNL2OWLGenerator`
 
 ## `conformance-checking`
 
-Accesses the database and the `ArchitectureRule`s stored in the `ArchitectureRules` singleton class to perform conformance checking. The results are stored in the database by the module itself.
+Responsible for storing architecture violations in the final ontology.
 
+## 'StardogConnector' 
+
+Encapsulates the Stardog database. Access is provided via the interfaces `StardogDatabaseAPI` (general functionality), `StardogConnectionAPI` (setting up/tearing down a connection to the DB), and `StardogICVAPI` (functionality concerning integrity constraint). 
+
+## `jena-api`
+
+Provides and interface for ontology related operations and axioms. Used by the `org.architecture.cnl` package.
