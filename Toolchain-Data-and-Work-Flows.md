@@ -1,10 +1,6 @@
-This site describes the data and work flow of the ArchCNL toolchain on a high level. The individual steps are triggered by `cnl-toolchain` module, while most steps themselves are implemented in the different other modules. The communication between these modules happens with temporary files - with a few exceptions which will most likely be changed in the near future (06/11/20) to comply with the general behavior.
-One such exception is that the parsed architecture rules are also stored by the `ArchitectureRules` Singleton class. These rules are then read during the conformance checking step.
-
-In general, the `StardogConnector` module is used by the `cnl-toolchain` module to store ontologies in the DB. A violation of this rule occurs in the "store results in stardog" step, where the `conformance-checking` module takes care of this.
+This site describes the data and work flow of the ArchCNL toolchain on a high level. The individual steps are triggered by `cnl-toolchain` module, while most steps themselves are implemented in the different other modules. The communication between these modules happens mostly via temporary files.
 
 The behavior is summarised in the following figure: 
-
 
 ![data and work flow chart of the toolchain](https://github.com/Mari-Wie/ArchCNL/blob/feature/documentation/doc/images/archcnl-toolchain-flowchart.svg)
 
@@ -15,6 +11,12 @@ Secondly, a `FamixOntologyParser` from the `famix-parser`module used by the tool
 
 Thirdly, the toolchain uses the module `architecture-mappings` to convert the temporary ontology files to a single ontology file (also in OWL format). This ontology combines the other ontologies and further information which can be inferred from the input ontologies.
 
-Fourthly, the temporary file written in the last step is stored in the data base. The toolchain uses the `StardogConnector` module for this.
+Fourthly, the temporary file written in the last step is stored in the data base. Additionally, the architecture rules are added as integrity constraints to the database, and its integrity is checked subsequently. The toolchain uses the `StardogConnector` module for these steps.
+The `ArchitectureRules` singleton class and temporary files serve as inputs.
 
-Finally, the module `conformance-checking` is used to perform the actual architecture conformance checking. It accesses the data base and the architecture rules stored in the `ArchitectureRules` singleton to identify architecture violations. The results are stored by the module itself in the database using the `StardogConnector` module. Note that this last step causes an unwanted dependency between the two modules, which harms the desired decoupling of modules.
+Fifthly, the module `conformance-checking` is used to add the results of this integrity check to the ontology. The constraint violations are stored in an instance of `ConstraintViolationResultSet` while the code ontology is received via a temporary file.
+
+Finally, the results are stored by the `StardogConnector` module in the database where they can be queried with other programmes.
+
+Note that the use of the `ArchitectureRules` and `ConstraintViolationResultSet` classes for passing results between modules pose exceptions
+to the general rule of using temporary files for passing results between modules. This harms the decoupling of modules, and may be changed in the future. Both classes (and their associated classes) are located in the `common` package.
