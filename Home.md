@@ -25,7 +25,7 @@ you have to install the latest 2.* version of both Xtext and Xtend via the Eclip
 
 This will create two subdirectories in the directory from which the JAR is executed: `logs` and `temp`. `logs` contains the log file of the run. `temp` contains interim results and may be deleted after the end of execution.
 
-Alternatively, ArchCNL can also be executed from  Eclipse by right-clicking on the file `CNLToolchain.jave` in the `cnl-toolchain` package and selecting `Run As... -> Java Application`. Note that the path to the checked project and its rule file are hard-coded into this class as of 2020-11-30 and must be adjusted manually.
+Alternatively, ArchCNL can also be executed from  Eclipse by right-clicking on the file `CNLToolchain.jave` in the `cnl-toolchain` package and selecting `Run As... -> Java Application`. The path of the project to analyse, the name of the rules file, and the address of the database server can be configured via the `config.properties` file in `cnl-toolchain/src/main/resources`.
 
 ## Troubleshooting
 
