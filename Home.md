@@ -10,7 +10,7 @@ The task is to stabilize and expand the prototype. The aim is to create a simple
 1. ArchCNL depends on the Xtext and Xtend Eclipse plugins. Thus, Eclipse should be used for development. If they are not already installed,
 you have to install the latest 2.* version of both Xtext and Xtend via the Eclipse marketplace (`Help->Eclipse Marketplace...`, search for `Xtend` and/or `Xtext`). 
 
-2. Follow the instructions (here)[https://github.com/Mari-Wie/ArchCNL/wiki/Installing-Stardog] to install a Stardog database server.
+2. Follow the instructions [here](https://github.com/Mari-Wie/ArchCNL/wiki/Installing-Stardog) to install a Stardog database server.
 
 3. Clone this repository onto your disk. Import the project into Eclipse. Make sure that `org.architecture.cnl.parent`, `org.architecture.cnl`, and `org.architecture.cnl.ide` are imported as their own projects by Eclipse (they should be visible as separate projects in the `Package Explorer` view). If this is not the case, you have to import them manually one by one.
 
