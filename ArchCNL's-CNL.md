@@ -1,4 +1,4 @@
-## Grammer in Backus-Naur Form (BNF)
+## Grammar in Backus-Naur Form (BNF)
 
 - `<rule> ::= <every-rule> | <only-can-rule> | <conditional-rule> | <negation-rule> | <facts>`
 - `<every-rule> ::= 'Every' <concept-expression> (<must-rule> | <can-only-rule> | <cardinality-rule> | <subconcept-rule>)`
