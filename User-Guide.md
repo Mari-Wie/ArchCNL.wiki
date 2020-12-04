@@ -27,7 +27,7 @@
 ArchCNL checks whether some project complies with specified architecture rules. It requires also architecture-to-code mapping rules. Rules of both types must (as of 2020-12-04) be specified in an asciidoc file (`*.adoc`). Architecture rules must be annotated with `[role="rule"]` and
 mapping rules with `[role="mapping"]`. Architecture rules must be written in the CNL while mapping rules must be written as SWRL rules.
 
-The BNF of the CNL is the following:
+The BNF (Backus-Naur form) of the CNL is the following:
 
 - `<rule> ::= <every-rule> | <only-can-rule> | <conditional-rule> | <negation-rule> | <facts>`
 - `<every-rule> ::= 'Every' <concept-expression> (<must-rule> | <can-only-rule> | <cardinality-rule> | <subconcept-rule>)`
