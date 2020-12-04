@@ -1,7 +1,14 @@
+This guide explains how to perform architecture conformance checking with ArchCNL.
+
 ## System Requirements
 
 - at least JRE 1.8 must be installed
 - a Stardog database instance must be available (see [here](https://github.com/Mari-Wie/ArchCNL/wiki/Installing-Stardog) for how to obtain one)
+- ArchCNL must be present as a JAR file (follow [these](https://github.com/Mari-Wie/ArchCNL/wiki/Building-ArchCNL) instructions for building one from source)
+
+## Performing Architecture Conformance Checking
+
+stub
 
 ## Execute the ArchCNL JAR
 
