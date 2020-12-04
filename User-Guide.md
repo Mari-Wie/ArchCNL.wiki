@@ -37,8 +37,10 @@ In natural language:
 
 In the CNL (must be located in the asciidoc rule file):
 
-`[role="rule"]`
-`Every Aggregate must residein a DomainRing.`
+```    
+[role="rule"]
+very Aggregate must residein a DomainRing.
+```
 
 ### Example of a Mapping Rule
 
@@ -48,5 +50,7 @@ In natural language:
 
 In the SWRL (must be located in the asciidoc rule file):
 
-`[role="mapping"]`
-`isAggregate: (?class rdf:type famix:FamixClass) (?class famix:hasName ?name) regex(?name, '(\\w||\\W)*\\.(\\w||\\W)*Aggregate') -> (?class rdf:type architecture:Aggregate)`
+```
+[role="mapping"]
+isAggregate: (?class rdf:type famix:FamixClass) (?class famix:hasName ?name) regex(?name, '(\\w||\\W)*\\.(\\w||\\W)*Aggregate') -> (?class rdf:type architecture:Aggregate)
+```
