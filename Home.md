@@ -8,4 +8,5 @@ The task is to stabilize and expand the prototype. The aim is to create a simple
 ## Getting Started
 
 [User Guide](https://github.com/Mari-Wie/ArchCNL/wiki/User-Guide)
+
 [Developer Guide](https://github.com/Mari-Wie/ArchCNL/wiki/Developer-Guide)
