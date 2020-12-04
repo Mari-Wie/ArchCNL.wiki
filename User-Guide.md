@@ -1,14 +1,18 @@
 This guide explains how to perform architecture conformance checking with ArchCNL.
 
+## Performing Architecture Conformance Checking
+
+ArchCNL's purpose is to check whether the source code of a project complies with some architecture rules. These rules must be stored in an asciidoc file (`*.adoc`) (as of 2020-12-04). Furthermore, ArchCNL requires rules that map architectural concepts to the code. These rules provide an so called *architecture-to-code mapping*. They must also be stored in the asciidoc file. How architecture and mapping rules can be written is explained [[below|User-Guide#writing-architectural-rules]]. 
+
+Once these rules have been specified, ArchCNL can be used to validate them. It stores any identified violations in a data base. How to launch ArchCNL and retrieve the results is explained [[below|User-Guide#execute-the-archcnl-jar]].
+
 ## System Requirements
+
+Make sure that your system satisfies the following requirements:
 
 - at least JRE 1.8 must be installed
 - a Stardog database instance must be available (see [here](https://github.com/Mari-Wie/ArchCNL/wiki/Installing-Stardog) for how to obtain one)
 - ArchCNL must be present as a JAR file (follow [these](https://github.com/Mari-Wie/ArchCNL/wiki/Building-ArchCNL) instructions for building one from source)
-
-## Performing Architecture Conformance Checking
-
-stub
 
 ## Execute the ArchCNL JAR
 
