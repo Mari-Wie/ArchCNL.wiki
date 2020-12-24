@@ -14,4 +14,5 @@
 9. Open the `pom.xml` of the `org.architecture.cnl` project. Add all dependencies marked by the comments (`log4j`, `owl-wrapper`, `google inject` as of 2020-12-24) from your backup.
 10. Right-click on the `org.architecture.cnl.parent` project and select `Maven -> Update Project` to fix the missing dependency errors.
 10. Copy the unit tests from your backup back into the project `org.architecture.cnl`.
+10. Copy the file `src/main/resources/log4j2.xml` from your backup back into the project `org.architecture.cnl`.
 11. Execute the tests of `org.architecture.cnl` and `conformancechecking-documentation` to verify that everything works as intended.
