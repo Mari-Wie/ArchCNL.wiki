@@ -11,7 +11,7 @@
 6. Replace the contents of the created class with the contents of your backup file.
 7. Replace the contents of `org.architecture.cnl.generator.ArchcnlGenerator.xtend` with the contents of your backup file.
 8. Open the `pom.xml` of the `org.architecture.cnl.parent` project. Add the `<parent>` section and all dependencies from your backup.
-9. Open the `pom.xml` of the `org.architecture.cnl` project. Add all dependencies marked by the comments (`log4j`, `owl-wrapper`, `google inject` as of 2020-12-24) from your backup.
+9. Open the `pom.xml` of the `org.architecture.cnl` project. Add all dependencies marked by the comments (`owl-wrapper`, `google inject` as of 2020-12-24) from your backup.
 10. Right-click on the `org.architecture.cnl.parent` project and select `Maven -> Update Project` to fix the missing dependency errors.
 10. Copy the unit tests from your backup back into the project `org.architecture.cnl`.
 10. Copy the file `src/main/resources/log4j2.xml` from your backup back into the project `org.architecture.cnl`.
