@@ -101,3 +101,7 @@ A further extension is that variables can be used in the OWL-tuples. Variables s
   [role="mapping"]
   useMapping: (?class rdf:type famix:FamixClass) (?class2 rdf:type famix:FamixClass) (?class famix:imports ?class2) -> (?class architecture:use ?class2)
   ```
+
+## Troubleshooting
+
+By default, the ArchCNL toolchain displays only limited information on the console. This reduces the "clutter" on the screen. If you need more information on some error you have encountered, more detailed information can be found in the log files. When you execute the JAR file from some directory, the log files will be placed in a subdirectory `logs` in the same location.
