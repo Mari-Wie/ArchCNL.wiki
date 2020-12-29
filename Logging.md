@@ -1,4 +1,4 @@
-ArchCNL uses Log4j for logging purposes. The parent `pom.xml` file includes the dependency to this library, therefore it has not to be included in each module's `pom.xml`. The `cnl-toolchain` module configures the logging globally via the `log4j2.xml` file located in `cnl-toolchain/src/main/resources`. By default, the log is written both to stdout and to a file. 
+ArchCNL uses Log4j for logging purposes. The parent `pom.xml` file includes the dependency to this library, therefore it has not to be included in each module's `pom.xml`. The `cnl-toolchain` module configures the logging globally via the `log4j2.xml` file located in `cnl-toolchain/src/main/resources`. By default, the log is written both to stdout and to a file. The console displays only the log level `INFO` and above, while the log files contain the logs from `DEBUG` level an above. These default configurations can be changed via the `log4j2.xml` file.
 
 When logging should be added to a new class `<your-class>`, the class must define a logger:
 ```
