@@ -1,3 +1,5 @@
+**Note** As of 2021-01-08, ArchCNL's grammar is defined by [this](https://github.com/Mari-Wie/ArchCNL/blob/master/org.architecture.cnl.parent/org.architecture.cnl/src/main/java/org/architecture/cnl/ArchCnl.xtext) Xtext file.
+
 ## Grammar in Backus-Naur Form (BNF)
 
 - `<rule> ::= <every-rule> | <only-can-rule> | <conditional-rule> | <negation-rule> | <facts>`
