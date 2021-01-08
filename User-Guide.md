@@ -27,11 +27,19 @@ Make sure that your system satisfies the following requirements:
 ## Available Command-Line Arguments
 
 **Note:** An up-to-date list and explanation of arguments can be retrieved by executing the ArchCNL JAR file with the `-h` options.  
-- `-c`, `--context=<context>`: Sets the OWL context which is used to store the code and architecture violation ontology. When this option is not set, it will be created from the database name.
-- `-d`, `--database=<database>`: Name of the database in which the results will be stored. When no database with the given name exists on the database server, a new one will be created. The default value is `MWTest_<timestamp>` where `<timestamp>` is the timestamp of database creation.
-- `-h`, `--help`: Displays a help message describing the arguments and exits. 
-- `-s`, `--server=<server>`: Sets the address of the Stardog database server to which ArchCNL will connect. The default is `http://localhost:5820`.
-- `-V`, `--version`: Displays the JAR file's version and exits. 
+```
+Usage: ArchCNL CLI [-hV] [-c=<context>] [-d=<database>] [-p=<password>]
+                   [-s=<server>] [-u=<username>] <project path> <rules file>
+      <project path>        The path to the project
+      <rules file>          The path to the rules, relative to the project path
+  -c, --context=<context>   Specifiy the context
+  -d, --database=<database> Specifiy the database name
+  -h, --help                Show this help message and exit.
+  -p, --password=<password> Specifiy the password for the database server
+  -s, --server=<server>     Specifiy the server
+  -u, --username=<username> Specifiy the username for the database server
+  -V, --version             Print version information and exit.
+``` 
 
 ## Writing Architectural Rules
 
