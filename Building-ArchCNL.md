@@ -19,14 +19,11 @@ you have to install the latest 2.* version of both Xtext and Xtend via the Eclip
 
 4. Before ArchCNL can be started, the Stardog instance must be started. To do so, start your Stardog Docker container.
 
-5. The previous step builds ArchCNL into a fat JAR, which contains all necessary dependencies. It can be found in the directory `cnl-toolchain/target` (`cnl-toolchain-<Version>.jar`). To execute it, open a terminal and type `java -jar <path-to-jar> <path-to-demo-project> <name-of-rule-file>` where
-    - `<path-to-jar>` is the path to the created JAR file.
-    - `<path-to-demo-project>` is the path to the root directory of the project for which architecture conformance checking should be performed. An example project can be downloaded [here](https://github.com/Mari-Wie/OnionArchitectureDemo).
-    - `<name-of-rule-file>` is the name of the file which contains the CNL architecture rules and the CNL architecture-to-code mapping. Its path must be the concatenation of `<path-to-demo-project>` and `<name-of-rule-file>`. Example: When the rule file is`./OnionArchitecture/Demo/architecture-documentation-onion.adoc, `<path-to-demo-project>` should be `./OnionArchitectureDemo/` and `<name-of-rule-file>` should be `architecture-documentation-onion.adoc`.
+5. The previous step builds ArchCNL into a fat JAR, which contains all necessary dependencies. It can be found in the directory `cnl-toolchain/target` (`cnl-toolchain-<Version>.jar`). To execute it, follow the instructions [here](https://github.com/Mari-Wie/ArchCNL/wiki/User-Guide#execute-the-archcnl-jar). 
 
 This will create two subdirectories in the directory from which the JAR is executed: `logs` and `temp`. `logs` contains the log file of the run. `temp` contains interim results and may be deleted after the end of execution.
 
-Alternatively, ArchCNL can also be executed from  Eclipse by right-clicking on the file `CNLToolchain.jave` in the `cnl-toolchain` package and selecting `Run As... -> Java Application`. The path of the project to analyse, the name of the rules file, and the address of the database server can be configured via the `config.properties` file in `cnl-toolchain/src/main/resources`.
+Alternatively, ArchCNL can also be executed from  Eclipse. Right-click on the file `CNLToolchainCLI.java` in the `cnl-toolchain` package and selecting `Run As... -> Run Configuration ...`. Select `Java Application` and switch to the `Arguments` tab. Enter the command line arguments (e.g. the database server to use, the path to the project, ...) there. After closing the dialog, you can start the programme with your arguments by right clicking on `CNLToolchainCLI.java` and selecting `Run As -> Java Application`.  
 
 ## Troubleshooting
 
