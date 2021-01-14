@@ -4,4 +4,4 @@
 
 [Developer Guide](https://github.com/Mari-Wie/ArchCNL/wiki/Developer-Guide)
 
-% [[_TOC_]]
+__TOC__
