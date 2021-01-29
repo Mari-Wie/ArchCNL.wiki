@@ -15,7 +15,7 @@ The identified architecture rules are returned as a list of `ArchitectureRule`s 
 
 5. The architecture rules are added as integrity constraints to the database. The rules are passed as a list of `ArchitectureRule`s from the `common` module. Then, the database's integrity is checked. Each integrity violation corresponds to an architecture violation. The toolchain uses the `StardogConnector` module for this and the last step.
 
-6. The module `conformance-checking` is used to add the results of this integrity check to the ontology. The constraint violations are stored in an instance of `ConstraintViolationResultSet` while the code ontology is received via a temporary file.
+6. The module `conformance-checking` is used to add the results of this integrity check to the ontology. The checked rules and there violations (if present) are stored in a list of `CheckedRule`s while the code ontology is received via a temporary file.
 
 7. The results are stored by the `StardogConnector` module in the database where they can be queried with other programmes.
 
