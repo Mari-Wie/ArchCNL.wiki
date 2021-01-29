@@ -6,6 +6,14 @@ ArchCNL's purpose is to check whether the source code of a project complies with
 
 Once these rules have been specified, ArchCNL can be used to validate them. It stores any identified violations in a data base. How to launch ArchCNL and retrieve the results is explained [[below|User-Guide#execute-the-archcnl-jar]].
 
+## Overview
+
+This figure is taken from [1].
+
+![ArchCNL Overview](https://github.com/Mari-Wie/ArchCNL/blob/master/doc/images/archcnl-paper-figure1.png)
+
+[1]: Sandra Schroeder and Matthias Riebisch. ”An Ontology-Based Approach for Documenting and Validating Architecture Rules“. In: _Proceedings of the 12th European Conference on Software Architecture: Companion Proceedings_. ECSA ’18. Madrid, Spain: Association for Computing Machinery, 2018.
+
 ## System Requirements
 
 Make sure that your system satisfies the following requirements:
