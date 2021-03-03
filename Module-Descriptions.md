@@ -1,10 +1,10 @@
-## `cnl-toolchain`
+## `toolchain`
 
 ArchCNL uses a "plugin" architecture. This module is the "main" module, which contains the `main()` method. The class `CNLToolchain` uses/calls all "plugin" modules and coordinates them in order to perform architecture conformance checking. See [Toolchain Data and Work Flows](https://github.com/Mari-Wie/ArchCNL/wiki/Toolchain-Data-and-Work-Flows) for a high level description of its behavior.
 
-The class `CNLToolchainCLI` defines a command line interface (CLI) which is used by the JAR. It allows the user to specify the parameters, for instance the location of the project to analyse. When ArchCNL is started from Eclipse, these parameters must be defined in the resource file `(cnl-toolchain/src/main/resources/)config.properties`. The class `CNLToolchainProperties` is responisble for loading the parameters from this file. 
+The class `CNLToolchainCLI` defines a command line interface (CLI) which is used by the JAR. It allows the user to specify the parameters, for instance the location of the project to analyse. When ArchCNL is started from Eclipse, these parameters must be defined in the run configuration (`Run As ... -> Run Configurations`). The class `CNLToolchainProperties` is responsible for loading the parameters from this file. 
 
-## `conformancechecking-documentation` 
+## `architecture-description-parser` 
 
 Parses the asciidoc file containing the architecture rules and the architecture-to-code mapping. Asciidoc meta tags are used to indicate the rule type:
 
@@ -18,27 +18,27 @@ The module `org.architecture.cnl` is used for the translation from the CNL to OW
 For each architecture rule, an `ArchitectureRule` object is created, which stores the path of the OWL file describing the rule. These objects
 are passed to the `ArchitectureRules` singleton class. Additionally, the paths of all created OWL files can be queried via `AsciiDocArc42Parser::getOntologyPaths()` (`architecture{id}.owl` as of 2020-11-09).  
 
-## `owlify-main`
+## `owlify`
 
-Contains an interface (`OwlifyComponent`) which serves as an uniform interface to parsers which convert input artifacts other than the architecture/mapping rules to OWL ontology files, e.g. the `famix-parser` or `maven-parser`. The abstract class `AbstractOwlifyComponent` implements frequently used methods of this interface and can be used as a super class of new parsers.
+Contains an interface (`OwlifyComponent`) which serves as an uniform interface to parsers (`owlify-something`) which convert input artifacts other than the architecture/mapping rules to OWL ontology files, e.g. the `famix-parser` or `maven-parser`. The abstract class `AbstractOwlifyComponent` implements frequently used methods of this interface and can be used as a super class of new parsers.
 
-## `famix-parser`
+## `owlify-famix`
 
-Responsible for parsing source code files and converting them to an OWL ontology. The parser is implemented in the class `FamixOntologyTransformer`(implements `owlifiy-main.core.OwlifyComponent`).
+Responsible for parsing source code files and converting them to an OWL ontology. The parser is implemented in the class `FamixOntologyTransformer`(implements `OwlifyComponent` from `owlify`).
 
 The path of the project to analyse is given to the parser, which will go through the files found there. Files that have a suffix corresponding to a supported programming language (e.g. `*.java`) are processed by a `{language}TypeVisitor`and `{language}ParserDelegator`. The parser uses these classes to convert the language-specific code to the language-independent Famix meta-model. As of 2020-11-09, only Java is supported. 
 
 Finally, the results are stored in an OWL ontology file. Its name can be queried via 'FamixOntologyTransformer::getResultPath()' (`results.owl`as of 2020-11-09).
 
-## history-parser
+## owlify-git
 
-Converts a git history to an OWL ontology. The parser is implemented in the class `GitOntologyTransformer` (implements `owlifiy-main.core.OwlifyComponent`). The results is stored at the path returned by 'GitOntologyTransformer::getResultPath()' (`git_result.owl` as of 2020-11-09).
+Converts a git history to an OWL ontology. The parser is implemented in the class `GitOntologyTransformer` (implements `OwlifyComponent` from `owlify`). The results is stored at the path returned by 'GitOntologyTransformer::getResultPath()' (`git_result.owl` as of 2020-11-09).
 
 The parser takes the path to the project as input. When the project is a git repository, it extracts the information about commits, branches, and tags. They are transformed to the output OWL ontology. 
 
-## maven-parser
+## owlify-maven
 
-Converts a Maven `pom.xml` to an OWL ontology. The parser is implemented in the class `MavenPOMFileParser` (implements `owlifiy-main.core.OwlifyComponent`). The results is stored at the path returned by 'MavenPOMFileParser::getResultPath()' (`maven_output.owl` as of 2020-11-09).
+Converts a Maven `pom.xml` to an OWL ontology. The parser is implemented in the class `MavenPOMFileParser` (implements `OwlifyComponent` from `owlify`). The results is stored at the path returned by 'MavenPOMFileParser::getResultPath()' (`maven_output.owl` as of 2020-11-09).
 
 The parser takes the path to the project as input. If a Maven project file with the name `pom.xml` exists in the project directory, the file is parsed. The results are stored in the output ontology. Extracted information includes the project ID, the parent project (if it exists), dependencies, and Maven modules.
 
@@ -65,10 +65,10 @@ The translation process itself can be invoked via the class `CNL2OWLGenerator`.
 
 Responsible for storing architecture violations in the final ontology. It takes descriptions of architecture violations and the (mapped) code model, and combines them to a new ontology. Invoke this module via the interface `IConformanceCheck`.
 
-## 'StardogConnector' 
+## 'stardog-wrapper' 
 
 Encapsulates the Stardog database. Access is provided via the interfaces `StardogDatabaseAPI` (general functionality such as establishing a connection, reading and writing data, etc. ) and `StardogICVAPI` (functionality concerning integrity constraint). 
 
-## `jena-api`
+## `owl-creator`
 
-Provides an interface for creating OWL ontology. In essence, it is just a pretty "dumb" wrapper of the library `org.semanticweb.owl`. Used by the `org.architecture.cnl` package.
+Provides an interface for creating OWL ontology. In essence, it is just a "dumb" wrapper of the library `org.semanticweb.owl`. Used by the `org.architecture.cnl` package.
