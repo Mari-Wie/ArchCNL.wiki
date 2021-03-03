@@ -12,3 +12,4 @@
 - [Logging](https://github.com/Mari-Wie/ArchCNL/wiki/Logging)
 - [Rebuilding the Xtext Grammar](https://github.com/Mari-Wie/ArchCNL/wiki/Rebuilding-the-Xtext-Grammar)
 - [Writing new Parsers](https://github.com/Mari-Wie/ArchCNL/wiki/Writing-New-Parsers)
+- [W3 OWL Reference](https://www.w3.org/TR/owl-ref/)
