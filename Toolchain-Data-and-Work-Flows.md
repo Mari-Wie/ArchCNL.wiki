@@ -7,9 +7,9 @@ The behavior is summarised in the following figure:
 1. The toolchain calls the `AsciiDocArc24Parser` and passes the path of the asciidoc file to it which contains architecture rules and architecture-to-code mapping rules (both written in the CNL). The parser converts them to OWL ontologies and stores them in temporary files.
 The identified architecture rules are returned as a list of `ArchitectureRule`s (a class from the `common` package).
 
-2. The `FamixOntologyParser` from the `owlify-famix`module is used by the toolchain to convert the Java source code files of the analysed project to another OWL ontology, which is also written to a temporary file. In theory, other project-related artifacts such as the Maven `pom.xml`or the git history could be incorporated into this ontology. However, the current implementation does not these approaches. Nevertheless, the modules `owlify-maven` and `owlify-git` offer implementations of such parsers.
+2. The `FamixOntologyParser` from the `owlify-famix`module is used by the toolchain to convert the Java source code files of the analysed project to another OWL ontology, which is also written to a temporary file. In theory, other project-related artifacts such as the Maven `pom.xml`or the git history could be incorporated into this ontology. However, the current implementation does not these approaches. Nevertheless, the modules `owlify-maven` and `owlify-git` offer (untested, so probably not working out of the box) implementations of such parsers.
 
-3. The toolchain uses the module `architecture-mappings` to convert the temporary ontology files to a single ontology file (also in OWL format). This ontology combines the other ontologies and includes further information which can be inferred from the input ontologies.
+3. The toolchain uses the module `architecture-reasoning` to convert the temporary ontology files to a single ontology file (also in OWL format). This ontology combines the other ontologies and includes further information which can be inferred from the input ontologies.
 
 4. The ontology created in the last step is stored in the data base. 
 
