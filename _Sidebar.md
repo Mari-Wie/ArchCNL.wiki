@@ -9,6 +9,7 @@
 - [Data and Work Flow](https://github.com/Mari-Wie/ArchCNL/wiki/Toolchain-Data-and-Work-Flows)
 - [Module Dependencies](https://github.com/Mari-Wie/ArchCNL/wiki/Dependencies-between-Modules)
 - [Module Descriptions](https://github.com/Mari-Wie/ArchCNL/wiki/Module-Descriptions)
+- [Coding Convention](https://github.com/Mari-Wie/ArchCNL/wiki/Coding-Conventions)
 - [Logging](https://github.com/Mari-Wie/ArchCNL/wiki/Logging)
 - [Rebuilding the Xtext Grammar](https://github.com/Mari-Wie/ArchCNL/wiki/Rebuilding-the-Xtext-Grammar)
 - [Writing new Parsers](https://github.com/Mari-Wie/ArchCNL/wiki/Writing-New-Parsers)
