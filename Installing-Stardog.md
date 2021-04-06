@@ -17,7 +17,7 @@ This will display all running containers. Identify your Stardog container and re
 # stopping the container
 docker stop <your-container-name>
 # (re)-starting
-# docker start <your-container-name>
+docker start <your-container-name>
 ```
 
 If you need more information, view the [Stardog documentation](https://docs.stardog.com/get-started/install-stardog/).
