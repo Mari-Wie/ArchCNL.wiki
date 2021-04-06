@@ -5,3 +5,6 @@ https://www.docker.com/products/docker-desktop
 
 
 https://docs.stardog.com/get-started/install-stardog/
+
+
+https://docs.stardog.com/studio/browser-based-studio
