@@ -32,6 +32,16 @@ Make sure that your system satisfies the following requirements:
    - `<options>` are zero or more of the available arguments, see below.
 3. ArchCNL stores any identified architecture violations in the Stardog database. For instance, Stardog Studio can be used to query them. Some example queries (written in SPARQL) are contained in the directory `SPARQL-Queries` of this repository.
 
+## Testing your Installation
+
+An example project is provided [here](https://github.com/Mari-Wie/OnionArchitectureDemo). After cloning the project, execute ArchCNL:
+
+```bash
+java -jar <name-of-the-jar> <options> <path-to-the-example-project> architecture-documentation-onion.adoc
+```
+
+The rule file (`architecture-documentation-onion.adoc`) defines two architecture rules, both are violated by the implementation. ArchCNL should detect both violations. Use Stardog Studio to explore the resulting ontology in the database. Further information on these violations is found there.
+
 ## Available Command-Line Arguments
 
 **Note:** An up-to-date list and explanation of arguments can be retrieved by executing the ArchCNL JAR file with the `-h` options.  
