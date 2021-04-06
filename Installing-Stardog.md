@@ -1,10 +1,27 @@
-ArchCNL uses a Stardog database. The easiest way to deploy one is by using a Docker container. Thus, install Docker if you have not already installed it. Stardog requires a license. Students can acquire an academic license at the Stardog website. To do so, the university e-mail address (Xsurname@informatik... for UHH informatics students) must be used for registration. Follow the website's instructions for Docker, obtain a license, and install a Stardog instance.
+ArchCNL stores its results (code and architecture model as well as architecture violations) in a Stardog database. The easiest way to deploy one is by deploying a Docker container. The database can be browsed with Stardog Studio.
 
+## Deploying a Stardog Docker Container
 
-https://www.docker.com/products/docker-desktop
+1. If you have not installed docker already, download [Docker for desktop](https://www.docker.com/products/docker-desktop). Make sure that you select the version matching your operating system. Execute the installer and follow the instructions.
+2. Visit the [Stardog website](https://www.stardog.com/get-started/) and select *Docker*. Use the displayed commands to download and start a Stardog docker container.
+3. Stardog requires a license. Students can acquire an academic license by registering with their university e-mail address (Xsurname@informatik... or name.surname@studium... for UHH informatics students). Follow the Stardog website's instructions for obtaining the license.
+4. When the container is running, type the following into a terminal:
+ 
+```bash
+docker ps
+```
 
+This will display all running containers. Identify your Stardog container and remember its name. You can stop and (re)-start it with
 
-https://docs.stardog.com/get-started/install-stardog/
+```bash
+# stopping the container
+docker stop <your-container-name>
+# (re)-starting
+# docker start <your-container-name>
+```
 
+If you need more information, view the [Stardog documentation](https://docs.stardog.com/get-started/install-stardog/).
 
-https://docs.stardog.com/studio/browser-based-studio
+## Stardog Studio
+
+Stardog Studio allows to explore the Stardog database and to execute SPARQL queries (example queries are provided in the repository). It is browser-based. Its usage is documented [here](https://docs.stardog.com/studio/browser-based-studio). 
