@@ -2,4 +2,6 @@ ArchCNL uses a Stardog database. The easiest way to deploy one is by using a Doc
 
 
 https://www.docker.com/products/docker-desktop
+
+
 https://docs.stardog.com/get-started/install-stardog/
