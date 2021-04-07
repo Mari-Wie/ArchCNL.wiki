@@ -44,9 +44,10 @@ The rule file (`architecture-documentation-onion.adoc`) defines two architecture
 
 ## Available Command-Line Arguments
 
-**Note:** An up-to-date list and explanation of arguments can be retrieved by executing the ArchCNL JAR file with the `-h` options.  
-```
-Usage: ArchCNL CLI [-hV] [-c=<context>] [-d=<database>] [-p=<password>]
+**Note:** An up-to-date list and explanation of arguments can be retrieved by executing the ArchCNL JAR file with the `-h` options.
+
+```bash
+Usage: ArchCNL CLI [-hvV] [-c=<context>] [-d=<database>] [-p=<password>]
                    [-s=<server>] [-u=<username>] <project path> <rules file>
       <project path>        The path to the project
       <rules file>          The path to the rules, relative to the project path
@@ -56,8 +57,9 @@ Usage: ArchCNL CLI [-hV] [-c=<context>] [-d=<database>] [-p=<password>]
   -p, --password=<password> Specifiy the password for the database server
   -s, --server=<server>     Specifiy the server
   -u, --username=<username> Specifiy the username for the database server
+  -v, --verbose             Set the log level to ALL and output all log messages
   -V, --version             Print version information and exit.
-``` 
+```
 
 ## Writing Architectural Rules
 
@@ -130,4 +132,8 @@ A further extension is that variables can be used in the OWL-tuples. Variables s
 
 ## Troubleshooting
 
-By default, the ArchCNL toolchain displays only limited information on the console. This reduces the "clutter" on the screen. If you need more information on some error you have encountered, more detailed information can be found in the log files. When you execute the JAR file from some directory, the log files will be placed in a subdirectory `logs` in the same location.
+By default, the ArchCNL toolchain displays only limited information on the console. This reduces the "clutter" on the screen.
+
+If you need more information on some error you have encountered, more detailed information can be found in the log files. When you execute the JAR file from some directory, the log files will be placed in a subdirectory `logs` in the same location.
+
+Alternatively, the verbose flag `-v` can be used to output all logging information to the console
