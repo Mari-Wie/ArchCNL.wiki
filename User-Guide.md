@@ -1,8 +1,6 @@
-This guide explains how to perform architecture conformance checking with ArchCNL.
+# Performing Architecture Conformance Checking with ArchCNL
 
-## Performing Architecture Conformance Checking
-
-ArchCNL's purpose is to check whether the source code of a project complies with some architecture rules. These rules must be stored in an asciidoc file (`*.adoc`) (as of 2020-12-04). Furthermore, ArchCNL requires rules that map architectural concepts to the code. These rules provide an so called *architecture-to-code mapping*. They must also be stored in the asciidoc file. How architecture and mapping rules can be written is explained [[below|User-Guide#writing-architectural-rules]]. 
+ArchCNL's purpose is to check whether the source code of a project complies with some architecture rules. These rules must be stored in an asciidoc file (`*.adoc`) (as of 2020-12-04). Furthermore, ArchCNL requires rules that map architectural concepts to the code. These rules provide an so called _architecture-to-code mapping_. They must also be stored in the asciidoc file. How architecture and mapping rules can be written is explained [[below|User-Guide#writing-architectural-rules]].
 
 Once these rules have been specified, ArchCNL can be used to validate them. It stores any identified violations in a data base. How to launch ArchCNL and retrieve the results is explained [[below|User-Guide#execute-the-archcnl-jar]].
 
@@ -24,7 +22,7 @@ Make sure that your system satisfies the following requirements:
 
 ## Execute the ArchCNL JAR
 
-1. Open a terminal and switch to the directory in which the ArchCNL JAR is stored. 
+1. Open a terminal and switch to the directory in which the ArchCNL JAR is stored.
 2. Type `java -jar <name-of-the-jar> <options> <project-path> <rules-file>` where
    - `<name-of-the-jar>` is the name of the ArchCNL JAR file,
    - `<project-path>` is the path to the project for which architecture conformance checking should be performed,
@@ -63,17 +61,17 @@ Usage: ArchCNL CLI [-hvV] [-c=<context>] [-d=<database>] [-p=<password>]
 
 ## Writing Architectural Rules
 
-ArchCNL checks whether some project complies with specified architecture rules. These rules define valid relations between architectural entities and concepts. How these relations and entities/concepts can be mapped to the source code is defined by a separate set of rules, the  architecture-to-code mapping. Both architecture and mapping rules must (as of 2020-12-04) be specified in an asciidoc file (`*.adoc`). Architecture rules must be annotated with `[role="rule"]` and
+ArchCNL checks whether some project complies with specified architecture rules. These rules define valid relations between architectural entities and concepts. How these relations and entities/concepts can be mapped to the source code is defined by a separate set of rules, the architecture-to-code mapping. Both architecture and mapping rules must (as of 2020-12-04) be specified in an asciidoc file (`*.adoc`). Architecture rules must be annotated with `[role="rule"]` and
 mapping rules with `[role="mapping"]`.
 
 Architecture rules must be written in ArchCNL's CNL (constrained natural language).
 The syntax of the CNL is defined [here](https://github.com/Mari-Wie/ArchCNL/wiki/ArchCNL's-CNL).
 
-The mapping rules are logical predicates. They state under which conditions some code artifact is one of your architectural concepts, and under which conditions some artifacts have some of your relations. 
+The mapping rules are logical predicates. They state under which conditions some code artifact is one of your architectural concepts, and under which conditions some artifacts have some of your relations.
 They must be written as SWRL rules.
-When you have some concept  or relation named `X` in your architecture rules, its name in the SWRL rule must be `architecture:X`. Note that relations must start with a lowercase letter, while concepts have to start with an uppercase letter. In general, the syntax is as follows
+When you have some concept or relation named `X` in your architecture rules, its name in the SWRL rule must be `architecture:X`. Note that relations must start with a lowercase letter, while concepts have to start with an uppercase letter. In general, the syntax is as follows
 
-```
+```Text
 <rule-name>: <condition-1> <condition-2> <...> <condition-n> -> <conclusion>
 ```
 
@@ -84,48 +82,50 @@ A further extension is that variables can be used in the OWL-tuples. Variables s
 ### Example of Architecture Rules
 
 - In natural language:
-  
+
   "Every aggregate must reside in a domain ring."
-  
+
   In the CNL (must be located in the asciidoc rule file):
-  
-  ```    
+
+  ```Text
   [role="rule"]
   Every Aggregate must residein a DomainRing.
   ```
+
 - In natural language:
-  
+
   "The second layer cannot use the first layer."
-  
+
   In the CNL:
-  
-  ```    
+
+  ```Text
   [role="rule"]
   No LayerTwo can use LayerOne.
-  ```    
+  ```
 
 ### Example of Mapping Rules
 
 - In natural language:
-  
+
   "Aggregates are classes with a name that ends in `Aggregate`."
-  
+
   In SWRL (must be located in the asciidoc rule file):
-  
-  ```
+
+  ```Text
   [role="mapping"]
   isAggregate: (?class rdf:type famix:FamixClass) (?class famix:hasName ?name) regex(?name, '(\\w||\\W)*\\.(\\w||\\W)*Aggregate') -> (?class rdf:type architecture:Aggregate)
   ```
+
 - In natural language:
-  
+
   "A class uses another class when it has an attribute with the second class as its type or when it imports the other class."
-  
+
   In SWRL:
-  
-  ```
+
+  ```Text
   [role="mapping"]
   useMapping: (?class rdf:type famix:FamixClass) (?class2 rdf:type famix:FamixClass) (?f rdf:type famix:Attribute) (?class famix:definesAttribute ?f) (?f famix:hasDeclaredType ?class2) -> (?class architecture:use ?class2)
-  
+
   [role="mapping"]
   useMapping: (?class rdf:type famix:FamixClass) (?class2 rdf:type famix:FamixClass) (?class famix:imports ?class2) -> (?class architecture:use ?class2)
   ```
