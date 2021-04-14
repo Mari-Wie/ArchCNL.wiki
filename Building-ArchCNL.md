@@ -1,5 +1,6 @@
 Follow these steps to build the ArchCNL JAR file:
 
+1. ArchCNL requires Java 11. If you have not already installed JDK 11 (or higher), do so before you continue.
 1. ArchCNL depends on the Xtext and Xtend Eclipse plugins. Thus, Eclipse should be used for development. Xtext and Xtend are already installed when you use Eclipse DSL. If you use another Eclipse version,
 you have to install the latest 2.* version of both Xtext and Xtend via the Eclipse marketplace (`Help->Eclipse Marketplace...`, search for `Xtend` and/or `Xtext`). 
 
@@ -12,8 +13,6 @@ you have to install the latest 2.* version of both Xtext and Xtend via the Eclip
    ```
 
    Make sure that `org.architecture.cnl.parent` and `org.architecture.cnl` are imported as their own projects by   Eclipse (they should be visible as separate projects in the `Package Explorer` view). If this is not the case, you have to import them manually one by one.
-
-4. Run "GenerateArchCnl.mwe2" from ``org.architecture.cnl`` as "MWE2 Workflow" to generate the Xtext and Xtend files.
 
 4. ArchCNL uses Maven for dependency management and build configuration. You can build ArchCNL by executing `mvn clean package` in a terminal from the project's root directoy (you must install Maven for this approach), or by right-clicking on the `archcnl` project in the Eclipse `Project Explorer`, then selecting `Run As...->Maven build...`, and finally typing `clean package` into the `Goals` field (does not require that Maven is installed locally, as recent Eclipse versions come with Maven out of the box). Make sure that you have an internet connection as Maven will download the dependencies automatically.
 
