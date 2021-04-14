@@ -4,6 +4,15 @@ ArchCNL's purpose is to check whether the source code of a project complies with
 
 Once these rules have been specified, ArchCNL can be used to validate them. It stores any identified violations in a data base. How to launch ArchCNL and retrieve the results is explained [[below|User-Guide#execute-the-archcnl-jar]].
 
+## Contents of this Page
+
+- [Overview](#overview)
+- [Execute the ArchCNL JAR](#execute-the-archcnl-jar)
+- [Testing your Installation](#Testing-your-Installation)
+- [Command-Line Arguments](#Command-Line-Arguments)
+- [Writing Architectural Rules](#Writing-Architectural-Rules)
+- [Troubleshooting](#Troubleshooting)
+
 ## Overview
 
 This figure is taken from [1].
@@ -40,7 +49,7 @@ java -jar <name-of-the-jar> <options> <path-to-the-example-project> architecture
 
 The rule file (`architecture-documentation-onion.adoc`) defines two architecture rules, both are violated by the implementation. ArchCNL should detect both violations. Use Stardog Studio to explore the resulting ontology in the database. Further information on these violations is found there.
 
-## Available Command-Line Arguments
+## Command-Line Arguments
 
 **Note:** An up-to-date list and explanation of arguments can be retrieved by executing the ArchCNL JAR file with the `-h` options.
 
