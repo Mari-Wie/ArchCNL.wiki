@@ -24,6 +24,10 @@ This will create two subdirectories in the directory from which the JAR is execu
 
 Alternatively, ArchCNL can also be executed from  Eclipse. Right-click on the file `CNLToolchainCLI.java` in the `toolchain` package and selecting `Run As... -> Run Configuration ...`. Select `Java Application`, click "New configuration' - Button and switch to the `Arguments` tab. Enter the command line arguments (e.g. the database server to use, the path to the project, ...) there. After closing the dialog, you can start the programme with your arguments by right clicking on `CNLToolchainCLI.java` and selecting `Run As -> Java Application`.  
 
+## Testing your Application
+
+You can test your application following the steps provided [here](https://github.com/Mari-Wie/ArchCNL/wiki/User-Guide#testing-your-installation).
+
 ## Troubleshooting
 
 - `UnboundClasspathContainer` is thrown: Change the JRE to Java SE 1.8 (as of 2020-11-30) in the Eclipse `Build path->Libraries` dialogue. 
