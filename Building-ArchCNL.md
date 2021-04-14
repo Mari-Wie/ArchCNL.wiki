@@ -22,7 +22,7 @@ you have to install the latest 2.* version of both Xtext and Xtend via the Eclip
 
 This will create two subdirectories in the directory from which the JAR is executed: `logs` and `temp`. `logs` contains the log file of the run. `temp` contains interim results and may be deleted after the end of execution.
 
-Alternatively, ArchCNL can also be executed from  Eclipse. Right-click on the file `CNLToolchainCLI.java` in the `toolchain` package and selecting `Run As... -> Run Configuration ...`. Select `Java Application` and switch to the `Arguments` tab. Enter the command line arguments (e.g. the database server to use, the path to the project, ...) there. After closing the dialog, you can start the programme with your arguments by right clicking on `CNLToolchainCLI.java` and selecting `Run As -> Java Application`.  
+Alternatively, ArchCNL can also be executed from  Eclipse. Right-click on the file `CNLToolchainCLI.java` in the `toolchain` package and selecting `Run As... -> Run Configuration ...`. Select `Java Application`, click "New configuration' - Button and switch to the `Arguments` tab. Enter the command line arguments (e.g. the database server to use, the path to the project, ...) there. After closing the dialog, you can start the programme with your arguments by right clicking on `CNLToolchainCLI.java` and selecting `Run As -> Java Application`.  
 
 ## Troubleshooting
 
