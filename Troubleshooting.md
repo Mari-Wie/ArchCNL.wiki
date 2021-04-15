@@ -1,0 +1,1 @@
+The logs of the last execution of the programm can be found in <ArchCNL-root>\toolchain\logs
