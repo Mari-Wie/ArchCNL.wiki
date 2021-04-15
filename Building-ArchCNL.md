@@ -18,7 +18,7 @@ you have to install the latest 2.* version of both Xtext and Xtend via the Eclip
 
 4. Before ArchCNL can be started, the Stardog instance must be started. To do so, start your Stardog Docker container.
 
-5. The previous step builds ArchCNL into a fat JAR, which contains all necessary dependencies. It can be found in the directory `cnl-toolchain/target` (`cnl-toolchain-<Version>.jar`). To execute it, follow the instructions [here](https://github.com/Mari-Wie/ArchCNL/wiki/User-Guide#execute-the-archcnl-jar). 
+5. The previous step builds ArchCNL into a fat JAR, which contains all necessary dependencies. It can be found in the directory `toolchain/target` (`toolchain-<Version>.jar`). To execute it, follow the instructions [here](https://github.com/Mari-Wie/ArchCNL/wiki/User-Guide#execute-the-archcnl-jar). 
 
 This will create two subdirectories in the directory from which the JAR is executed: `logs` and `temp`. `logs` contains the log file of the run. `temp` contains interim results and may be deleted after the end of execution.
 
