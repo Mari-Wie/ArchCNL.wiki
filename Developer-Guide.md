@@ -7,3 +7,4 @@ This guide introduces ArchCNL from a developer's perspective. ArchCNL is suppose
 - [How to develop new input parsers](https://github.com/Mari-Wie/ArchCNL/wiki/Writing-New-Parsers).
 - [Rebuilding the CNL translator module `org.architecture.cnl`](https://github.com/Mari-Wie/ArchCNL/wiki/Rebuilding-the-Xtext-Grammar).
 - [Logging conventions](https://github.com/Mari-Wie/ArchCNL/wiki/Logging).
+- [Troubleshooting](https://github.com/Mari-Wie/ArchCNL/wiki/Troubleshooting)
