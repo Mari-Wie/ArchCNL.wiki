@@ -3,7 +3,7 @@ ArchCNL stores its results (code and architecture model as well as architecture 
 ## Deploying a Stardog Docker Container
 
 1. If you have not installed docker already, download [Docker for desktop](https://www.docker.com/products/docker-desktop). Make sure that you select the version matching your operating system. Execute the installer and follow the instructions.
-2. Visit the [Stardog website](https://www.stardog.com/get-started/) and select *Docker*. Use the displayed commands to download and start a Stardog docker container.
+2. Visit the [Stardog website](https://www.stardog.com/get-started/) and select *Docker*. Use the displayed commands to download and start a Stardog docker container. More detailed information on 
 3. Stardog requires a license. Students can acquire an academic license by registering with their university e-mail address (Xsurname@informatik... or name.surname@studium... for UHH informatics students). Follow the Stardog website's instructions for obtaining the license.
 4. When the container is running, type the following into a terminal:
  
@@ -21,6 +21,10 @@ docker start <your-container-name>
 ```
 
 If you need more information, view the [Stardog documentation](https://docs.stardog.com/get-started/install-stardog/).
+
+## Common Issues
+
+- Stardog license: When you start the stardog container (`docker -it -p ...`), special handling of the `-v <path>:/var/opt/stardog` part. `<path>` must be the path your license file. On Linux, this path must begin with `~`. On Windows, the path must be an absolute path. 
 
 ## Stardog Studio
 
