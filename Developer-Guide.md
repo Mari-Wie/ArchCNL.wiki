@@ -10,10 +10,12 @@ To get started, read these pages:
 
 General information which helps all contributors is found on these pages:
 
-- [Logging conventions](https://github.com/Mari-Wie/ArchCNL/wiki/Logging).
+- [Coding convention](https://github.com/Mari-Wie/ArchCNL/wiki/Coding-Conventions)
+- [Logging convention](https://github.com/Mari-Wie/ArchCNL/wiki/Logging).
 - [Debugging Tipps and Best Practices](https://github.com/Mari-Wie/ArchCNL/wiki/Debugging-Tipps-and-Best-Practices)
 
 More detailed information on different topics is provided here:
 
+- [OWL reference at W3](https://www.w3.org/TR/owl-ref/)
 - [How to develop new input parsers](https://github.com/Mari-Wie/ArchCNL/wiki/Writing-New-Parsers).
 - [Rebuilding the CNL translator module `org.architecture.cnl`](https://github.com/Mari-Wie/ArchCNL/wiki/Rebuilding-the-Xtext-Grammar).
