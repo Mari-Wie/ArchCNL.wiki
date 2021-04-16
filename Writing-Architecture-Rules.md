@@ -65,3 +65,4 @@ A further extension is that variables can be used in the OWL-tuples. Variables s
 
   [role="mapping"]
   useMapping: (?class rdf:type famix:FamixClass) (?class2 rdf:type famix:FamixClass) (?class famix:imports ?class2) -> (?class architecture:use ?class2)
+```
