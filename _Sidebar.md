@@ -3,6 +3,7 @@
 [User Guide](https://github.com/Mari-Wie/ArchCNL/wiki/User-Guide)
 - [Installing Stardog](https://github.com/Mari-Wie/ArchCNL/wiki/Installing-Stardog)
 - [CNL Reference](https://github.com/Mari-Wie/ArchCNL/wiki/ArchCNL's-CNL)
+- [Conformance Check Ontology](https://github.com/Mari-Wie/ArchCNL/wiki/Conformance-Check-Ontology)
 
 [Developer Guide](https://github.com/Mari-Wie/ArchCNL/wiki/Developer-Guide)
 - [Building ArchCNL](https://github.com/Mari-Wie/ArchCNL/wiki/Building-ArchCNL)
