@@ -65,4 +65,44 @@ A further extension is that variables can be used in the OWL-tuples. Variables s
 
   [role="mapping"]
   useMapping: (?class rdf:type famix:FamixClass) (?class2 rdf:type famix:FamixClass) (?class famix:imports ?class2) -> (?class architecture:use ?class2)
-```
+  ```
+
+### Pitfalls
+
+- Being too specific in mapping rules
+
+  A mapping Rule, which declares relationships between two classes should not be too specific.
+
+  For example, a "store" mapping is defined to check if an entity is only stored through repository classes.
+  A simple mapping for that could be:
+
+  ```Text
+  [role="mapping"]
+  storeMapping: (?class rdf:type architecture:Repository) (?class2 rdf:type architecture:StoredEntity) (?class famix:imports ?class2) -> (?class architecture:store ?class2)
+  ```
+
+  The problem here is the `class2` Variable. By only including the entities of the type StoredEntity, there can not be a violation, even if a non-entity is stored (e.g. imported in the repository here).
+
+  The correct way would be
+
+  ```Text
+  [role="mapping"]
+  storeMapping: (?class rdf:type architecture:Repository) (?class2 rdf:type famix:FamixClass) (?class famix:imports ?class2) -> (?class architecture:store ?class2)
+  ```
+
+  to check for all class entities.
+
+- Checking outside the boundaries of the project code
+
+  Only the source code inside the project is analyzed. This means, that one can not do any mappings through the usage of libraries.
+
+  For example, all classes extending a base class "A" should have one `rdf:type`. But A is never extended directly, instead:
+
+   ```Text
+  A -|-> B -|-> C --> Y
+          \
+            --> X
+  ```
+
+  The code in the project consists of X and Y, A, B and C are library classes. The project boundaries are display as `|`.
+  It could be checked, if Y extends C and if X extends B, but it is not possible to check if Y extends B (through C) or if X and Y both extend A.
