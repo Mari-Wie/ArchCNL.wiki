@@ -1,0 +1,7 @@
+Sandra Schröder, Georg Buchgeher: Formalizing Architectural Rules with Ontologies – An Industrial Evaluation. 26th Asia-Pacific Software Engineering Conference (APSEC 2019). Putrajaya, 02–05 December 2019. [DOI Link](https://doi.org/10.1109/APSEC48747.2019.00017)
+
+Sandra Schröder, Matthias Riebisch: An Ontology-Based Approach for Documenting and Validating Architecture Rules. The 5th Workshop on Software Architecture Erosion and Architectural Consistency (SAEroCon) co-located with the 12th European Conference on Software Architecture (ECSA 2018) in Madrid, Spain, Sep 25, 2018. [Paper PDF](https://www.inf.uni-hamburg.de/en/inst/ab/swk/research/publications/pdf/2018-schroeder-saerocon.pdf)
+
+Sandra Schröder and Matthias Riebisch: Architecture Conformance Checking with Description Logics. In: Companion Proc. 11th European Conference on Software Architecture (ECSA 2017) in Canterbury, UK, September 11-15, 2017. ACM 2017, pp 166-172. [Paper PDF](https://www.inf.uni-hamburg.de/en/inst/ab/swk/research/publications/pdf/2017-schroder-saerocon.pdf)
+
+Sandra Schröder, Matthias Riebisch, Mohamed Soliman: Architecture Enforcement Concerns and Activities - An Expert Study. In Proc. 10th European Conference on Software Architecture - ECSA 2016, 28 November - 2 December, 2016, Copenhagen, Denmark. Springer, LNCS 9839, pp. 247-262, 2016. [Paper PDF](https://www.inf.uni-hamburg.de/en/inst/ab/swk/research/publications/pdf/2017-schroder-saerocon.pdf)
