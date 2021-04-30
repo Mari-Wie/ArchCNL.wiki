@@ -18,4 +18,4 @@
 - [Troubleshooting](https://github.com/Mari-Wie/ArchCNL/wiki/Troubleshooting)
 - [Debugging Tipps and Best Practices](https://github.com/Mari-Wie/ArchCNL/wiki/Debugging-Tipps-and-Best-Practices)
 
-[Scientific Publications] (https://github.com/Mari-Wie/ArchCNL/wiki/Scientific-Publications)
+[Scientific Publications](https://github.com/Mari-Wie/ArchCNL/wiki/Scientific-Publications)
