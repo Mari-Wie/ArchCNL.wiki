@@ -17,3 +17,5 @@
 - [W3 OWL Reference](https://www.w3.org/TR/owl-ref/)
 - [Troubleshooting](https://github.com/Mari-Wie/ArchCNL/wiki/Troubleshooting)
 - [Debugging Tipps and Best Practices](https://github.com/Mari-Wie/ArchCNL/wiki/Debugging-Tipps-and-Best-Practices)
+
+[Scientific Publications] (https://github.com/Mari-Wie/ArchCNL/wiki/Scientific-Publications)
