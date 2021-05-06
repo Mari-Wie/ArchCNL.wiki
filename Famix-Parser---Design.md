@@ -87,5 +87,7 @@ A second (but smaller) problem is the naming. When the code model diverges even 
 
 Adopt the core of the FAMIX model, then extend it as needed. Usability is considered a key requirement. Thus, the code model should be close to the modeled language.
 
+More knowledge on the problem will be gained when new parsers are written. Therefore, delaying the decision may be benefical.
+
 ### References and some useful links:
 - https://pavel-krivanek.github.io/famix/: Brief description of the shortcomings of FAMIX and a short introduction to Famix.
