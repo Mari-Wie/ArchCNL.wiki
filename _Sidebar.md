@@ -18,5 +18,6 @@
 - [W3 OWL Reference](https://www.w3.org/TR/owl-ref/)
 - [Troubleshooting](https://github.com/Mari-Wie/ArchCNL/wiki/Troubleshooting)
 - [Debugging Tipps and Best Practices](https://github.com/Mari-Wie/ArchCNL/wiki/Debugging-Tipps-and-Best-Practices)
+- [Notes on the Java Parser](https://github.com/Mari-Wie/ArchCNL/wiki/Notes-on-the-Java-Parser)
 
 [Scientific Publications](https://github.com/Mari-Wie/ArchCNL/wiki/Scientific-Publications)
