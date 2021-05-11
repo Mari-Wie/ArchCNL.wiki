@@ -1,13 +1,15 @@
-# DISCLAIMER: This documents the design of a future version of ArchCNL. The following does not apply to the current version!
-
 # Overview
 
-One of ArchCNL's main tasks is to transform a software project into an OWL ontology. The famix meta-model is used for this purpose. This model is mostly language independent. Thus, the transformation can be split into two phases:
+One of ArchCNL's main tasks is to transform a software project into an OWL ontology. The famix meta-model serves as a foundation for this code model. However, there are some extensions and small modifications. 
 
-1. Visiting  the source files and modelling their contents in the famix model.
+The code model is mostly language independent. Thus, the transformation can be split into two phases:
+
+1. Visiting  the source files and modelling their contents in the "famix" model.
 2. Transforming the model into an OWL ontology.
 
 Only the first phase is depends on the programming language of the source files. Thus, the second step is implemented in its own module (`owlify-famix`). It provides classes for the relevant famix model elements (in the `codemodel` package). Parsers for a specific language are supposed to model analyzed project with these classes. The classes form an aggregate and provide `modeling` methods. Simply call the `model` method on the aggregate's root to obtain the corresponding ontology.
+
+The first step must be implemented by a language-specific parser. These parses should use the `owlify-famix` module for the OWL transformation (code reuse, SRP).
 
 # Design Decisions (`owlify-famix`)
 
@@ -24,7 +26,7 @@ It has been attempted to reach these goals with an "aggregate" structure of clas
 
 ## TODO: UML CLASS DIAGRAM OF THE CODE MODEL CLASSES
 
-Each class contains the data relevant for the ontology, e.g. the modeled components name. Moreover, they provide a "model" method, which takes a `FamixOntology` as a parameter (some classes require one or two other parameters, e.g. the parent component's name). This method is responsible for transforming the associated model element in the ontology. "Model" methods of child elements are called recursively. For instance, the "model" method of a `Modifier` will only create OWL statements describing a particular modifier (e.g. `private` or `static` in Java) while the "model" method of a `SourceFile` will add OWL statements describing the entire file with all types, namespaces, imports, methods, etc.
+Each class contains the data relevant for the ontology, e.g. the modeled components name. Moreover, they provide a "model" method, which takes a `FamixOntology` as a parameter (some classes require one or two other parameters, e.g. the parent component's name). This method is responsible for transforming the associated model element in the ontology. "Model" methods of child elements are called recursively. For instance, the "model" method of a `Modifier` will only create OWL statements describing a particular modifier while the "model" method of a `SourceFile` will add OWL statements describing the entire file with all types, namespaces, imports, methods, etc.
 
 This creates a rather clear assignment of responsibilities and separates the transformation of each famix model element into OWL. Additionally, the OWL library is hidden to the clients. Complying with the SRP also benefits unit testability and modifiability.
 Testability is further improved by separating the modeling and OWL-transformation phases, as each phase can be tested on its own.
@@ -42,7 +44,9 @@ The transformation of the model element aggregate to an OWL ontology consists of
 
 ## `FamixOntology`
 
-The class `FamixOntology` is rather a "dumb" data holder. It consists of four elements and provided access to them via getters. They have been "summarized" in `FamixOntology` because they frequently appear together in the "model" methods' parameter lists. 
+The class `FamixOntology` is used to create and store the OWL code model. It provides methods for retrieving the properties and creating individuals for the ontology classes defined in the "base" ontology (`famix.owl`). These properties and ontology classes can be accessed via enumerations nested into `FamixOntology`. The names of these enumerations' members match the corresponding URIs in the base ontology (minus the prefix). The enumerations provided methods to get the URI as a string, to generate a new name for an individual, etc. (see javadoc). Thus, created individuals are named consistently and the set of available ontology classes/properties is limited to the enumerations members.
+
+`FamixOntology` itself consists of four elements and provided access to them via getters. They have been "summarized" in `FamixOntology` because they frequently appear together in the "model" methods' parameter lists. 
 
 1. Code model: The Jena API model/ontology in which the code elements are described. The different "model" methods work directly on this model. The alternative (hiding the ontology in its own class which provides modeling methods for each element) has been used by a past implementation and was disregarded. It resulted in a large and complex ontology class with rather unclear dependencies between the different methods. While some methods were independent from each other (e.g. modeling an annotation declaration and an import statement) other methods were heavily interconnected (e.g. modifiers and annotation instances are used by field, method and class declarations).
 2. "Main model": This is a "legacy" from the initial implementation. This model provides the OWL class`SoftwareArtifactFile`. It is unclear (as of 2021-05-06), why this has been kept its own ontology and was not integrated into the famix ontology. Only the `SourceFile`s are modeled in this ontology.
@@ -83,7 +87,7 @@ To summarize, both the "vanilla" Famix and FAMIX models are not really suited fo
 
 A second (but smaller) problem is the naming. When the code model diverges even more from the famix model, the `owlify-famix` module and its classes should be renamed.
 
-### Proposed Solution
+### Current Solution
 
 Adopt the core of the FAMIX model, then extend it as needed. Usability is considered a key requirement. Thus, the code model should be close to the modeled language.
 
