@@ -35,8 +35,8 @@ Make sure that your system satisfies the following requirements:
 1. Open a terminal and switch to the directory in which the ArchCNL JAR is stored.
 2. Type `java -jar <name-of-the-jar> <options> <project-path> <rules-file>` where
    - `<name-of-the-jar>` is the name of the ArchCNL JAR file,
-   - `<project-path>` is the path to the project for which architecture conformance checking should be performed,
-   - `<rules-file>` is the name of the AsciiDoc-file which contains the architecture rules and architecture-to-code mapping rules (see below), its path should be the concatenation of `<project-path>` and `<rules-file>`,
+   - `<project-path>` is the path to the project's Java source code directory for which architecture conformance checking should be performed,
+   - `<rules-file>` is the path to the AsciiDoc-file which contains the architecture rules and architecture-to-code mapping rules (see below),
    - `<options>` are zero or more of the available arguments, see below.
 3. ArchCNL stores any identified architecture violations in the Stardog database. For instance, Stardog Studio can be used to query them. Some example queries (written in SPARQL) are contained in the directory `SPARQL-Queries` of this repository.
 
@@ -45,7 +45,7 @@ Make sure that your system satisfies the following requirements:
 An example project is provided [here](https://github.com/Mari-Wie/OnionArchitectureDemo). After cloning the project, execute ArchCNL:
 
 ```bash
-java -jar <name-of-the-jar> <options> <path-to-the-example-project> architecture-documentation-onion.adoc
+java -jar <name-of-the-jar> <options> <path-to-the-example-project>/src <path-to-the-example-project>/architecture-documentation-onion.adoc
 ```
 
 The rule file (`architecture-documentation-onion.adoc`) defines two architecture rules, both are violated by the implementation. ArchCNL should detect both violations. Use Stardog Studio to explore the resulting ontology in the database. Further information on these violations is found there.
@@ -57,8 +57,8 @@ The rule file (`architecture-documentation-onion.adoc`) defines two architecture
 ```bash
 Usage: ArchCNL CLI [-hvV] [-c=<context>] [-d=<database>] [-p=<password>]
                    [-s=<server>] [-u=<username>] <project path> <rules file>
-      <project path>        The path to the project
-      <rules file>          The path to the rules, relative to the project path
+      <project path>        The path to the project's Java source directory (usually some kind of "src")
+      <rules file>          The path to the rules file
   -c, --context=<context>   Specifiy the context
   -d, --database=<database> Specifiy the database name
   -h, --help                Show this help message and exit.
