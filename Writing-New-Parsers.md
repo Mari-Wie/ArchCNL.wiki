@@ -32,10 +32,37 @@ The transformation into an OWL ontology requires that only the ontology classes 
 Define an `Ontology` class. Create three nested enumerations. One for the defined ontology classes, one for the datatype properties, and one for the object properties. Add the "names" (URI without the namespace, e.g. `http://org.archcnl.something#MyClass` -> `MyClass`) as members to these enumerations. Define the namespace/prefix as a constant `NAMESPACE` in the `Ontology` class. Add `getUri()` methods to the enumerations:
 
 ```java
-public String getUri() {
-  return NAMESPACE + name();
+public class Ontology {
+  private static final NAMESPACE = "http://org.archcnl.something#";
+
+  public Enum Classes {
+    MyClass,
+    MyOtherClass;
+
+    public String getUri() {
+      return NAMESPACE + name();
+    }
+  }
+
+  public Enum DatatypeProperties {
+    Prop1,
+    Prop2;
+
+    public String getUri() {
+      return NAMESPACE + name();
+    }
+  }
+
+  public Enum ObjectProperties {
+    Prop3,
+    Prop4;
+
+    public String getUri() {
+      return NAMESPACE + name();
+    }
+  }
 }
-```  
+``` 
 Add further methods as needed (e.g. for creating individual names). 
 
 ## Advantages
