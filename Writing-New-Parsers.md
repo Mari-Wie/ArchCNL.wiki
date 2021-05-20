@@ -12,9 +12,9 @@ Parsers for new artifacts and programming languages should comply to the followi
 - (Only when this is not source parser) Store any OWL-ontologies that are read by your parser (e.g. because they define some OWL classes or relations) in this directory: `<your-module>/src/main/resources/ontologies/`. It should be named `<something>.owl`.
 - Make sure that your parser complies with the [logging conventions](https://github.com/Mari-Wie/ArchCNL/wiki/Logging).
 
-# Parsers for Programming Languages
+# Parsers for Object Oriented Programming Languages
 
-The module `owlify-famix` is a reusable module which provides a code model and its transformation into an OWL ontology. For compatibility reasons, all source parsers should use this module. `owlify-famix` provides some classes in its `codemodel` subpackage which should be populated by your parser. The created objects are aggregated hierarchically. In the end, you create a single `Project` object for the analyzed project (all of its parts written in the language parsed by your parser). Then, invoke the `modelIn(FamixOntology)` method on this
+The module `owlify-famix` is a reusable module which provides an (object oriented) code model and its transformation into an OWL ontology. For compatibility reasons, all source parsers (of object oriented languages) should use this module. `owlify-famix` provides some classes in its `codemodel` subpackage which should be populated by your parser. The created objects are aggregated hierarchically. In the end, you create a single `Project` object for the analyzed project (all of its parts written in the language parsed by your parser). Then, invoke the `modelIn(FamixOntology)` method on this
 `Project` and call the `finalize()` method on the `FamixOntology` to transform the whole aggregate into OWL. The resulting Jena API model should be returned from the `OwlifyComponent.transform()` method. 
 
 Further details on `owlify-famix` and its usage can be found on [this page](https://github.com/Mari-Wie/ArchCNL/wiki/Famix-Parser---Design) and in the javadoc comments in the code. The `java-parser` (as well as its unit tests) can also be used as an example and as further reference.
