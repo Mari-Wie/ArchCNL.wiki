@@ -11,6 +11,7 @@ Parsers for new artifacts and programming languages should comply to the followi
 - Your parser class must implement the `OwlifyComponent` interface from the `owlify` package.
 - (Only when this is not source parser) Store any OWL-ontologies that are read by your parser (e.g. because they define some OWL classes or relations) in this directory: `<your-module>/src/main/resources/ontologies/`. It should be named `<something>.owl`.
 - Make sure that your parser complies with the [logging conventions](https://github.com/Mari-Wie/ArchCNL/wiki/Logging).
+- Each file parsed by your parser must be represented by a `main:SoftwareAritfactFile` individual which `hasPath` the respective file path. All information extracted from a file should be linked in some way (i.e. using multiple "hops" via other properties is allowed). See [here](https://github.com/Mari-Wie/ArchCNL/wiki/Code-Model-Ontology#main-ontology) and the `owlify` module for further information. 
 
 # Parsers for Object Oriented Programming Languages
 
