@@ -16,6 +16,8 @@
 
 # Architecture Decision Records (ADRs)
 
+# General Architecture
+
 | Name | Overall Architecture |
 |:--|:--| 
 | Problem | Switching ArchCNL's components (on/off/switching the implementation) should be easy. For instance, architecture rules may be extracted from a Wiki or other input parsers may be used/added.  |
@@ -46,15 +48,7 @@
 | Related Decisions | Overall Architecture |
 | Related Requirements | Performance, testability |
 
-| Name | ICV |
-|:--|:--| 
-| Problem | ArchCNL uses OWL _integrity constraint validation_ (ICV) to check whether the architecture rules are violated. If they are, further information on the violations must be extracted, this is called _proving_ the violation (e.g. which class/method/... violates which rule).
-| Decision | (for the time being): continue using Stardog |
-| Alternatives | **Stardog**: an ontology DB, ICV and proving are supported, drawback: DB I/O (uploading the ontology, downloading the results), installability (Stardog must be installed to run ArchCNL); **Apache Jena**: Jena offers  "validation" ([link](https://jena.apache.org/documentation/inference/#validation)) but it is currently unclear whether this satisfied our needs; advantage: no DB would be needed; **Own implementation**: how to implement ICV on usual OWL reasoners such as Apache Jena is explained in a paper (Tao, J., Sirin, E., Bao, J. and McGuinness, D., 2010, July. Integrity constraints in OWL. In Proceedings of the AAAI Conference on Artificial Intelligence (Vol. 24, No. 1).), a small prototype implementation was successful, advantage: no DB required, disadvantage: effort for development and maintenance  |
-| Arguments | Stardog offers a free version which is suitable for our needs. Replacing Stardog has no priority at the moment. |
-| Risks | Dependence on Stardog. |
-| Related Decisions | - |
-| Related Requirements | maintainability, performance, installability |
+## Ontologies
 
 | Name | Code Model/Ontology |
 |:--|:--| 
@@ -66,5 +60,17 @@
 | Related Decisions | (Reusable Components) |
 | Related Requirements | Usability/learnability (of mapping rules and ArchCNL's output), maintainability (of parsers and the used models + ontologies) |
 
+
+## Architecture Violations
+
+| Name | ICV |
+|:--|:--| 
+| Problem | ArchCNL uses OWL _integrity constraint validation_ (ICV) to check whether the architecture rules are violated. If they are, further information on the violations must be extracted, this is called _proving_ the violation (e.g. which class/method/... violates which rule).
+| Decision | (for the time being): continue using Stardog |
+| Alternatives | **Stardog**: an ontology DB, ICV and proving are supported, drawback: DB I/O (uploading the ontology, downloading the results), installability (Stardog must be installed to run ArchCNL); **Apache Jena**: Jena offers  "validation" ([link](https://jena.apache.org/documentation/inference/#validation)) but it is currently unclear whether this satisfied our needs; advantage: no DB would be needed; **Own implementation**: how to implement ICV on usual OWL reasoners such as Apache Jena is explained in a paper (Tao, J., Sirin, E., Bao, J. and McGuinness, D., 2010, July. Integrity constraints in OWL. In Proceedings of the AAAI Conference on Artificial Intelligence (Vol. 24, No. 1).), a small prototype implementation was successful, advantage: no DB required, disadvantage: effort for development and maintenance  |
+| Arguments | Stardog offers a free version which is suitable for our needs. Replacing Stardog has no priority at the moment. |
+| Risks | Dependence on Stardog. |
+| Related Decisions | - |
+| Related Requirements | maintainability, performance, installability |
 
 
