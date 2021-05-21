@@ -9,7 +9,7 @@ The final code model created by ArchCNL depends on which parsers are used. All p
 
 ![](https://raw.githubusercontent.com/Mari-Wie/ArchCNL/master/doc/images/main-ontology.svg)
 
-The properties and classes are defined in the OWL namespace `http://arch-ont.org/ontologies/main.owl#`.
+The properties and classes are defined in the OWL namespace `http://arch-ont.org/ontologies/main.owl#` (except built-in types such as string).
 
 # Famix Parsers
 
@@ -19,7 +19,7 @@ Parsers for object-oriented programming languages use the same ontology. These p
 - more will be added.
 
 
-In the following, all properties and classes are defined in the OWL namespace `http://arch-ont.org/ontologies/famix.owl#`.
+In the following, all properties and classes are defined in the OWL namespace `http://arch-ont.org/ontologies/famix.owl#` (except built-in types such as string).
 
 ## Types
 
