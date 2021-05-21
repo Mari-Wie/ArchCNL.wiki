@@ -80,7 +80,7 @@ or   number                      // e.g. 42 or 25.5
 
 The "," seperators are optional.
 
-There are also some [butlin primitives](https://jena.apache.org/documentation/inference/#RULEbuiltins).
+There are also some [builtin primitives](https://jena.apache.org/documentation/inference/#RULEbuiltins).
 The regexp primitive, `regex(?t, ?p)` is for example useful to separate Classes with specific endings in their names like "xyController".
 
 ### Examples
