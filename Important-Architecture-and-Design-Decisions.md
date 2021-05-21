@@ -16,7 +16,7 @@
 
 # Architecture Decision Records (ADRs)
 
-# General Architecture
+## General Architecture
 
 | Name | Overall Architecture |
 |:--|:--| 
