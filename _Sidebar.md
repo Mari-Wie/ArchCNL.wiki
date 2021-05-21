@@ -15,7 +15,7 @@
 - [Logging](https://github.com/Mari-Wie/ArchCNL/wiki/Logging)
 - [Rebuilding the Xtext Grammar](https://github.com/Mari-Wie/ArchCNL/wiki/Rebuilding-the-Xtext-Grammar)
 - [Important Architecture and Design Decisions](https://github.com/Mari-Wie/ArchCNL/wiki/Important-Architecture-and-Design-Decisions)
-- [Famix Parser Design](https://github.com/Mari-Wie/ArchCNL/wiki/Famix-Parser---Design)
+- [Owlify Famix](https://github.com/Mari-Wie/ArchCNL/wiki/Owlify-Famix)
 - [Writing new Parsers](https://github.com/Mari-Wie/ArchCNL/wiki/Writing-New-Parsers)
 - [W3 OWL Reference](https://www.w3.org/TR/owl-ref/)
 - [Troubleshooting](https://github.com/Mari-Wie/ArchCNL/wiki/Troubleshooting)
