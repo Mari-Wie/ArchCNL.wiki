@@ -1,1 +1,2 @@
-The logs of the last execution of the programm can be found in <ArchCNL-root>\toolchain\logs
+- further information on errors: the logs of the last execution of the programm can be found in <ArchCNL-root>\toolchain\logs
+- write a unit test to capture a bug, tipps and tricks are collected on [this page](https://github.com/Mari-Wie/ArchCNL/wiki/Debugging-Tipps-and-Best-Practices)
