@@ -44,6 +44,45 @@ where `condition`s are OWL-tuples or predicates and `<conclusion>` is an OWL tup
 
 A further extension is that variables can be used in the OWL-tuples. Variables start with a question mark `?<variable-name>`. The relations and OWL classes which can be used in the mapping rules depend on your installed plugins/parsers. For instance, when you have a parser that defines some OWL class `famix:FamixClass`, you can write a condition like `(?class rdf:type famix:Class)`.
 
+### Jena
+
+Apache Jena is used to apply the rules. Therefore it is useful to look at their formal specifications.
+
+First off, the [informal description of the syntax](https://jena.apache.org/documentation/inference/#rules):
+
+```text
+Rule      :=   bare-rule .
+          or   [ bare-rule ]
+       or   [ ruleName : bare-rule ]
+
+bare-rule :=   term, … term -> hterm, … hterm    // forward rule
+or   bhterm <- term, … term    // backward rule
+
+hterm     :=   term
+or   [ bare-rule ]
+
+term      :=   (node, node, node)           // triple pattern
+or   (node, node, functor)        // extended triple pattern
+or   builtin(node, … node)      // invoke procedural primitive
+
+bhterm      :=   (node, node, node)           // triple pattern
+
+functor   :=   functorName(node, … node)  // structured literal
+
+node      :=   uri-ref                   // e.g. http://foo.com/eg
+or   prefix:localname          // e.g. rdf:type
+or   <uri-ref>          // e.g. <myscheme:myuri>
+or   ?varname                    // variable
+or   ‘a literal’                 // a plain string literal
+or   ‘lex'^^typeURI              // a typed literal, xsd:* type names supported
+or   number                      // e.g. 42 or 25.5
+```
+
+The "," seperators are optional.
+
+There are also some [butlin primitives](https://jena.apache.org/documentation/inference/#RULEbuiltins).
+The regexp primitive, ``regex(?t, ?p)`` is for example useful to seperate Classes with specific endings in their names like "xyController".
+
 ### Examples
 
 - In natural language:
