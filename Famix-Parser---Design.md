@@ -1,8 +1,8 @@
 # Overview
 
-One of ArchCNL's main tasks is to transform a software project into an OWL ontology. The famix meta-model serves as a foundation for this code model. However, there are some extensions and small modifications. 
+One of ArchCNL's main tasks is to transform a software project into an OWL ontology. The output ontology is described [on this page](https://github.com/Mari-Wie/ArchCNL/wiki/Code-Model-Ontology).
 
-The code model is mostly language independent. Thus, the transformation can be split into two phases:
+The transformation can be split into two phases:
 
 1. Visiting  the source files and modelling their contents in the "famix" model.
 2. Transforming the model into an OWL ontology.
