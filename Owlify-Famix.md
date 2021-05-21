@@ -39,10 +39,6 @@ The last requirement is satisfied by applying the ["Ontology Enumeration Pattern
 
 A further note on the cache: "Cache misses" are not expected to happen (this is checked via assertions). Thus, it should always be checked whether the cache contains the given type/attribute name before attempting to get the associated individual. 
 
-# Design Decisions (Parsers)
-
-The general process of each parser is supposed to be as follows:
-
 # Potential and Known Problems/Limitations
 
 ## Famix
