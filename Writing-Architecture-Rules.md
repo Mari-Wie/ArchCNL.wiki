@@ -46,7 +46,7 @@ A further extension is that variables can be used in the OWL-tuples. Variables s
 
 ### Jena
 
-Apache Jena is used to apply the rules. Therefore it is useful to look at their formal specifications.
+Apache Jena is used to apply the rules. Therefore, it is useful to look at their formal specifications.
 
 First off, the [informal description of the syntax](https://jena.apache.org/documentation/inference/#rules):
 
@@ -81,7 +81,7 @@ or   number                      // e.g. 42 or 25.5
 The "," seperators are optional.
 
 There are also some [butlin primitives](https://jena.apache.org/documentation/inference/#RULEbuiltins).
-The regexp primitive, ``regex(?t, ?p)`` is for example useful to seperate Classes with specific endings in their names like "xyController".
+The regexp primitive, `regex(?t, ?p)` is for example useful to separate Classes with specific endings in their names like "xyController".
 
 ### Examples
 
@@ -149,3 +149,19 @@ The regexp primitive, ``regex(?t, ?p)`` is for example useful to seperate Classe
 
   The code in the project consists of X and Y, A, B and C are library classes. The project boundaries are display as `|`.
   It could be checked, if Y extends C and if X extends B, but it is not possible to check if Y extends B (through C) or if X and Y both extend A.
+
+- Choosing the wrong order of variables
+
+  In the previous examples, all the triples either had the variable, that was written to as the first element, like this `(?class rdf:type famix:FamixClass)`, where `?class` contains a list of all `famix:FamixClass`, or as the last element, when access from another element was required, like this `(?class famix:hasName ?name)`, where `?class` was the list from above, and `?name`then contains a list of all the corresponding values of the property `hasName`.
+
+  Unfortunately, there can be two directions of a relationship.
+
+  ```Text
+  [role="mapping"]
+  (?annotationTypes rdf:type famix:AnnotationType) (?annotationTypeInstances famix:hasAnnotationType ?annotationTypes)
+  ```
+
+  In this example, `?annotationTypes` contains a list of `AnnotationType`, just like before. But to access the concrete instances and assign them to `?annotationTypeInstances`, the instances themself hast to be asked if they have a relation to an annotation type, so to say.
+  This is because an `AnnotationInstance` has a property of `hasAnnotationType`, but the `AnnotationType`does not have a property of `hasAnnotationInstances`.
+
+  So if there is no result in a query, the solution could be to swap the order of variables.
