@@ -1,6 +1,6 @@
 ---
 
-Template:
+# Template ADR
 
 | Name | Brief Name |
 |:--|:--| 
@@ -13,6 +13,8 @@ Template:
 | Related Requirements | Which ISO QAs are related to this decision? |
 
 ---
+
+# Architecture Decision Records (ADRs)
 
 | Name | Overall Architecture |
 |:--|:--| 
