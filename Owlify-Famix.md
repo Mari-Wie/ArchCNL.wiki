@@ -41,4 +41,4 @@ A further note on the cache: "Cache misses" are not expected to happen (this is 
 
 # Potential and Known Problems/Limitations
 
-See the **Code Model/Ontology** ADR provided [here](https://github.com/Mari-Wie/ArchCNL/wiki/Important-Architecture-and-Design-Decisions).
+See the **Code Model/Ontology** ADR provided [here](https://github.com/Mari-Wie/ArchCNL/wiki/Important-Architecture-and-Design-Decisions#ontologies).
