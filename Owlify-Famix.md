@@ -41,23 +41,4 @@ A further note on the cache: "Cache misses" are not expected to happen (this is 
 
 # Potential and Known Problems/Limitations
 
-## Famix
-
-The FAMIX meta-model is only suited for the most common object oriented languages such as Java, C# or C++. Other languages are cannot be modeled appropriately. Moreover, most language-specific features cannot be modeled for Java, C#, etc., for instance Java's annotations. Currently, this has been solved by adding these language-specific features to the code model (e.g. `AnnotationInstance`).
-
-The successor of FAMIX, Famix, addresses several of these shortcomings. It is something like a "meta meta model" which provides building blocks for language-specific meta models. Famix is designed to incorporate these meta models so they can be processed by the same tools.
-However, its requirements are not completely adequate for ArchCNL. No "unified" meta model is needed because OWL is used for this purpose. 
-Another problem is that the Famix is more abstract. Software architects would have to learn the meta model so that they can write mapping rules (reduced usability). Additionally, writing mapping rules addressing language-specific features makes only sense for components written in this language. For instance, a mapping rule saying that "a SpringService is a class that has the `@Service` annotation" will only apply to Java, not to C or SQL files. 
-
-To summarize, both the "vanilla" Famix and FAMIX models are not really suited for ArchCNL's purpose. An adequate code model should model recurring elements (e.g. classes and methods) while necessary language-specific extensions should be also present. This can be developed incrementally while adding new parsers for some time. But eventually a problem will arise: The shared code model (the one from `owlify-famix`) will become more and more complex. While this problem is not present today (2021-05-06, only the Java parser exists), it must be kept in mind for the future. 
-
-A second (but smaller) problem is the naming. When the code model diverges even more from the famix model, the `owlify-famix` module and its classes should be renamed.
-
-### Current Solution
-
-Adopt the core of the FAMIX model, then extend it as needed. Usability is considered a key requirement. Thus, the code model should be close to the modeled language.
-
-More knowledge on the problem will be gained when new parsers are written. Therefore, delaying the decision may be benefical.
-
-### References and some useful links:
-- https://pavel-krivanek.github.io/famix/: Brief description of the shortcomings of FAMIX and a short introduction to Famix.
+See the **Code Model/Ontology** ADR provided [here](https://github.com/Mari-Wie/ArchCNL/wiki/Important-Architecture-and-Design-Decisions).
