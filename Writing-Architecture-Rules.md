@@ -161,7 +161,7 @@ The regexp primitive, `regex(?t, ?p)` is for example useful to separate Classes 
   (?annotationTypes rdf:type famix:AnnotationType) (?annotationTypeInstances famix:hasAnnotationType ?annotationTypes)
   ```
 
-  In this example, `?annotationTypes` contains a list of `AnnotationType`, just like before. But to access the concrete instances and assign them to `?annotationTypeInstances`, the instances themself hast to be asked if they have a relation to an annotation type, so to say.
+  In this example, `?annotationTypes` contains a list of `AnnotationType`, just like before. But to access the concrete instances and assign them to `?annotationTypeInstances`, the instances themselves hast to be asked if they have a relation to an annotation type, so to say.
   This is because an `AnnotationInstance` has a property of `hasAnnotationType`, but the `AnnotationType`does not have a property of `hasAnnotationInstances`.
 
   So if there is no result in a query, the solution could be to swap the order of variables.
