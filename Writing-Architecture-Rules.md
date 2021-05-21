@@ -1,22 +1,12 @@
 ArchCNL checks whether some project complies with specified architecture rules. These rules define valid relations between architectural entities and concepts. How these relations and entities/concepts can be mapped to the source code is defined by a separate set of rules, the architecture-to-code mapping. Both architecture and mapping rules must (as of 2020-12-04) be specified in an asciidoc file (`*.adoc`). Architecture rules must be annotated with `[role="rule"]` and
 mapping rules with `[role="mapping"]`.
 
+## Architecture Rules
+
 Architecture rules must be written in ArchCNL's CNL (constrained natural language).
 The syntax of the CNL is defined [here](https://github.com/Mari-Wie/ArchCNL/wiki/ArchCNL's-CNL).
 
-The mapping rules are logical predicates. They state under which conditions some code artifact is one of your architectural concepts, and under which conditions some artifacts have some of your relations.
-They must be written as SWRL rules.
-When you have some concept or relation named `X` in your architecture rules, its name in the SWRL rule must be `architecture:X`. Note that relations must start with a lowercase letter, while concepts have to start with an uppercase letter. In general, the syntax is as follows
-
-```Text
-<rule-name>: <condition-1> <condition-2> <...> <condition-n> -> <conclusion>
-```
-
-where `condition`s are OWL-tuples or predicates and `<conclusion>` is an OWL tuple. In natural language, such a rule means that if all conditions are true, then the conclusion is also true. It is allowed to have multiple rules with the same `<rule-name>`. In this case, the "overall rule" is true, if any of the rules with its name evaluates to true.
-
-A further extension is that variables can be used in the OWL-tuples. Variables start with a question mark `?<variable-name>`. The relations and OWL classes which can be used in the mapping rules depend on your installed plugins/parsers. For instance, when you have a parser that defines some OWL class `famix:FamixClass`, you can write a condition like `(?class rdf:type famix:Class)`.
-
-### Example of Architecture Rules
+### Examples
 
 - In natural language:
 
@@ -40,7 +30,21 @@ A further extension is that variables can be used in the OWL-tuples. Variables s
   No LayerTwo can use LayerOne.
   ```
 
-### Example of Mapping Rules
+## Mapping Rules
+
+The mapping rules are logical predicates. They state under which conditions some code artifact is one of your architectural concepts, and under which conditions some artifacts have some of your relations.
+They must be written as SWRL rules.
+When you have some concept or relation named `X` in your architecture rules, its name in the SWRL rule must be `architecture:X`. Note that relations must start with a lowercase letter, while concepts have to start with an uppercase letter. In general, the syntax is as follows
+
+```Text
+<rule-name>: <condition-1> <condition-2> <...> <condition-n> -> <conclusion>
+```
+
+where `condition`s are OWL-tuples or predicates and `<conclusion>` is an OWL tuple. In natural language, such a rule means that if all conditions are true, then the conclusion is also true. It is allowed to have multiple rules with the same `<rule-name>`. In this case, the "overall rule" is true, if any of the rules with its name evaluates to true.
+
+A further extension is that variables can be used in the OWL-tuples. Variables start with a question mark `?<variable-name>`. The relations and OWL classes which can be used in the mapping rules depend on your installed plugins/parsers. For instance, when you have a parser that defines some OWL class `famix:FamixClass`, you can write a condition like `(?class rdf:type famix:Class)`.
+
+### Examples
 
 - In natural language:
 
