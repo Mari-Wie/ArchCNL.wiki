@@ -165,3 +165,17 @@ The regexp primitive, `regex(?t, ?p)` is for example useful to separate Classes 
   This is because an `AnnotationInstance` has a property of `hasAnnotationType`, but the `AnnotationType`does not have a property of `hasAnnotationInstances`.
 
   So if there is no result in a query, the solution could be to swap the order of variables.
+
+- Not matching all contents with a regular expression
+
+  The usage of the `regex(?t, ?p)` primitive is handy to match strings or to extract part of a string through groups with `regex(?t, ?p, ?m1, .. ?mn)`.
+  But, always remember, that the primitive has to match the whole expression to succeed.
+
+  Take the following string:
+  `"this_should_not_be_matched.but_this_should"`.
+  To only match `but_this_should` an attempt could be to use `regex('"this_should_not_be_matched.but_this_should"','(but_this_should)',?groupOne)`to get the matching string on variable `groupOne`.
+  
+  But this will not work, since not the entire string is matched.
+  The more correct expression would be `regex('"this_should_not_be_matched.but_this_should"','.*(but_this_should)',?groupOne)`. With the `.*` the complete string before can be matched.
+
+  And there would still be a problem, because this string, like all strings which are created through owlify-famix is "double-quoted". So to get the desired result, add a quote at the end. The starting quote will be matched by the `.*`: `regex('"this_should_not_be_matched.but_this_should"','.*(but_this_should)"',?groupOne)`
