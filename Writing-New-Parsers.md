@@ -36,7 +36,7 @@ Define an `Ontology` class. Create three nested enumerations. One for the define
 public class Ontology {
   private static final NAMESPACE = "http://org.archcnl.something#";
 
-  public Enum Classes {
+  public enum Classes {
     MyClass,
     MyOtherClass;
 
@@ -45,7 +45,7 @@ public class Ontology {
     }
   }
 
-  public Enum DatatypeProperties {
+  public enum DatatypeProperties {
     Prop1,
     Prop2;
 
@@ -54,7 +54,7 @@ public class Ontology {
     }
   }
 
-  public Enum ObjectProperties {
+  public enum ObjectProperties {
     Prop3,
     Prop4;
 
