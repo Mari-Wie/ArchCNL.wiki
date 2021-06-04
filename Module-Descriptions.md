@@ -2,6 +2,12 @@
 
 ![](https://raw.githubusercontent.com/Mari-Wie/ArchCNL/master/doc/images/archcnl-module-responsibilities-and-flow.svg)
 
+# Further notes on `owlify` and `owlify-famix`
+
+`owlify` defines an interface `OwlifyComponent`. All modules which convert some project or source code artifacts (e.g. source files, git histories, Maven pom files, etc.) must implement this interface. The `toolchain` accesses these modules only via the `OwlifyComponent` interface in a uniform way. 
+
+The `owlify-famix` module contains a reusable code model and its transformation into an OWL ontology appropriate for object-oriented languages. 
+
 # Further notes on `architecture-description-parser` 
 
 Parses the asciidoc file containing the architecture rules and the architecture-to-code mapping. Asciidoc meta tags are used to indicate the rule type:
