@@ -17,9 +17,9 @@ The paths of all created OWL files can be queried via `AsciiDocArc42Parser::getO
 
 # Further notes on `org.architecture-cnl(.parent)`
 
-Defines the CNL's grammar and contains a translator, which translates the CNL to OWL. It uses Xtend and Xtext which generate most of the files found in this module and its submodules automatically.
+Defines the CNL's grammar and contains a translator, which translates the CNL to OWL. It uses Xtext which generate most of the files found in this module and its submodules automatically.
 
-Xtend is a Java-like programming language which is compiled to Java code via a code generator. Xtext allows to define grammars of domain specific languages (DSLs). Furthermore, it can generate the necessary Xtend code (and thus Java code) for parsers, validators, etc. for such a DSL.
+Xtext allows to define grammars of domain specific languages (DSLs). Furthermore, it can generate the necessary Java code for parsers, validators, etc. for such a DSL.
 
 The grammar of the ArchCNL DSL/CNL is defined in the Xtext file `ArchCnl.xtext` (located in `ArchCNL/org.architecture.cnl.parent/org.architecture.cnl/src/main/java/org/architecture/cnl/`).
 
