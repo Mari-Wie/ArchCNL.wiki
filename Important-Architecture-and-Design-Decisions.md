@@ -48,6 +48,18 @@
 | Related Decisions | Overall Architecture |
 | Related Requirements | Performance, testability |
 
+## CNL
+
+| Name | CNL Framework |
+|:--|:--| 
+| Problem | The CNL requires a tokenizer, parser, generator, and other tools to be processed/transformed into an ontology. |
+| Decision | Use the Xtext framework. Define the grammar in Xtext's format and generate most required "tools" automatically as Java classes. Write the generator/ontology transformer as a Java class using the generated classes. |
+| Alternatives | 1) Implement all tools manually. 2) Use Xtext, generate Xtend files instead of Java files.  |
+| Arguments | The effort of a manual implementation is too high (both initial implementation and maintenance). Defining the CNL as a grammar and generating the tools automatically reduces complexity and effort for modifying the CNL. Xtend has a high risk of losing its maintainers (see [here](https://github.com/eclipse/xtext/issues/1721)) Furthermore, using Xtend would add another programming language to ArchCNL and thus would increase the project's complexity. | 
+| Risks | It is possible that Xtext may phase out in the future, as has a small community. | 
+| Related Decisions | - |
+| Related Requirements | Maintainability |
+
 ## Ontologies
 
 | Name | Code Model/Ontology |
