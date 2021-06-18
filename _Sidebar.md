@@ -8,6 +8,7 @@
 
 [Developer Guide](https://github.com/Mari-Wie/ArchCNL/wiki/Developer-Guide)
 - [Building ArchCNL](https://github.com/Mari-Wie/ArchCNL/wiki/Building-ArchCNL)
+- [Integration Testing](https://github.com/Mari-Wie/ArchCNL/wiki/Integration-Testing)
 - [Data and Work Flow](https://github.com/Mari-Wie/ArchCNL/wiki/Toolchain-Data-and-Work-Flows)
 - [Module Dependencies](https://github.com/Mari-Wie/ArchCNL/wiki/Dependencies-between-Modules)
 - [Module Descriptions](https://github.com/Mari-Wie/ArchCNL/wiki/Module-Descriptions)
