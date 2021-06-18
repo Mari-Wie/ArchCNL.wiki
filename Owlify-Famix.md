@@ -5,8 +5,10 @@ Transforming source code to an OWL ontology consists of two steps:
 1. Visiting  the source files and modeling the relevant information.
 2. Transforming the model into an OWL ontology.
 
-Only the first step is language-dependent. The `owlify-famix` module offers an reusable implementation of the second step. 
+Only the first step is language-dependent. The `owlify-famix` module offers the abstract class `FamixOntologyTransformer`, which applies the template method pattern for the first step. In order to create a new parser, extend this class and implement this method/the first step. The rest is handled by the abstract base class.
 Its output ontology is described [on this page](https://github.com/Mari-Wie/ArchCNL/wiki/Code-Model-Ontology).
+
+![](https://raw.githubusercontent.com/Mari-Wie/ArchCNL/master/doc/images/owlify-famix-uml.svg)
 
 Parsers for object-oriented languages must model the code using the `Project` aggregate found in `owlify-famix`'s `codemodel` package.
 This aggregate is build in a bottom-up manner (i.e. starting from local variables, moving over methods and classes to the entire project).
