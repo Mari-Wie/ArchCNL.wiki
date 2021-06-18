@@ -22,5 +22,6 @@
 - [Troubleshooting](https://github.com/Mari-Wie/ArchCNL/wiki/Troubleshooting)
 - [Debugging Tipps and Best Practices](https://github.com/Mari-Wie/ArchCNL/wiki/Debugging-Tipps-and-Best-Practices)
 - [Notes on the Java Parser](https://github.com/Mari-Wie/ArchCNL/wiki/Notes-on-the-Java-Parser)
+- [Notes on Stardog and SPARQL](https://github.com/Mari-Wie/ArchCNL/wiki/Notes-on-Stardog)
 
 [Scientific Publications](https://github.com/Mari-Wie/ArchCNL/wiki/Scientific-Publications)
