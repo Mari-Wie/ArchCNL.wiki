@@ -28,6 +28,8 @@ Alternatively, ArchCNL can also be executed from  Eclipse. Right-click on the fi
 
 You can test your application following the steps provided [here](https://github.com/Mari-Wie/ArchCNL/wiki/User-Guide#testing-your-installation).
 
+Another way is to execute the [integration tests](https://github.com/Mari-Wie/ArchCNL/wiki/Integration-Testing).
+
 ## Troubleshooting
 
 - `UnboundClasspathContainer` is thrown: Change the JRE to Java SE 1.8 (as of 2020-11-30) in the Eclipse `Build path->Libraries` dialogue. 
