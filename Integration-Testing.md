@@ -1,15 +1,23 @@
-WORK IN PROGRESS
+**DISCLAMER: This page describes a future version of ArchCNL. The content described here will be added by [#157](https://github.com/Mari-Wie/ArchCNL/pull/157).**
 
-THIS SITE DOCUMENTS PARTS OF ARCHCNL WHICH *MAY* BE ADDED IN THE FUTURE
+# General
 
-ArchCNL uses the [Maven failsafe plugin](http://maven.apache.org/surefire/maven-failsafe-plugin/) for integration testing. Integration tests must 
+ArchCNL uses the [Maven failsafe plugin](http://maven.apache.org/surefire/maven-failsafe-plugin/) for integration testing. 
 
-1. be written with Junit (4),
-2. have a name ending with `*IT`
-3. be located in the `src/integration-test/java` directory of the tested module.
+# Executing the Integration Tests
 
-The integration tests are executed when Maven's `verify` phase is executed (`mvn verify`). `mvn package` will not execute them. The integration tests require that a Stardog instance is running on the same host on port the default port (5820) with default credentials (username: ``; password: ``).
+Navigate with a terminal to the root directory of ArchCNL, then type the following to execute the integration tests:
 
-## Known Issues
+```bash
+mvn verify
+```
 
-Integration tests are not yet included in the CI pipeline. The reason is that the required Stardog instance requires a valid license. The solution of this issue was postponed.
+Make sure that a Stardog instance is reachable with the default CLI arguments (port `5820` on `localhost` with the user `admin` and password `admin` as of 2021-06-18). 
+
+# Writing new Integration Tests
+
+Integration tests must be located in the `src/integration-test/java/` directory of the tested module (place integration tests for the entire application in the module `toolchain`). Test resources should be stored in the `src/integration-test/resources/` directory. Integration tests should be written with JUnit (4). The test class must end with `*IT* (e.g. `EverythingWorksIT`).
+
+# Problems with CI
+
+Integration testing is not yet supported by the CI pipeline. The reason is that the CI server would have to launch a Stardog instance (e.g. as a docker container) which would require a valid license. The decision how the CI server can obtain such a license without making it publicly accessible has been postponed. 
