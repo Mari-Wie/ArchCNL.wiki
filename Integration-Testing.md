@@ -29,3 +29,5 @@ The following solutions have been proposed so far:
 - refactoring the `stardog-wrapper` package, tool chain, and the integration test so that there are two phases which do not require a Stardog instance: 
     1. Execute the tool chain up to the point where the combined architecture and code model would be loaded to Stardog for ICV. Test whether the file to be uploaded is valid.
     2. Execute the tool chain from the point where Stardog would return the ICV results. Use results from a previous execution (e.g. stored in a file) and test whether the remaining steps of the tool chain work as intended. 
+
+These proposals should be investigated further and a decision must be made.
