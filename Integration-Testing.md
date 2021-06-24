@@ -21,3 +21,11 @@ Integration tests must be located in the `src/integration-test/java/` directory 
 # Problems with CI
 
 Integration testing is not yet supported by the CI pipeline. The reason is that the CI server would have to launch a Stardog instance (e.g. as a docker container) which would require a valid license. The decision how the CI server can obtain such a license without making it publicly accessible has been postponed. 
+
+The following solutions have been proposed so far:
+
+- attempting to use Github action secrets to store the license,
+- using an own integration server hosted by the university of hamburg,
+- refactoring the `stardog-wrapper` package, tool chain, and the integration test so that there are two phases which do not require a Stardog instance: 
+    1. Execute the tool chain up to the point where the combined architecture and code model would be loaded to Stardog for ICV. Test whether the file to be uploaded is valid.
+    2. Execute the tool chain from the point where Stardog would return the ICV results. Use results from a previous execution (e.g. stored in a file) and test whether the remaining steps of the tool chain work as intended. 
