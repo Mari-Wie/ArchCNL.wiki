@@ -174,8 +174,17 @@ The regexp primitive, `regex(?t, ?p)` is for example useful to separate Classes 
   Take the following string:
   `"this_should_not_be_matched.but_this_should"`.
   To only match `but_this_should` an attempt could be to use `regex('"this_should_not_be_matched.but_this_should"','(but_this_should)',?groupOne)`to get the matching string on variable `groupOne`.
-  
+
   But this will not work, since not the entire string is matched.
   The more correct expression would be `regex('"this_should_not_be_matched.but_this_should"','.*(but_this_should)',?groupOne)`. With the `.*` the complete string before can be matched.
 
   And there would still be a problem, because this string, like all strings which are created through owlify-famix is "double-quoted". So to get the desired result, add a quote at the end. The starting quote will be matched by the `.*`: `regex('"this_should_not_be_matched.but_this_should"','.*(but_this_should)"',?groupOne)`
+
+- Expecting literals to "just work"
+
+  To filter for the value of a boolean, one can not just use "false" or "true".
+  Consider the following example:
+
+  `(?class famix:isExternal 'false'^^xsd:boolean)`
+
+  `famix:isExternal` is a boolean, but accessing this boolean with the literal 'false' would not work. It is required by Jena, that the literal is typed. In this case, to the type boolean, like this: `'false'^^xsd:boolean`.
