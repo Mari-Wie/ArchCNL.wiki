@@ -36,8 +36,8 @@
 * `<Variable> ::= <VARIABLE_NAME>`
 
 ### Terminals
-* `RELATION_NAME> ::= '[a-z][a-zA-Z]+'` (i.e. it starts with a lowercase letter)
-* `NAME> ::= '[A-Z][a-zA-Z]+'` (i.e. it starts with an uppercase letter)
-* `VARIABLE_NAME> ::= '[A-Z]'`
-* `INT> ::= ['+'|'-'] '(0-9)+'`
-* `STRING> ::= '"[char]*"'` (`[char]` is the set of all ASCII characters)
+* `<RELATION_NAME> ::= '[a-z][a-zA-Z]+'` (i.e. it starts with a lowercase letter)
+* `<NAME> ::= '[A-Z][a-zA-Z]+'` (i.e. it starts with an uppercase letter)
+* `<VARIABLE_NAME> ::= '[A-Z]'`
+* `<INT> ::= ['+'|'-'] '(0-9)+'`
+* `<STRING> ::= '"[char]*"'` (`[char]` is the set of all ASCII characters)
