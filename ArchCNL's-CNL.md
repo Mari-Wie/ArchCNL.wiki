@@ -2,36 +2,42 @@
 
 ## Grammar in Backus-Naur Form (BNF)
 
-- `<rule> ::= <every-rule> | <only-can-rule> | <conditional-rule> | <negation-rule> | <facts>`
-- `<every-rule> ::= 'Every' <concept-expression> (<must-rule> | <can-only-rule> | <cardinality-rule> | <subconcept-rule>)`
-- `<negation-rule> ::= 'Nothing' 'can' <object> '.' | 'No' <concept-expression> 'can' <object>` '.'
-- `<conditional-rule> ::= 'If' <concept-expression> <relation> <concept-expression> ',' 'then' 'it' 'must' <relation> 'this' <concept-expression> '.'`
-- `<only-can-rule> ::= 'Only' <concept-expression> 'can' <object> '.'`
-- `<subconcept-rule> ::= 'must' 'be' <concept-expression> '.'`
-- `<must-rule> ::= 'must' <object> '.'`
-- `<can-only-rule> ::= 'can-only' <object> '.'`
-- `<cardinality-rule> ::= 'can' <object> '.'`
-- `<object> ::= <anything> | (<object-concept-expression> (('and' | 'or') <object-concept-expression>)*)`
-- `<anything> ::= <relation> 'anything'`
-- `<object-concept-expression> ::= (<relation> ('at-most' | 'at-least' | 'exactly') <uint>)? <concept-expression> | (<datatype-relation> <datatype-statement>)`
-- `<relation> ::= <object-relation> | <datatype-relation>`
-- `<datatype-relation> ::= <relation-name> 'equal-to'`
-- `<object-relation> ::= <relation-name>`
-- `<concept-expression> ::= ('a' | 'an')? <concept> <that-expression>*`
-- `<that-expression> ::= 'that' <statement-list>`
-- `<statement-list> ::= 'and'? <relation> (<concept-expression> | <data-statement> | <variable-statement>)`
-- `<variable-statement> ::= <concept> <variable>`
-- `<data-statement> ::= <string> | <int>`
-- `<fact> ::= (<concept-assertion> | <role-assertion>) '.'`
-- `<concept-assertion> ::= <name> 'is' ('a' | 'an') <concept>` '.'`
-- `<role-assertion> ::= (<object-property-assertion> | <datatype-property-assertion>) '.'`
-- `<object-property-assertion> ::= <name> <relation> ('a'|'an') <concept>`
-- `<datatype-property-assertion> ::= <name> <datatype-relation> (<string> | <int>)`
-- `<concept> ::= <name>`
-- `<variable> ::= <variable-name>`
-- `<name> ::= [A-Z] [a-zA-Z]+` (i.e. it starts with an uppercase letter)
-- `<variable-name> ::= [A-Z]`
-- `<relation-name> ::= [a-z] [a-zA-Z]+` (i.e. it starts with a lowercase letter)
-- `<uint> ::= [0-9]+`
-- `<int> ::= (+|-)?[0-9]+`
-- `<string> ::= "[char]*"` (`[char]` is the set of all ASCII characters)
+### General rule structure
+* `<Rule> = (<EveryRule> | <OnlyCanRule> | <ConditionalRule> | <NegationRule> | <FactStatement>) '.'`
+
+### Types of rules
+* `<EveryRule> ::= 'Every' <ConceptExpression> (<MustRule> | <CanOnlyRule> | <CardinalityRule> | <SubConceptRule>)`
+    * `<MustRule> ::= 'must' <Object>`
+    * `<CanOnlyRule> ::= 'can-only' <Object>`
+    * `<CardinalityRule> ::= 'can' <Object>`
+    * `<SubConceptRule> ::= 'must' 'be' <ConceptExpression>`
+* `<OnlyCanRule> ::= 'Only' <ConceptExpression> 'can' <Object>`
+* `<ConditionalRule> ::= 'If' <ConceptExpression> <ObjectRelation> <ConceptExpression> ',' 'then' 'it' 'must' <ObjectRelation> 'this' <ConceptExpression>`
+* `<NegationRule> ::= ('Nothing' | 'No' <ConceptExpression>) 'can' <Object>`
+* `<FactStatement> ::= 'Fact:' (<ConceptAssertion> | <RoleAssertion>)`
+
+### Intermediate non-terminals
+* `<ObjectConceptExpression> ::= (<Relation> [('at-most'|'at-least'|'exactly') <INT>] <ConceptExpression>) | (<DatatypeRelation> <DataStatement>)`
+* `<ConceptExpression> ::= ['a'|'an'] <Concept> {<ThatExpression>}`
+* `<Object> ::= <Anything> | (<ObjectConceptExpression> {('and' | 'or') <objectConceptExpression>})`
+* `<Relation> ::= <ObjectRelation> | <DatatypeRelation>`
+* `<DatatypeRelation> ::= <RELATION_NAME> 'equal-to'`
+* `<ObjectRelation> ::=  <RELATION_NAME>`
+* `<Anything> ::= <Relation> 'anything'`
+* `<ThatExpression> ::= 'that' '(' <Statement> {'and' <Statement>} ')'`
+* `<Statement> ::= <Relation> (<ConceptExpression> | <DataStatement> | <VariableStatement>)`
+* `<VariableStatement> ::= <Concept> <Variable>`
+* `<DataStatement> ::= <STRING> | <INT>`
+* `<ConceptAssertion> ::= <NAME> 'is' ('a'|'an') <Concept>`
+* `<RoleAssertion> ::= <ObjectPropertyAssertion> | <DatatypePropertyAssertion>`
+* `<DatatypePropertyAssertion> ::= <NAME> <DatatypeRelation> (<STRING> | <INT>)`
+* `<ObjectPropertyAssertion> ::= <NAME> <ObjectRelation> <NAME>`
+* `<Concept> ::= <NAME>`
+* `<Variable> ::= <VARIABLE_NAME>`
+
+### Terminals
+* `RELATION_NAME> ::= '[a-z][a-zA-Z]+'` (i.e. it starts with a lowercase letter)
+* `NAME> ::= '[A-Z][a-zA-Z]+'` (i.e. it starts with an uppercase letter)
+* `VARIABLE_NAME> ::= '[A-Z]'`
+* `INT> ::= ['+'|'-'] '(0-9)+'`
+* `STRING> ::= '"[char]*"'` (`[char]` is the set of all ASCII characters)
