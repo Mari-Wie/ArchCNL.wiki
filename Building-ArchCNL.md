@@ -12,17 +12,18 @@ you have to install the latest 2.* version of both Xtext and Xtend via the Eclip
    git clone https://github.com/Mari-Wie/ArchCNL.git
    ```
 5. Import the project into Eclipse as a Maven project. 
-   Make sure that all modules, `org.architecture.cnl.parent`, and `org.architecture.cnl` are imported as their own projects by Eclipse (they should be visible as separate projects in the `Package Explorer` view). If this is not the case, you have to import them manually one by one.
+   Make sure that all modules, `org.architecture.cnl.parent`, and `org.architecture.cnl` are imported as their own projects by Eclipse.
+They should be visible as separate projects in the `Package Explorer` view. If this is not the case, you have to import them manually one by one. (Really? Isn't that just a view option - hierarchical vs flat?)
 
-6. ArchCNL uses Maven for dependency management and build configuration. You can build ArchCNL by executing `mvn clean package` in a terminal from the project's root directoy (you must install Maven for this approach), or by right-clicking on the `archcnl` project in the Eclipse `Project Explorer`, then selecting `Run As...->Maven build...`, and finally typing `clean package` into the `Goals` field (does not require that Maven is installed locally, as recent Eclipse versions come with Maven out of the box). Make sure that you have an internet connection as Maven will download the dependencies automatically.
+6. ArchCNL uses Maven for dependency management and build configuration. You can build ArchCNL by executing `mvn clean package` in a terminal from the project's root directory (you must install Maven for this approach), or by right-clicking on the `archcnl` project in the Eclipse `Project Explorer`, then selecting `Run As...->Maven build...`, and finally typing `clean package` into the `Goals` field (does not require that Maven is installed locally, as recent Eclipse versions come with Maven out of the box). Make sure that you have an internet connection as Maven will download the dependencies automatically.
 
 7. Before ArchCNL can be started, the Stardog instance must be started. To do so, start your Stardog Docker container.
 
 8. The previous step builds ArchCNL into a fat JAR, which contains all necessary dependencies. It can be found in the directory `toolchain/target` (`toolchain-<Version>.jar`). To execute it, follow the instructions [here](https://github.com/Mari-Wie/ArchCNL/wiki/User-Guide#execute-the-archcnl-jar). 
 
-This will create two subdirectories in the directory from which the JAR is executed: `logs` and `temp`. `logs` contains the log file of the run. `temp` contains interim results and may be deleted after the end of execution.
+This will create two subdirectories in the directory from which the JAR is executed: `logs` and `temp`. `logs` contain the log file of the run. `temp` contains interim results and may be deleted after the end of execution.
 
-Alternatively, ArchCNL can also be executed from  Eclipse. Right-click on the file `CNLToolchainCLI.java` in the `toolchain` package and selecting `Run As... -> Run Configuration ...`. Select `Java Application`, click "New configuration' - Button and switch to the `Arguments` tab. Enter the command line arguments (e.g. the database server to use, the path to the project, ...) there. After closing the dialog, you can start the programme with your arguments by right clicking on `CNLToolchainCLI.java` and selecting `Run As -> Java Application`.  
+Alternatively, ArchCNL can also be executed from  Eclipse. Right-click on the file `CNLToolchainCLI.java` in the `toolchain` package and select `Run As... -> Run Configuration ...`. Select `Java Application`, click the "New configuration' - Button, and switch to the `Arguments` tab. Enter the command line arguments (e.g. the database server to use, the path to the project, ...) there. After closing the dialog, you can start the program with your arguments by right-clicking on `CNLToolchainCLI.java` and selecting `Run As -> Java Application`.  
 
 ## Testing your Application
 
