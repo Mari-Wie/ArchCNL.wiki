@@ -56,17 +56,19 @@ The rule file (`architecture-documentation-onion.adoc`) defines two architecture
 
 ```bash
 Usage: ArchCNL CLI [-hvV] [-c=<context>] [-d=<database>] [-p=<password>]
-                   [-s=<server>] [-u=<username>] <project path> <rules file>
-      <project path>        The path to the project's Java source directory (usually some kind of "src")
-      <rules file>          The path to the rules file
-  -c, --context=<context>   Specifiy the context
-  -d, --database=<database> Specifiy the database name
+                   [-s=<server>] [-u=<username>] <rules file> <project path> 
+      <rules file>          The path to the rules file (*.adoc)
+      <project path>        The path to the project's Java source directory (usually some kind of "/src")
+  -c, --context=<context>   Specifiy the OWL-context // default: "http://graphs.org/" + database + "/1.0"
+  -d, --database=<database> Specifiy the database name // default: "ArchCNL_" + CNLToolchain.createTimeSuffix()
   -h, --help                Show this help message and exit.
-  -p, --password=<password> Specifiy the password for the database server
-  -s, --server=<server>     Specifiy the server
-  -u, --username=<username> Specifiy the username for the database server
+  -p, --password=<password> Specifiy the password for the database server // default: "admin"
+  -s, --server=<server>     Specifiy the server // default: "http://localhost:5820"
+  -u, --username=<username> Specifiy the username for the database server // default: "admin"
   -v, --verbose             Set the log level to ALL and output all log messages
   -V, --version             Print version information and exit.
+  -rm-db, --remove-database Remove previous databases before adding new ones
+  --parsers                 Specify the enabled parsers (comma-separated list), e.g. java,kotlin
 ```
 
 ## Writing Architectural Rules
