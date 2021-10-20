@@ -23,11 +23,10 @@ Make sure to have an active internet connection as Maven will download the depen
 
 7. Before ArchCNL can be started, the Stardog instance must be started. To do so, start your Stardog Docker container.
 
-8. The previous step builds ArchCNL into a fat JAR, which contains all necessary dependencies. It can be found in the directory `toolchain/target` (`toolchain-<Version>.jar`). To execute it, follow the instructions [here](https://github.com/Mari-Wie/ArchCNL/wiki/User-Guide#execute-the-archcnl-jar). 
-
+8. Run ArchCNL:
+* The previous step builds ArchCNL into a fat JAR, which contains all necessary dependencies. It can be found in the directory `toolchain/target` (`toolchain-<Version>.jar`). To execute it, follow the instructions [here](https://github.com/Mari-Wie/ArchCNL/wiki/User-Guide#execute-the-archcnl-jar). 
 This will create two subdirectories in the directory from which the JAR is executed: `logs` and `temp`. `logs` contain the log file of the run. `temp` contains interim results and may be deleted after the end of execution.
-
-Alternatively, ArchCNL can also be executed from  Eclipse. Right-click on the file `CNLToolchainCLI.java` in the `toolchain` package and select `Run As... -> Run Configuration ...`. Select `Java Application`, click the "New configuration' - Button, and switch to the `Arguments` tab. Enter the command line arguments (e.g. the database server to use, the path to the project, ...) there. After closing the dialog, you can start the program with your arguments by right-clicking on `CNLToolchainCLI.java` and selecting `Run As -> Java Application`.  
+* Alternatively, ArchCNL can also be executed from  Eclipse. Right-click on the file `CNLToolchainCLI.java` in the `toolchain` package and select `Run As... -> Run Configuration ...`. Select `Java Application`, click the "New configuration' - Button, and switch to the `Arguments` tab. Enter the command line arguments (e.g. the database server to use, the path to the project, ...) there. After closing the dialog, you can start the program with your arguments by right-clicking on `CNLToolchainCLI.java` and selecting `Run As -> Java Application`.  
 
 ## Testing your Application
 
