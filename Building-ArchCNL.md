@@ -1,24 +1,24 @@
 Follow these steps to build the ArchCNL JAR file:
 
-# ArchCNL requires Java 11. If you have not already installed JDK 11 (or higher), do so before you continue.
-#. ArchCNL depends on the Xtext and Xtend Eclipse plugins. Thus, Eclipse should be used for development. Xtext and Xtend are already installed when you use Eclipse DSL. If you use another Eclipse version,
+1. ArchCNL requires Java 11. If you have not already installed JDK 11 (or higher), do so before you continue.
+2. ArchCNL depends on the Xtext and Xtend Eclipse plugins. Thus, Eclipse should be used for development. Xtext and Xtend are already installed when you use Eclipse DSL. If you use another Eclipse version,
 you have to install the latest 2.* version of both Xtext and Xtend via the Eclipse marketplace (`Help->Eclipse Marketplace...`, search for `Xtend` and/or `Xtext`). 
 
-2. Follow the instructions [here](https://github.com/Mari-Wie/ArchCNL/wiki/Installing-Stardog) to install a Stardog database server.
+3. Follow the instructions [here](https://github.com/Mari-Wie/ArchCNL/wiki/Installing-Stardog) to install a Stardog database server.
 
-3. Clone this repository onto your disk. 
+4. Clone this repository onto your disk. 
 
    ```bash
    git clone https://github.com/Mari-Wie/ArchCNL.git
    ```
-# Import the project into Eclipse as a Maven project. 
+5. Import the project into Eclipse as a Maven project. 
    Make sure that all modules, `org.architecture.cnl.parent`, and `org.architecture.cnl` are imported as their own projects by Eclipse (they should be visible as separate projects in the `Package Explorer` view). If this is not the case, you have to import them manually one by one.
 
-4. ArchCNL uses Maven for dependency management and build configuration. You can build ArchCNL by executing `mvn clean package` in a terminal from the project's root directoy (you must install Maven for this approach), or by right-clicking on the `archcnl` project in the Eclipse `Project Explorer`, then selecting `Run As...->Maven build...`, and finally typing `clean package` into the `Goals` field (does not require that Maven is installed locally, as recent Eclipse versions come with Maven out of the box). Make sure that you have an internet connection as Maven will download the dependencies automatically.
+6. ArchCNL uses Maven for dependency management and build configuration. You can build ArchCNL by executing `mvn clean package` in a terminal from the project's root directoy (you must install Maven for this approach), or by right-clicking on the `archcnl` project in the Eclipse `Project Explorer`, then selecting `Run As...->Maven build...`, and finally typing `clean package` into the `Goals` field (does not require that Maven is installed locally, as recent Eclipse versions come with Maven out of the box). Make sure that you have an internet connection as Maven will download the dependencies automatically.
 
-4. Before ArchCNL can be started, the Stardog instance must be started. To do so, start your Stardog Docker container.
+7. Before ArchCNL can be started, the Stardog instance must be started. To do so, start your Stardog Docker container.
 
-5. The previous step builds ArchCNL into a fat JAR, which contains all necessary dependencies. It can be found in the directory `toolchain/target` (`toolchain-<Version>.jar`). To execute it, follow the instructions [here](https://github.com/Mari-Wie/ArchCNL/wiki/User-Guide#execute-the-archcnl-jar). 
+8. The previous step builds ArchCNL into a fat JAR, which contains all necessary dependencies. It can be found in the directory `toolchain/target` (`toolchain-<Version>.jar`). To execute it, follow the instructions [here](https://github.com/Mari-Wie/ArchCNL/wiki/User-Guide#execute-the-archcnl-jar). 
 
 This will create two subdirectories in the directory from which the JAR is executed: `logs` and `temp`. `logs` contains the log file of the run. `temp` contains interim results and may be deleted after the end of execution.
 
