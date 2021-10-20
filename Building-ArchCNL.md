@@ -15,7 +15,10 @@ you have to install the latest 2.* version of both Xtext and Xtend via the Eclip
    Make sure that all modules, `org.architecture.cnl.parent`, and `org.architecture.cnl` are imported as their own projects by Eclipse.
 They should be visible as separate projects in the `Package Explorer` view. If this is not the case, you have to import them manually one by one. (Really? Isn't that just a view option - hierarchical vs flat?)
 
-6. ArchCNL uses Maven for dependency management and build configuration. You can build ArchCNL by executing `mvn clean package` in a terminal from the project's root directory (you must install Maven for this approach), or by right-clicking on the `archcnl` project in the Eclipse `Project Explorer`, then selecting `Run As...->Maven build...`, and finally typing `clean package` into the `Goals` field (does not require that Maven is installed locally, as recent Eclipse versions come with Maven out of the box). Make sure that you have an internet connection as Maven will download the dependencies automatically.
+6. ArchCNL uses Maven for dependency management and build configuration. 
+* You can build ArchCNL by executing `mvn clean package` in a terminal from the project's root directory (you must install Maven for this approach)
+* Or you can build ArchCNL by right-clicking on the `archcnl` project in the Eclipse `Project Explorer`, then selecting `Run As...->Maven build...`, and typing `clean package` into the `Goals` field. This does not require that Maven is installed locally as recent Eclipse versions come with Maven out of the box. 
+Make sure that you have an internet connection as Maven will download the dependencies automatically.
 
 7. Before ArchCNL can be started, the Stardog instance must be started. To do so, start your Stardog Docker container.
 
