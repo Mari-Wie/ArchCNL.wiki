@@ -16,6 +16,7 @@ The properties and classes are defined in the OWL namespace `http://arch-ont.org
 Parsers for object-oriented programming languages use the same ontology. These parsers are:
 
 - the Java parser,
+- the Kotlin parser,
 - more will be added.
 
 
