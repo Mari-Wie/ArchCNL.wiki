@@ -33,7 +33,7 @@ Make sure that your system satisfies the following requirements:
 ## Execute the ArchCNL JAR
 
 1. Open a terminal and switch to the directory in which the ArchCNL JAR is stored.
-2. Type `java -jar <name-of-the-jar> <options> <project-path> <rules-file>` where
+2. Type `java --add-opens java.base/java.lang=ALL-UNNAMED -jar <name-of-the-jar> <options> <project-path> <rules-file>` where
    - `<name-of-the-jar>` is the name of the ArchCNL JAR file,
    - `<project-path>` is the path to the project's Java source code directory for which architecture conformance checking should be performed,
    - `<rules-file>` is the path to the AsciiDoc-file which contains the architecture rules and architecture-to-code mapping rules (see below),
