@@ -45,7 +45,7 @@ Make sure that your system satisfies the following requirements:
 An example project is provided [here](https://github.com/Mari-Wie/OnionArchitectureDemo). After cloning the project, execute ArchCNL:
 
 ```bash
-java -jar <name-of-the-jar> <options> <path-to-the-example-project>/src <path-to-the-example-project>/architecture-documentation-onion.adoc
+java --add-opens java.base/java.lang=ALL-UNNAMED -jar <name-of-the-jar> <options> <path-to-the-example-project>/src <path-to-the-example-project>/architecture-documentation-onion.adoc
 ```
 
 The rule file (`architecture-documentation-onion.adoc`) defines two architecture rules, both are violated by the implementation. ArchCNL should detect both violations. Use Stardog Studio to explore the resulting ontology in the database. Further information on these violations is found there.
