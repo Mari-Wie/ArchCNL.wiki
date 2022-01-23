@@ -1,6 +1,13 @@
-## To run an application in docker container you has two options:
+# To run an application in docker container you has two options:
 1. Download docker image from repository and run docker-compose
 2. Build image local and run docker-compose
+
+# Prerequirements
+1. You have to put our Stardog license in dir `/var/opt/stardog`
+2. You have to install docker on your laptop or VM
+* for Linux (recommended): [Docker in Linux](https://docs.docker.com/engine/install/ubuntu/)
+* for Windows: [Docker in Windows](https://docs.docker.com/desktop/windows/install/)
+* for Mac: [Docker in Mac](https://docs.docker.com/desktop/mac/install/)
 
 # Option 1: Download docker image from repository and run docker-compose
 ## Preparing for image download 
