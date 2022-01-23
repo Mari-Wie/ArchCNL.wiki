@@ -6,6 +6,7 @@
 - [CNL Reference](https://github.com/Mari-Wie/ArchCNL/wiki/ArchCNL's-CNL)
 - [Conformance Check Ontology](https://github.com/Mari-Wie/ArchCNL/wiki/Conformance-Check-Ontology)
 - [Code Model Ontology](https://github.com/Mari-Wie/ArchCNL/wiki/Code-Model-Ontology)
+- [Run in Docker](https://github.com/Mari-Wie/ArchCNL/wiki/Run-Docker)
 
 [Developer Guide](https://github.com/Mari-Wie/ArchCNL/wiki/Developer-Guide)
 - [Building ArchCNL](https://github.com/Mari-Wie/ArchCNL/wiki/Building-ArchCNL)
