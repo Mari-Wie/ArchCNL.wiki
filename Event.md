@@ -9,4 +9,4 @@ Event - something that happend in the past.
 * immutable
 * package for application events: org.archcnl.application.event
 * package for domain events: org.archcnl.domain.event
-* name: contains: [What happaned in the past][Event], for example: StreetNameChangedEvent
+* name: contains: _[What happaned in the past][Event]_, for example: StreetNameChangedEvent
