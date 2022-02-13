@@ -6,3 +6,4 @@
 >* [Service](https://github.com/Mari-Wie/ArchCNL/wiki/Service)
 >* [Event](https://github.com/Mari-Wie/ArchCNL/wiki/Event)
 >* [Application Attribute](https://github.com/Mari-Wie/ArchCNL/wiki/Application-Attribute)
+>* [Factory](https://github.com/Mari-Wie/ArchCNL/wiki/Factory)
