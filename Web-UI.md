@@ -9,3 +9,4 @@
 >* [Factory](https://github.com/Mari-Wie/ArchCNL/wiki/Factory)
 >* [Presenter](https://github.com/Mari-Wie/ArchCNL/wiki/Presenter)
 >* [Model](https://github.com/Mari-Wie/ArchCNL/wiki/Model)
+>* [View](https://github.com/Mari-Wie/ArchCNL/wiki/View)
