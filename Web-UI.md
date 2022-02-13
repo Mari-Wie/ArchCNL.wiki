@@ -3,6 +3,7 @@
 # Architecture
 * [Ubiquitous language](https://github.com/Mari-Wie/ArchCNL/wiki/Ubiquitous-language)
 
+* [UI Guidelines](https://github.com/Mari-Wie/ArchCNL/wiki/UI-Guidelines)
 
 * [Building Blocks](https://github.com/Mari-Wie/ArchCNL/wiki/Building-Block)
 >* [Domain Entity](https://github.com/Mari-Wie/ArchCNL/wiki/Domain-Entity)
