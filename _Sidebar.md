@@ -27,5 +27,6 @@
 - [Notes on Stardog and SPARQL](https://github.com/Mari-Wie/ArchCNL/wiki/Notes-on-Stardog)
 - [Docker](https://github.com/Mari-Wie/ArchCNL/wiki/Docker)
 - [WebUI](https://github.com/Mari-Wie/ArchCNL/wiki/Web-UI)
+- [Git, FeatureBranch](https://github.com/Mari-Wie/ArchCNL/wiki/FeatureBranch)
 
 [Scientific Publications](https://github.com/Mari-Wie/ArchCNL/wiki/Scientific-Publications)
