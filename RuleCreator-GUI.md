@@ -1,4 +1,4 @@
-# Layout
+# Structure
 
 New architecture rules are created in the RuleCreatorView and its subcomponents. The rules are made out of a subject component and a verb component, both of which can have optional conditional components. All subcomponents implement the RuleComponentInterface, which declares the getRuleString() method.
 
@@ -36,4 +36,20 @@ The DefaultVerbComponent has a total of six Vaadin components that are shown or 
 
 To see which components should be shown the variable “currentState” should be called. CurrentState is an instance of the SelectionState enumeration where every state has a boolean array which corresponds to a component that should be shown. CurrentState is updated in the determineState method and the UI is updated in the updateUI method accordingly. 
 
+# Limitations
+## DefaultStatementComponent
 
+The grammar tree supports statements like: “_Relation_ equal-to _Concept_” in the part that is implemented by the defaultStatementComponent. The current GUI only allows:
+* “_Relation_ equal-to a _Concept_”
+* “_Relation_ equal-to an _Concept_”
+
+Equal-to a, equal-to an and equal-to “blank” are functionally equivalent. Meaning this is only a minor limitation. This was done to differentiate this selection branch to the: “_Relation_ equal-to _Variable_(Number/Char)”. The limitation is shown below with the red cross.
+
+![Limitation](https://user-images.githubusercontent.com/85446727/159874789-61b9432a-8cb6-4725-9954-8fee25e33530.png)
+
+## ConditionStatementComponent
+
+
+The entire grammar tree for the ConditionStatementComponent is achievable with the currently available GUI options. But at some points you may have to enter the name of the wanted concept into the VariableTextfield manually instead of having the auto-complete, drag-and-drop combobox option. For Instance for the lowest branch shown in the picture: “_Relation_ equal-to a _Concept_ A(Letter modifier)”, you would have to type in “_Concept_ Letter” manually into the available textfield. 
+
+![ConditionComponentSlim](https://user-images.githubusercontent.com/85446727/159877572-3a623d02-ea4b-4655-914e-4601dbf4dd35.png)
