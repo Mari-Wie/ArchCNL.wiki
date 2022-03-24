@@ -20,4 +20,5 @@
 >* [View](https://github.com/Mari-Wie/ArchCNL/wiki/View)
 >* [Component](https://github.com/Mari-Wie/ArchCNL/wiki/Component)
 >* [Widget](https://github.com/Mari-Wie/ArchCNL/wiki/Widget)
-* [Event structure](https://github.com/Mari-Wie/ArchCNL/wiki/Event_structure)
+>* [Event structure](https://github.com/Mari-Wie/ArchCNL/wiki/Event_structure)
+>* [Hierarchies](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
