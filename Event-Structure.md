@@ -1,4 +1,4 @@
-Inside the WebGUI vaadin-events are used to propergate messages between the compmonents.
+Inside the WebGUI vaadin-events are used to propergate messages between the compmonents.  
 For every GUI-Element that needs to emit, receive or refire events the following method is required to be added to the class:
 ```Java
 @Override
