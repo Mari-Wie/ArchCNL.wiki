@@ -36,8 +36,9 @@ public class RulesOptionRequestedEvent extends ComponentEvent<MainView> {
         return option;
     }
     \\caution this function was added for examples sake, will not be found in the code
-    \*Handling events can be done inside the event to prevent code bloat in the main- or other sub-presenter.
+    \** Handling events can be done inside the event to prevent code bloat in the main- or other sub-presenter.
     Take care not to pass domain related objects, this would cause coupling with the domain which must be avoided.
+**/
     void handleEvent(String domainObjectName){
         source.updateSomeName(domainObjectName);
     }
