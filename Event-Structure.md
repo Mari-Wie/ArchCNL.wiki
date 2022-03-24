@@ -13,7 +13,7 @@ Events are meant to be propagated from their source to a point where all require
 If for example a element (A) in the lowest layer of GUI-Elements needs itself, a component (B) in the middle of the layers and access to the domain (C)
 the resulting event chain could be realized with emitting a event from A and re-firing it until it reaches B where a new event is created that contains the references to A and B. This new event would then be re-fired until it reaches the main presenter (the only place where domain access should happen) where it could be properly processed. Any element that needs to be updated after the transaction the update function can be called in the main presented from the references inside the event.
 ## Updating separated components on the same layer
-For components that are on the same layer but have no connection to each other things get a bit more complicated.
+For components that are on the same layer but have no connection to each other, things get a bit more complicated.
 Lets assume the following structure:  
 ![image](https://user-images.githubusercontent.com/4548437/159882001-b6e9d63e-80a2-4156-a9ba-9afbeb90c601.png)  
 With this structure **Element1** emits a event where the domain is updated and **Element2** needs to be updated after the domain update.
