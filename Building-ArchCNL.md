@@ -17,7 +17,7 @@ They should be visible as separate projects in the `Package Explorer` view. If t
 
 6. ArchCNL uses Maven for dependency management and build configuration. 
 Make sure to have an active internet connection as Maven will download the dependencies automatically.
-* You can build ArchCNL by executing `mvn clean package` in a terminal from the project's root directory (you must install Maven for this approach)
+* You can build ArchCNL by executing `mvn clean install` in a terminal from the project's root directory (you must install Maven for this approach)
 * Or you can build ArchCNL by right-clicking on the `archcnl` project in the Eclipse `Project Explorer`, then selecting `Run As...->Maven build...`, and typing `clean package` into the `Goals` field. This does not require that Maven is installed locally as recent Eclipse versions come with Maven out of the box. 
 
 
