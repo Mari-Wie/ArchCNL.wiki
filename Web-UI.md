@@ -34,9 +34,10 @@
 ## GUI
 ### Events
 * [Event Structure](https://github.com/Mari-Wie/ArchCNL/wiki/EventStructure)
-### Files
-* [HierarchyView](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
-* [HierarchyEntryLayout](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
-* [HierarchyEntryLayoutFactory](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
+
 ### Views
 * [RuleCreator-GUI](https://github.com/Mari-Wie/ArchCNL/wiki/RuleCreator-GUI)
+* [HierarchyView](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
+### View Components
+* [HierarchyEntryLayout](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
+* [HierarchyEntryLayoutFactory](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
