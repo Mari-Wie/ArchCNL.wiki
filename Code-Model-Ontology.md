@@ -24,23 +24,23 @@ In the following, all properties and classes are defined in the OWL namespace `h
 
 ## Types
 
-![](https://raw.githubusercontent.com/Mari-Wie/ArchCNL/master/doc/images/famix-type-ontology.svg)
+![](https://user-images.githubusercontent.com/59056268/160842065-ba3e5c6e-ac59-4144-b58b-26830e4429fe.svg)
 
 ## Attributes/Fields
 
-![](https://github.com/Mari-Wie/ArchCNL/blob/master/doc/images/famix-attribute-ontology.svg)
+![](https://user-images.githubusercontent.com/59056268/160838056-a48cc016-dab5-4083-9d20-fff2459a305f.svg)
 
 ## Methods
 
-![](https://github.com/Mari-Wie/ArchCNL/blob/master/doc/images/famix-method-ontology.svg)
+![](https://user-images.githubusercontent.com/59056268/160842962-95e69ae5-f041-4605-87a4-900261a0ee8d.svg)
 
 ## Parameters
 
-![](https://github.com/Mari-Wie/ArchCNL/blob/master/doc/images/famix-parameter-ontology.svg)
+![](https://user-images.githubusercontent.com/59056268/160843829-e2060faa-66cd-4d74-9339-5c872aa09bd6.svg)
 
 ## Local Variables
 
-![](https://github.com/Mari-Wie/ArchCNL/blob/master/doc/images/famix-local-variable-ontology.svg)
+![](https://user-images.githubusercontent.com/59056268/160844610-8be9942c-2e4f-46df-af86-103391dc2951.svg)
 
 ## Namespaces
 
