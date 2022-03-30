@@ -43,11 +43,27 @@ See section [Design](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#
 # Use of Vaadin components
 Within the GUI we use a [TreeGrid](https://vaadin.com/api/platform/14.8.6/com/vaadin/flow/component/treegrid/TreeGrid.html) for most of the features the Hierarchy offers. The TreeGrid allows the display of hierarchical multi column grids with expandable and collapsible elements.
 Enabling of automatic construction of [HierarchyEntryLayouts](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/HierarchyEntryLayout.java) is done trough [TreeGrid.addComponentHierarchyColumn](https://vaadin.com/api/platform/14.8.6/com/vaadin/flow/component/treegrid/TreeGrid.html#addComponentHierarchyColumn-com.vaadin.flow.function.ValueProvider-) where the function   
-```  
+```java  
 public HierarchyEntryLayout createNewHierarchyEntry(HierarchyNode node) {
     HierarchyEntryLayout<T> newLayout = new HierarchyEntryLayout<T>(node);
     return newLayout;
 }
+```
+is used as the factory function for the TreeGrid. In the editable version of the Hierarchy the following function in EditableHierachyView.java overrides the former.
+```java
+@Override
+    public HierarchyEntryLayout createNewHierarchyEntry(HierarchyNode node) {
+        HierarchyEntryLayout<T> newLayout;
+        if (node.hasEntry() && node.getEntry().isEditable()) {
+            newLayout = new EditableHierarchyEntryLayout<T>(node);
+            newLayout.addListener(EditorRequestedEvent.class, this::fireEvent);
+            newLayout.addListener(DeleteHierarchyObjectRequestedEvent.class, this::fireEvent);
+        } else {
+            newLayout = new HierarchyEntryLayout<T>(node);
+        }
+        
+return newLayout;
+    }
 ```
 # Design
 ## Gui Component Design
