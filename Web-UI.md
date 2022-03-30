@@ -1,9 +1,10 @@
 # Content
-* [Architecture](https://github.com/Mari-Wie/ArchCNL/wiki/Web-UI#whole-architecture-picture)
+* [Architecture](https://github.com/Mari-Wie/ArchCNL/wiki/Web-UI#architecture)
 * [Module Documentation](https://github.com/Mari-Wie/ArchCNL/wiki/Web-UI#module-documentation)
-# Whole architecture picture
-![image](https://user-images.githubusercontent.com/28961012/153772825-e685fb55-1b98-41da-ae99-81fa903250d1.png)
 # Architecture
+## Whole architecture picture
+![image](https://user-images.githubusercontent.com/28961012/153772825-e685fb55-1b98-41da-ae99-81fa903250d1.png)
+## Architecture Documentation
 * [Ubiquitous language](https://github.com/Mari-Wie/ArchCNL/wiki/Ubiquitous-language)
 
 * [UI Guidelines](https://github.com/Mari-Wie/ArchCNL/wiki/UI-Guidelines)
