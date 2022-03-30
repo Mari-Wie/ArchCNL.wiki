@@ -39,6 +39,8 @@
 * [RuleCreator-GUI](https://github.com/Mari-Wie/ArchCNL/wiki/RuleCreator-GUI)
 * [HierarchyView](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
 * [AndTripletEditor](https://github.com/Mari-Wie/ArchCNL/wiki/AndTripletEditor)
+* [ConceptEditor]()
+* [RelationEditor]()
 ### View Sub Components
 * [HierarchyEntryLayout](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
 * [HierarchyEntryLayoutFactory](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
