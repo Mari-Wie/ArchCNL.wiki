@@ -21,4 +21,4 @@ More detailed information on different topics is provided here:
 - [Rebuilding the CNL translator module `org.architecture.cnl`](https://github.com/Mari-Wie/ArchCNL/wiki/Rebuilding-the-Xtext-Grammar).
 
 Information on the GUI package
-- [WebGUI](https://github.com/Mari-Wie/ArchCNL/wiki/Writing-New-Parsers)
+- [WebGUI](https://github.com/Mari-Wie/ArchCNL/wiki/Web-UI)
