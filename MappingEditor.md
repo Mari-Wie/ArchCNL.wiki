@@ -1,5 +1,5 @@
-#MappingEditor
+#Mapping Editor
 
-#ConceptEditor
+#Concept Editor
 
-#RelationEditor
+#Relation Editor
