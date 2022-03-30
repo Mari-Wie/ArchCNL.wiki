@@ -28,6 +28,10 @@
 >* [Widget](https://github.com/Mari-Wie/ArchCNL/wiki/Widget)
 
 # Module Documentation
+## Domain
+* [HierarchyNode](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#hierarchy-domain-designs)
+* [HierarchyManager](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#hierarchy-domain-design)
+## GUI
 * [Event Structure](https://github.com/Mari-Wie/ArchCNL/wiki/EventStructure)
 * [Hierarchy View](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
 * [RuleCreator-GUI](https://github.com/Mari-Wie/ArchCNL/wiki/RuleCreator-GUI)
