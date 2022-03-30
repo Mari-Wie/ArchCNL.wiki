@@ -9,7 +9,7 @@
 [Emitted Events](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#emitted-events) 
 
 ***
-
+[HierarchyView in ArchCNL WebGUI](file:///home/oliverheidmann/docs/screenshots/hierarchyView.png)
 ## Hierarchy Overview
 In the Gui we offer the use of hierarchies for sorting and grouping Concepts and Relations.  
 The hierarchies are build to enable displaying Concepts and Relations and use Templates to provide a common design for
