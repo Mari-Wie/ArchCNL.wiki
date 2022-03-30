@@ -1,5 +1,6 @@
 # Content
 * [Architecture](https://github.com/Mari-Wie/ArchCNL/wiki/Web-UI#whole-architecture-picture)
+* [Module Documentation](https://github.com/Mari-Wie/ArchCNL/wiki/Web-UI#whole-architecture-picture)
 # Whole architecture picture
 ![image](https://user-images.githubusercontent.com/28961012/153772825-e685fb55-1b98-41da-ae99-81fa903250d1.png)
 # Architecture
