@@ -32,6 +32,11 @@
 * [HierarchyNode](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#hierarchy-domain-design)
 * [HierarchyManager](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#hierarchy-domain-design)
 ## GUI
+### Events
 * [Event Structure](https://github.com/Mari-Wie/ArchCNL/wiki/EventStructure)
-* [Hierarchy View](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
+### Files
+* [HierarchyView](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
+* [HierarchyEntryLayout](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
+* [HierarchyEntryLayoutFactory](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
+### Views
 * [RuleCreator-GUI](https://github.com/Mari-Wie/ArchCNL/wiki/RuleCreator-GUI)
