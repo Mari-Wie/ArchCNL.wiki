@@ -19,3 +19,6 @@ More detailed information on different topics is provided here:
 - [OWL reference at W3](https://www.w3.org/TR/owl-ref/)
 - [How to develop new input parsers](https://github.com/Mari-Wie/ArchCNL/wiki/Writing-New-Parsers).
 - [Rebuilding the CNL translator module `org.architecture.cnl`](https://github.com/Mari-Wie/ArchCNL/wiki/Rebuilding-the-Xtext-Grammar).
+
+Information on the GUI package
+- [WebGUI](https://github.com/Mari-Wie/ArchCNL/wiki/Writing-New-Parsers)
