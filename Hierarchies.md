@@ -9,7 +9,7 @@
 [Emitted Events](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#emitted-events) 
 
 ***
-<img src="https://user-images.githubusercontent.com/4548437/160854253-7ed2db2a-057b-4c9f-b0e7-a135006f27ba.png" width="100" height="100">
+<img src="https://user-images.githubusercontent.com/4548437/160854253-7ed2db2a-057b-4c9f-b0e7-a135006f27ba.png" width="400" height="400">
 
 ## Hierarchy Overview
 In the Gui we offer the use of hierarchies for sorting and grouping Concepts and Relations.  
