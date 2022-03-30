@@ -29,7 +29,7 @@
 
 # Module Documentation
 ## Domain
-* [HierarchyNode](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#hierarchy-domain-designs)
+* [HierarchyNode](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#hierarchy-domain-design)
 * [HierarchyManager](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#hierarchy-domain-design)
 ## GUI
 * [Event Structure](https://github.com/Mari-Wie/ArchCNL/wiki/EventStructure)
