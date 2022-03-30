@@ -23,5 +23,5 @@
 
 # Module Documentation
 * [Event Structure](https://github.com/Mari-Wie/ArchCNL/wiki/EventStructure)
-* [Hierarchies](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
+* [Hierarchy View](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
 * [RuleCreator-GUI](https://github.com/Mari-Wie/ArchCNL/wiki/RuleCreator-GUI)
