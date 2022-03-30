@@ -42,7 +42,11 @@ See section [Design](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#
 
 # Use of Vaadin components
 Within the GUI we use a [TreeGrid](https://vaadin.com/api/platform/14.8.6/com/vaadin/flow/component/treegrid/TreeGrid.html) for most of the features the Hierarchy offers. The TreeGrid allows the display of hierarchical multi column grids with expandable and collapsible elements.
-Enabling of automatic construction of [HierarchyEntryLayouts](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/HierarchyEntryLayout.java) is done trough [TreeGrid.addComponentHierarchyColumn](https://vaadin.com/api/platform/14.8.6/com/vaadin/flow/component/treegrid/TreeGrid.html#addComponentHierarchyColumn-com.vaadin.flow.function.ValueProvider-) where the function https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/HierarchyView.java#L37-L40 
+Enabling of automatic construction of [HierarchyEntryLayouts](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/HierarchyEntryLayout.java) is done trough [TreeGrid.addComponentHierarchyColumn](https://vaadin.com/api/platform/14.8.6/com/vaadin/flow/component/treegrid/TreeGrid.html#addComponentHierarchyColumn-com.vaadin.flow.function.ValueProvider-) where the function     public ''' HierarchyEntryLayout createNewHierarchyEntry(HierarchyNode node) {
+        HierarchyEntryLayout<T> newLayout = new HierarchyEntryLayout<T>(node);
+        return newLayout;
+    }
+'''
 # Design
 ## Gui Component Design
 
