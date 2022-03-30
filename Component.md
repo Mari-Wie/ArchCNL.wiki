@@ -3,5 +3,5 @@ interactive building blocks for creating a user interface. Is a part of the view
 * can have syntatic validation
 * package: org.archcnl.ui 
 * specific component - in the same package with view, model and presenter 
-* in common package if component is reusabel
+* in common package if component is reusable
 * name: _[view name][Component]_, for example: QueryComponent
