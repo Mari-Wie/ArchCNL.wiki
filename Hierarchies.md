@@ -1,7 +1,7 @@
 # Hierarchies for Relations and Concepts
 ### Content
 [Hierarchy Overview](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#design)  
-[Vaadin Components](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#use-of-vaadin-components)  
+[Use of Vaadin Components and Features](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#use-of-vaadin-components-and-features)  
 [Design](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#design)  
 [GUI Component Design](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#gui-component-design)  
 [Hierarchy Domain Design](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#hierarchy-domain-design)  
@@ -19,28 +19,28 @@ both types of hierarchies. The data is provided by the domain in form of a List 
 
 ### File List
 The Hierarchies are build from the following classes:
-### GUI
-* Top Component for Hierarchies. See [Feature List](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#feature-list)   for more details  
+* GUI
+  * Top Component for Hierarchies. See [Feature List](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#feature-list)   for more details  
 [HierarchyView.java](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/HierarchyView.java)
-* A extension of HierarchyView that overwrites the construction function for creating Hierarchy elements   
+  * A extension of HierarchyView that overwrites the construction function for creating Hierarchy elements   
 [EditableHierarchyView.java](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/EditableHierarchyView.java)  
-* Default Hierarchy Element with pop up description  
+  * Default Hierarchy Element with pop up description  
 [HierarchyEntryLayout.java](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/HierarchyEntryLayout.java)  
-* An extended Hierarchy Element with delete and edit functionality  
+  * An extended Hierarchy Element with delete and edit functionality  
 [EditableHierarchyEntryLayout.java](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/EditableHierarchyEntryLayout.java)  
 
-* Factory Class for construction of three HierarchyEntryLayout types  
+  * Factory Class for construction of three HierarchyEntryLayout types  
 [HierarchyEntryLayoutFactory.java](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/HierarchyEntryLayoutFactory.java)
-### Domain
-* Manager for Hierarchies. Contains a list of root nodes. Used through Concept and Relation managers  
+* Domain
+  * Manager for Hierarchies. Contains a list of root nodes. Used through Concept and Relation managers  
 [HierarchyManager.java](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/domain/common/HierarchyManager.java)
-* Basic component for the Hierarchy.  
+  * Basic component for the Hierarchy.  
 [HierarchyNode.java](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/domain/common/HierarchyNode.java)
 
 See section [Design](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#design) for more Details
 
 
-# Use of Vaadin components
+# Use of Vaadin Components and Features
 Within the GUI we use a [TreeGrid](https://vaadin.com/api/platform/14.8.6/com/vaadin/flow/component/treegrid/TreeGrid.html) for most of the features the Hierarchy offers. The TreeGrid allows the display of hierarchical multi column grids with expandable and collapsible elements.
 Enabling of automatic construction of [HierarchyEntryLayouts](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/HierarchyEntryLayout.java) is done trough [TreeGrid.addComponentHierarchyColumn](https://vaadin.com/api/platform/14.8.6/com/vaadin/flow/component/treegrid/TreeGrid.html#addComponentHierarchyColumn-com.vaadin.flow.function.ValueProvider-) where the function   
 ```java  
@@ -52,18 +52,17 @@ public HierarchyEntryLayout createNewHierarchyEntry(HierarchyNode node) {
 is used as the factory function for the TreeGrid. In the editable version of the Hierarchy the following function in EditableHierachyView.java overrides the former.
 ```java
 @Override
-    public HierarchyEntryLayout createNewHierarchyEntry(HierarchyNode node) {
-        HierarchyEntryLayout<T> newLayout;
-        if (node.hasEntry() && node.getEntry().isEditable()) {
-            newLayout = new EditableHierarchyEntryLayout<T>(node);
-            newLayout.addListener(EditorRequestedEvent.class, this::fireEvent);
-            newLayout.addListener(DeleteHierarchyObjectRequestedEvent.class, this::fireEvent);
-        } else {
-            newLayout = new HierarchyEntryLayout<T>(node);
-        }
-        
-return newLayout;
-    }
+public HierarchyEntryLayout createNewHierarchyEntry(HierarchyNode node) {
+    HierarchyEntryLayout<T> newLayout;
+    if (node.hasEntry() && node.getEntry().isEditable()) {
+        newLayout = new EditableHierarchyEntryLayout<T>(node);
+        newLayout.addListener(EditorRequestedEvent.class, this::fireEvent);
+        newLayout.addListener(DeleteHierarchyObjectRequestedEvent.class, this::fireEvent);
+    } else {
+        newLayout = new HierarchyEntryLayout<T>(node);
+    }     
+    return newLayout;
+}
 ```
 # Design
 ## Gui Component Design
