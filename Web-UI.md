@@ -1,5 +1,5 @@
 # TEMPORARY: TO BE SORTED
-[HCode-Model-Ontology](https://github.com/Mari-Wie/ArchCNL/wiki/Code-Model-Ontology)
+[Code-Model-Ontology](https://github.com/Mari-Wie/ArchCNL/wiki/Code-Model-Ontology)
 # Content
 * [Architecture](https://github.com/Mari-Wie/ArchCNL/wiki/Web-UI#architecture)
 * [Module Documentation](https://github.com/Mari-Wie/ArchCNL/wiki/Web-UI#module-documentation)
