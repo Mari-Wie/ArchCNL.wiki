@@ -35,11 +35,11 @@
 ### Events
 * [Event Structure](https://github.com/Mari-Wie/ArchCNL/wiki/EventStructure)
 
-### Views
+### Main Views
 * [RuleCreator-GUI](https://github.com/Mari-Wie/ArchCNL/wiki/RuleCreator-GUI)
 * [HierarchyView](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
 * [AndTripletEditor](https://github.com/Mari-Wie/ArchCNL/wiki/AndTripletEditor)
-### View Components
+### View Sub Components
 * [HierarchyEntryLayout](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
 * [HierarchyEntryLayoutFactory](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
 * [ConceptAndRelationView](https://github.com/Mari-Wie/ArchCNL/wiki/ConceptAndRelationView)
