@@ -73,11 +73,13 @@ The OutputView uses a plain [HierarchyView](https://github.com/Mari-Wie/ArchCNL/
 This is realized through the Class [EditableHierarchyView](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/EditableHierarchyView.java) which extends the [HierarchyView](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/HierarchyView.java) by overriding the function seen in Section [Use of Vaadin Components and Features](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies#use-of-vaadin-components-and-features). Control of how to build either plain or editable [HierarchyView](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/HierarchyView.java) is used in the layout which shows both types of Views [ConceptAndRelationView](https://github.com/Mari-Wie/ArchCNL/wiki/ConceptAndRelationView).
 
 ### HierarchyEntryLayouts
+These components are used to control the visuals and the edit functionality of the hierarchy entries.
+They provide delte and edit events and the general look of the entry inside the [TreeGrid](https://vaadin.com/api/platform/14.8.6/com/vaadin/flow/component/treegrid/TreeGrid.html)
 
 ### HierarchyEntryFactory
 The HierarchyEntryFactory was added to have a single place where the three types of hierarchy entries are constructed.
 Three types are required to handle the cases: 
-* Separator: a node with no entry, only for organizational purpose. Allows deletion.
+* Separator Node: a node with no entry, only for organizational purpose. Allows deletion if number of Children is 0.
 * Editable Node: a node that can be edited and deleted
 * Static Node: a node that can not be deleted or added, used for default Relations/Concepts
 A class hierarchy was seen as unnecessary as a Factory is a simpler and less complex method to solve the problem.
