@@ -81,7 +81,8 @@ This is realized through the Class [EditableHierarchyView](https://github.com/Ma
 
 ### HierarchyEntryLayouts
 These components are used to control the visuals and the edit functionality of the hierarchy entries.
-They provide delte and edit events and the general look of the entry inside the [TreeGrid](https://vaadin.com/api/platform/14.8.6/com/vaadin/flow/component/treegrid/TreeGrid.html)
+They provide delte and edit events and the general look of the entry inside the [TreeGrid](https://vaadin.com/api/platform/14.8.6/com/vaadin/flow/component/treegrid/TreeGrid.html) as well as the popup description. See [Use of Vaadin Components and Features](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies#use-of-vaadin-components-and-features) for how they are constructed inside the grid.
+Outside the construction of the [TreeGrid](https://vaadin.com/api/platform/14.8.6/com/vaadin/flow/component/treegrid/TreeGrid.html) these are only used in their own events and as such replacement of this layout, if necessary, should not be an issue. They are constructed through a [HierarchyEntryFactory]((https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies#hierarchyEntryFactory)
 
 ### HierarchyEntryFactory
 The HierarchyEntryFactory was added to have a single place where the three types of hierarchy entries are constructed.
