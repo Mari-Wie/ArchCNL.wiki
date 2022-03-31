@@ -69,7 +69,7 @@ public HierarchyEntryLayout createNewHierarchyEntry(HierarchyNode node) {
 The HierarchyView is build out of 3 members:  the TreeGrid, a list of roots and a member for registering a dragged object.
 HierarchyViews extend [RulesOrMappingEditorView](https://github.com/Mari-Wie/ArchCNL/wiki/RulesOrMappingEditorView) to have a common "New <Concept|Relation> button. The View is Templated to allow Concepts and Relations to use the same mechanics.
 The OutputView uses a plain HierarchyView where the Input needs additional features for adding and editing Concepts and Relations.
-This is realized through the Class EditableHierarchyView which extends the HierarchyView by overriding the function seen in Section [Use of Vaadin Components and Features](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies#use-of-vaadin-components-and-features)
+This is realized through the Class EditableHierarchyView which extends the HierarchyView by overriding the function seen in Section [Use of Vaadin Components and Features](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies#use-of-vaadin-components-and-features). Control of how to build either plain or editable HierarchyView is used in the layout which shows both types of Views [ConceptAndRelationView](https://github.com/Mari-Wie/ArchCNL/wiki/ConceptAndRelationView).
 
 
 ## Hierarchy Domain Design
