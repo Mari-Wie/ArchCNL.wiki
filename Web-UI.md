@@ -39,7 +39,7 @@
 
 ### Main Views
 * [RuleCreator-GUI](https://github.com/Mari-Wie/ArchCNL/wiki/RuleCreator-GUI)
-* [AndTripletsEditor](https://github.com/Mari-Wie/ArchCNL/wiki/AndTripletEditor)
+* [AndTripletsEditor](https://github.com/Mari-Wie/ArchCNL/wiki/AndTripletsEditor)
 * [ConceptEditor](https://github.com/Mari-Wie/ArchCNL/wiki/MappingEditor#relation-editor)
 * [RelationEditor](https://github.com/Mari-Wie/ArchCNL/wiki/MappingEditor#concept-editor)
 ### View Sub Components
