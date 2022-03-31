@@ -1,12 +1,11 @@
 # Hierarchies for Relations and Concepts
 ### Content
-[Hierarchy Overview](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#design)  
-[Use of Vaadin Components and Features](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#use-of-vaadin-components-and-features)  
+[Hierarchy Overview](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/hierarchy_overview)  
+[Use of Vaadin Components and Features](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#use-of-vaadin-components-and-features)  
 [Design](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#design)  
-[GUI Component Design](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#gui-component-design)  
-[Hierarchy Domain Design](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#hierarchy-domain-design)  
-[Feature List](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#feature-list)   
-[Emitted Events](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#emitted-events) 
+[GUI Component Design](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#gui-component-design)  
+[Hierarchy Domain Design](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#hierarchy-domain-design)  
+[Feature List](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#feature-list)   
 
 ***
 
@@ -79,10 +78,21 @@ The [HierarchyView](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b197168962
 The OutputView uses a plain [HierarchyView](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/HierarchyView.java) where the Input needs additional features for adding and editing Concepts and Relations.
 This is realized through the Class [EditableHierarchyView](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/EditableHierarchyView.java) which extends the [HierarchyView](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/HierarchyView.java) by overriding the function seen in Section [Use of Vaadin Components and Features](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies#use-of-vaadin-components-and-features). Control of how to build either plain or editable [HierarchyView](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/HierarchyView.java) is used in the layout which shows both types of Views [ConceptAndRelationView](https://github.com/Mari-Wie/ArchCNL/wiki/ConceptAndRelationView).
 
+Emitted Events
+* NodeAddRequestedEvent
+* DeleteHierarchyObjectRequestedEvent
+* GridUpdateRequestedEvent
+* EditorRequestedEvent
+
 ### HierarchyEntryLayouts
 These components are used to control the visuals and the edit functionality of the hierarchy entries.
 They provide delte and edit events and the general look of the entry inside the [TreeGrid](https://vaadin.com/api/platform/14.8.6/com/vaadin/flow/component/treegrid/TreeGrid.html) as well as the popup description. See [Use of Vaadin Components and Features](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies#use-of-vaadin-components-and-features) for how they are constructed inside the grid.
 Outside the construction of the [TreeGrid](https://vaadin.com/api/platform/14.8.6/com/vaadin/flow/component/treegrid/TreeGrid.html) these are only used in their own events and as such replacement of this layout, if necessary, should not be an issue. They are constructed through a [HierarchyEntryFactory](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies#hierarchyEntryFactory)
+
+Emitted Events
+* ConceptGridUpdateRequestedEvent
+* RelationGridUpdateRequestedEvent
+* ConceptHierarchySwapRequestedEvent
 
 ### HierarchyEntryFactory
 The HierarchyEntryFactory was added to have a single place where the three types of hierarchy entries are constructed.
@@ -131,8 +141,3 @@ Right now the nodes entry is a reference which can be null in case of a node bei
     * Child nodes are added to first available node one level above the deleted node
 * Editing of separator node names
 
-### Emitted Events
-    NodeAddRequestedEvent
-    DeleteHierarchyObjectRequestedEvent
-    GridUpdateRequestedEvent
-    EditorRequestedEvent
