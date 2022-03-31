@@ -11,7 +11,7 @@
 
 ## Hierarchy Overview
 <img align="right" src="https://user-images.githubusercontent.com/4548437/160854253-7ed2db2a-057b-4c9f-b0e7-a135006f27ba.png" width="420" height="350">
-In the Gui we offer the use of hierarchies for sorting and grouping Concepts and Relations.  
+In the Gui we offer the use of hierarchies for sorting and grouping [Concepts and Relations](https://github.com/Mari-Wie/ArchCNL/wiki/Concept-and-Relations).  
 The hierarchies are build to enable displaying Concepts and Relations and use Templates to provide a common design for
 both types of hierarchies. The data is provided by the domain in form of a list of root nodes. The children contained in the  nodes provide the hierarchy. The list is used recursively to populate the View. Elements of the View can be dragged and dropped onto Vaadin elements where they are identified by their name. Drop targets have the task to discern if the dropped component is applicable to them. Updates are done through resetting the list of root nodes. On reset the view is then newly populated with the updated data. Extra steps have been implemented to keep expanded nodes expanded on refresh. The used Vaadin components do not provide this feature on their own. What they do provide is the option to reduce the content of the view to a selection of components. In the context of this the selection process is matching the node names to a search field positioned inside the hierarchy view.  
 
