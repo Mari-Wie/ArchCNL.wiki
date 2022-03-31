@@ -42,7 +42,7 @@ When you have some concept or relation named `X` in your architecture rules, its
 
 where `condition`s are OWL-tuples or predicates and `<conclusion>` is an OWL tuple. In natural language, such a rule means that if all conditions are true, then the conclusion is also true. It is allowed to have multiple rules with the same `<rule-name>`. In this case, the "overall rule" is true, if any of the rules with its name evaluates to true.
 
-A further extension is that variables can be used in the OWL-tuples. Variables start with a question mark `?<variable-name>`. The relations and OWL classes which can be used in the mapping rules depend on your installed plugins/parsers. For instance, when you have a parser that defines some OWL class `famix:FamixClass`, you can write a condition like `(?class rdf:type famix:Class)`.
+A further extension is that variables can be used in the OWL-tuples. Variables start with a question mark `?<variable-name>`. The relations and OWL classes which can be used in the mapping rules depend on your installed plugins/parsers. For instance, when you have a parser that defines some OWL class `famix:FamixClass`, you can write a condition like `(?class rdf:type famix:Class)`. To get an overview about what OWL classes and relations are present in your database or to check your created mappings you can explore the Stardog database like it is explained [here](https://github.com/Mari-Wie/ArchCNL/wiki/Exploring-the-Ontology).
 
 ### Jena
 
