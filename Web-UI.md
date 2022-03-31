@@ -41,6 +41,8 @@
 ### Main Views
 * [RuleCreator-GUI](https://github.com/Mari-Wie/ArchCNL/wiki/RuleCreator-GUI)
 * [Mapping Editor](https://github.com/Mari-Wie/ArchCNL/wiki/Mapping-Editor)
+* [Qustom Query Editor](https://github.com/Mari-Wie/ArchCNL/wiki/Query-Editors#custom-query-editor)
+* [Free Text Query Editor](https://github.com/Mari-Wie/ArchCNL/wiki/Query-Editors#free-text-query-editor)
 ### View Sub Components
 * [HierarchyView](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
 * [HierarchyEntryLayout](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
