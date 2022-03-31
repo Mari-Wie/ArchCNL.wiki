@@ -33,7 +33,7 @@ The Hierarchies are build from the following classes:
   * Basic component for the Hierarchy.  
 [HierarchyNode.java](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/domain/common/HierarchyNode.java)
 
-See section [Design](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#design) for more Details
+See section [Design](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#design) for more Details
 
 
 # Use of Vaadin Components and Features
@@ -86,7 +86,7 @@ Emitted Events
 
 ### HierarchyEntryLayouts
 These components are used to control the visuals and the edit functionality of the hierarchy entries.
-They provide delte and edit events and the general look of the entry inside the [TreeGrid](https://vaadin.com/api/platform/14.8.6/com/vaadin/flow/component/treegrid/TreeGrid.html) as well as the popup description. See [Use of Vaadin Components and Features](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies#use-of-vaadin-components-and-features) for how they are constructed inside the grid.
+They provide delte and edit events and the general look of the entry inside the [TreeGrid](https://vaadin.com/api/platform/14.8.6/com/vaadin/flow/component/treegrid/TreeGrid.html) as well as the popup description. See [Use of Vaadin Components and Features](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#use-of-vaadin-components-and-features) for how they are constructed inside the grid.
 Outside the construction of the [TreeGrid](https://vaadin.com/api/platform/14.8.6/com/vaadin/flow/component/treegrid/TreeGrid.html) these are only used in their own events and as such replacement of this layout, if necessary, should not be an issue. They are constructed through a [HierarchyEntryFactory](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies#hierarchyEntryFactory)
 
 Emitted Events
@@ -108,7 +108,7 @@ In case of a node representing a Concept or Relation the text of the node is the
 
 [HierarchyNodes](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/domain/common/HierarchyNode.java) do not contain a reference to their parent. Adding this reference was seen as source of potential complexity and error source. The drawback of this decision is that for finding a parent node, which is necessary in some cases, the whole hierarchy has to be searched until a node is found which contains the node which parent is sought.  
 
-Further the decision was made to not introduce special cases for root nodes inside the [HierarchyNodes](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/domain/common/HierarchyNode.java)/HierarchyNode.java). The special cases needed for this are handled in the [HierarchyManager](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/domain/common/HierarchyNode.java)/HierarchyManager.java) where a list of root nodes is maintained.
+Further the decision was made to not introduce special cases for root nodes inside the [HierarchyNodes](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/domain/common/HierarchyNode.java)/HierarchyNode.java). The special cases needed for this are handled in the [HierarchyManager](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/domain/common/HierarchyNode.java) where a list of root nodes is maintained.
 This was done to keep a simple structure with one java type of nodes and to not have to handle multiple classes.
 
 The [Concept](https://github.com/Mari-Wie/ArchCNL/wiki/Domain-Managers#conceptmanager) and [RelationManager](https://github.com/Mari-Wie/ArchCNL/wiki/Domain-Managers#relationmanager) each extend the [HierarchyManager](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/domain/common/HierarchyManager.java) which results in them having a regular [TreeMap](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/TreeMap.html)
@@ -132,7 +132,7 @@ Right now the nodes entry is a reference which can be null in case of a node bei
 * All default Elements can not be deleted
 * Additionally created separator nodes via the Add Button currently can only be deleted when they have no children
 * Default Elements can not be Edited
-* Collapsed and Expanded status of elements is [saved](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#use-of-vaadin-components) and reinstated on refresh
+* Collapsed and Expanded status of elements is [saved](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#use-of-vaadin-components) and reinstated on refresh
 ## Planned Features
 * Save and load of hierarchies into the project files
 * Undo-Redo for deletions and moves
