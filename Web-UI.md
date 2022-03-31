@@ -31,6 +31,8 @@
 ## Domain
 * [HierarchyNode](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#hierarchy-domain-design)
 * [HierarchyManager](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#hierarchy-domain-design)
+* [ConceptManager](https://github.com/Mari-Wie/ArchCNL/wiki/Domain-Managers#conceptmanager)
+* [RelationManager](https://github.com/Mari-Wie/ArchCNL/wiki/Domain-Managers#relationmanager)
 ## GUI
 ### Events
 * [Event Structure](https://github.com/Mari-Wie/ArchCNL/wiki/EventStructure)
