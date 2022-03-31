@@ -29,3 +29,7 @@ If you need more information, view the [Stardog documentation](https://docs.star
 ## Stardog Studio
 
 Stardog Studio allows to explore the Stardog database and to execute SPARQL queries (example queries are provided in the repository). It is browser-based. Its usage is documented [here](https://docs.stardog.com/stardog-applications/studio/). 
+
+## Stardog Explorer
+
+Stardog Explorer allows to explore the Stardog database by easily examining the relations of concepts to other concepts. It is browser-based. A short guide to use it is documented [here](https://github.com/Mari-Wie/ArchCNL/wiki/Exploring-the-Ontology). 
