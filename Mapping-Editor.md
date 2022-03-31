@@ -1,6 +1,6 @@
 # Mapping Editor
 
-The mapping editor is used for the creation of concepts and relations.
+The mapping editor is used as a abstract base for the creation of the concepts and relations editors. 
 
 Mappings consist of a when-part and a then-part. Die then-part applies when the statements from the when-part are fulfilled. The mappings of concepts and relations only differ in the then-part. The similarities are captured in the common super-class Mapping respectively MappingEditor. A mapping can have multiple or-connected blocks. Each block consists of and-connected triplets. A triplet represents an RDF-triple in the web-ui. The structure of the mapping model and the related UI building blocks depends strongly on the overarching domain model.
 
