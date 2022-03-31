@@ -2,7 +2,7 @@
 ### Content
 [Hierarchy Overview](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/hierarchy_overview)  
 [Use of Vaadin Components and Features](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#use-of-vaadin-components-and-features)  
-[Design](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#design)  
+[Design](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#design)  
 [GUI Component Design](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#gui-component-design)  
 [Hierarchy Domain Design](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#hierarchy-domain-design)  
 [Feature List](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#feature-list)   
@@ -19,7 +19,7 @@ both types of hierarchies. The data is provided by the domain in form of a list 
 ### File List
 The Hierarchies are build from the following classes:
 * GUI
-  * Top Component for Hierarchies. See [Feature List](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#feature-list)   for more details  
+  * Top Component for Hierarchies. See [Feature List](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#feature-list)   for more details  
 [HierarchyView.java](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/HierarchyView.java)
   * A extension of HierarchyView that overwrites the construction function for creating Hierarchy elements   
 [EditableHierarchyView.java](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/EditableHierarchyView.java)  
