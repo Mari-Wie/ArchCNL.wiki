@@ -1,6 +1,6 @@
 # Hierarchies for Relations and Concepts
 ### Content
-[Hierarchy Overview](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/hierarchy_overview)  
+[Hierarchy Overview](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#hierarchy_overview)  
 [Use of Vaadin Components and Features](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#use-of-vaadin-components-and-features)  
 [Design](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#design)  
 [GUI Component Design](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#gui-component-design)  
