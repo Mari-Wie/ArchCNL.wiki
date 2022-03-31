@@ -1,3 +1,0 @@
-# ProjektManager
-# ConceptManager
-# RelationManager
