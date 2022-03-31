@@ -12,7 +12,7 @@ This way the editor enforces conformance to the Apache Jena syntax of mappings. 
 * [MappingEditorView](https://github.com/Mari-Wie/ArchCNL/blob/master/web-ui/src/main/java/org/archcnl/ui/inputview/rulesormappingeditorview/mappingeditor/MappingEditorView.java)
 
 # Concept and Editor View
-These extensions of the [MappingEditor] classes define how the specific editors are constructed and how to verify and get the results.
+These extensions of the [MappingEditor](https://github.com/Mari-Wie/ArchCNL/wiki/Mapping-Editor/#mapping-editor) classes define how the specific editors are constructed and how to verify and get the results.
 
 ## Concept Editor
 * [ConceptEditorPresenter](https://github.com/Mari-Wie/ArchCNL/blob/master/web-ui/src/main/java/org/archcnl/ui/inputview/rulesormappingeditorview/mappingeditor/concepteditor/ConceptEditorPresenter.java)
