@@ -11,4 +11,4 @@ This can be done via the "Connect to Stardog" button at the top of the stardog s
 For the default ArchCNL database the following parameters should be used:  
 User: admin  
 Password: admin  
-Endpoint: http://localhost:5820  
+Endpoint: `http://localhost:5820`  
