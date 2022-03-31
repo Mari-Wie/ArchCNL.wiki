@@ -5,6 +5,8 @@ However, the semantics of nouns like _Aggregate_ or _DomainRing_ greatly differ 
 
 Concepts and Relations can also differ by the ontology they are defined in. This is modelled in the inheritance structure below the abstract classes Concept and Relation in the model of the web-ui. A concept from the famix ontology is represented by an object of a different class than a conformance concept like ArchitectureViolation.
 A special case in the inheritance structure are CustomConcept und CustomRelation. These classes require a manual mapping to the represented architectural elements.
+![image](https://user-images.githubusercontent.com/4548437/161063640-a5adca7b-9c0c-45b9-8c68-45c35c9b20ca.png)
+
 
 All predefined concepts and relations and the ones defined by the user are managed in the ConceptManager respectively the RelationManager. Instances of these classes are manages directly by the MainPresenter of the web-ui. This prevents the creation of duplicates and can be used to supply both the mapping and rule editors on the input side as well as the query editor in the output side with filtered lists of the available concepts and relations for both sides. For example an ConformanceConcept like ArchitectureViolation has no place in mappings and thus must be filtered. 
 
