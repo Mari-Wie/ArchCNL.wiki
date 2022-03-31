@@ -95,7 +95,7 @@ Emitted Events
 * ConceptHierarchySwapRequestedEvent
 
 ### HierarchyEntryFactory
-The HierarchyEntryFactory was added to have a single place where the three types of hierarchy entries are constructed.
+The [HierarchyEntryFactory](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies#hierarchyEntryFactory) was added to have a single place where the three types of hierarchy entries are constructed.
 Three types are required to handle the cases: 
 * Separator Node: a node with no entry, only for organizational purpose. Allows deletion if number of Children is 0.
 * Editable Node: a node that can be edited and deleted
@@ -108,8 +108,10 @@ In case of a node representing a Concept or Relation the text of the node is the
 
 [HierarchyNodes](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/domain/common/HierarchyNode.java) do not contain a reference to their parent. Adding this reference was seen as source of potential complexity and error source. The drawback of this decision is that for finding a parent node, which is necessary in some cases, the whole hierarchy has to be searched until a node is found which contains the node which parent is sought.  
 
-Further the decision was made to not introduce special cases for root nodes inside the [HierarchyNodes](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/domain/common/HierarchyNode.java)/HierarchyNode.java). The special cases needed for this are handled in the [HierarchyManager](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/domain/common/HierarchyNode.java) where a list of root nodes is maintained.
+Further the decision was made to not introduce special cases for root nodes inside the [HierarchyNodes](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/domain/common/HierarchyNode.java). The special cases needed for this are handled in the [HierarchyManager](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/domain/common/HierarchyNode.java) where a list of root nodes is maintained.
 This was done to keep a simple structure with one java type of nodes and to not have to handle multiple classes.
+
+Templatization of the Concept and Relations was made possible throgh [HierarchyObject](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/domain/common/conceptsandrelations/HierarchyObject.java)
 
 The [Concept](https://github.com/Mari-Wie/ArchCNL/wiki/Domain-Managers#conceptmanager) and [RelationManager](https://github.com/Mari-Wie/ArchCNL/wiki/Domain-Managers#relationmanager) each extend the [HierarchyManager](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/domain/common/HierarchyManager.java) which results in them having a regular [TreeMap](https://docs.oracle.com/en/java/javase/11/docs/api/java.base/java/util/TreeMap.html)
 of their own, containing a list of existing Concepts/Relations, in addition to the [HierarchyManagers](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/domain/common/HierarchyManager.java) list of roots and in turn hierarchy. This doubles the references needed to be stored but allows to treat the [HierarchyManager](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/domain/common/HierarchyManager.java) as a sort of add on instead of a required feature. Slight modifications of the managers is required to remove the hierarchies if required. 
