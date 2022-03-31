@@ -24,11 +24,8 @@ The Hierarchies are build from the following classes:
 [HierarchyView.java](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/HierarchyView.java)
   * A extension of HierarchyView that overwrites the construction function for creating Hierarchy elements   
 [EditableHierarchyView.java](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/EditableHierarchyView.java)  
-  * Default Hierarchy Element with pop up description  
+  * Default Hierarchy Element with pop up description and edit and delete functionality  
 [HierarchyEntryLayout.java](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/HierarchyEntryLayout.java)  
-  * An extended Hierarchy Element with delete and edit functionality  
-[EditableHierarchyEntryLayout.java](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/EditableHierarchyEntryLayout.java)  
-
   * Factory Class for construction of three HierarchyEntryLayout types  
 [HierarchyEntryLayoutFactory.java](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/HierarchyEntryLayoutFactory.java)
 * Domain
@@ -44,25 +41,35 @@ See section [Design](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/_edit#
 Within the GUI we use a [TreeGrid](https://vaadin.com/api/platform/14.8.6/com/vaadin/flow/component/treegrid/TreeGrid.html) for most of the features the Hierarchy offers. The TreeGrid allows the display of hierarchical multi column grids with expandable and collapsible elements.
 Enabling of automatic construction of [HierarchyEntryLayouts](https://github.com/Mari-Wie/ArchCNL/blob/5e80b8e95b1971689624219993043ca5b25dddf8/web-ui/src/main/java/org/archcnl/ui/common/conceptandrelationlistview/HierarchyEntryLayout.java) is done trough [TreeGrid.addComponentHierarchyColumn](https://vaadin.com/api/platform/14.8.6/com/vaadin/flow/component/treegrid/TreeGrid.html#addComponentHierarchyColumn-com.vaadin.flow.function.ValueProvider-) where the function   
 ```java  
-public HierarchyEntryLayout createNewHierarchyEntry(HierarchyNode node) {
-    HierarchyEntryLayout<T> newLayout = new HierarchyEntryLayout<T>(node);
-    return newLayout;
-}
+    public HierarchyEntryLayout createNewHierarchyEntry(HierarchyNode node) {
+        HierarchyEntryLayout<T> newLayout;
+        HierarchyEntryLayoutFactory factory = new HierarchyEntryLayoutFactory<T>();
+        if (node.isRemoveable()) {
+            newLayout = factory.createRemovable(node);
+            newLayout.addListener(DeleteHierarchyObjectRequestedEvent.class, this::fireEvent);
+        } else {
+            newLayout = factory.createStatic(node);
+        }
+        return newLayout;
 ```
 is used as the factory function for the TreeGrid. In the editable version of the Hierarchy the following function in EditableHierachyView.java overrides the former.
 ```java
-@Override
-public HierarchyEntryLayout createNewHierarchyEntry(HierarchyNode node) {
-    HierarchyEntryLayout<T> newLayout;
-    if (node.hasEntry() && node.getEntry().isEditable()) {
-        newLayout = new EditableHierarchyEntryLayout<T>(node);
-        newLayout.addListener(EditorRequestedEvent.class, this::fireEvent);
-        newLayout.addListener(DeleteHierarchyObjectRequestedEvent.class, this::fireEvent);
-    } else {
-        newLayout = new HierarchyEntryLayout<T>(node);
-    }     
-    return newLayout;
-}
+    @Override
+    public HierarchyEntryLayout createNewHierarchyEntry(HierarchyNode node) {
+        HierarchyEntryLayout<T> newLayout;
+        HierarchyEntryLayoutFactory factory = new HierarchyEntryLayoutFactory<T>();
+        if (node.hasEntry() && node.getEntry().isEditable()) {
+            newLayout = factory.createEditable(node);
+            newLayout.addListener(DeleteHierarchyObjectRequestedEvent.class, this::fireEvent);
+            newLayout.addListener(EditorRequestedEvent.class, this::fireEvent);
+        } else if (node.isRemoveable()) {
+            newLayout = factory.createRemovable(node);
+            newLayout.addListener(DeleteHierarchyObjectRequestedEvent.class, this::fireEvent);
+        } else {
+            newLayout = factory.createStatic(node);
+        }
+        return newLayout;
+    }
 ```
 # Design
 ## Gui Component Design
