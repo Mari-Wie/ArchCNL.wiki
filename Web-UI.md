@@ -42,7 +42,6 @@
 * [RuleCreator-GUI](https://github.com/Mari-Wie/ArchCNL/wiki/RuleCreator-GUI)
 * [Mapping Editor](https://github.com/Mari-Wie/ArchCNL/wiki/Mapping-Editor)
 ### View Sub Components
-* [ConceptsAndRelationsView](https://github.com/Mari-Wie/ArchCNL/wiki/ConceptAndRelationView)
 * [HierarchyView](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
 * [HierarchyEntryLayout](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
 * [HierarchyEntryLayoutFactory](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
