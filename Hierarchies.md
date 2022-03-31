@@ -134,7 +134,7 @@ Right now the nodes entry is a reference which can be null in case of a node bei
 * All default Elements can not be deleted
 * Additionally created separator nodes via the Add Button currently can only be deleted when they have no children
 * Default Elements can not be Edited
-* Collapsed and Expanded status of elements is [saved](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#use-of-vaadin-components) and reinstated on refresh
+* Collapsed and Expanded status of elements is [saved](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#use-of-vaadin-components-and-features) and reinstated on refresh
 ## Planned Features
 * Save and load of hierarchies into the project files
 * Undo-Redo for deletions and moves
