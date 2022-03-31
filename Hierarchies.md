@@ -66,6 +66,11 @@ public HierarchyEntryLayout createNewHierarchyEntry(HierarchyNode node) {
 ```
 # Design
 ## Gui Component Design
+The HierarchyView is build out of 3 members:  the TreeGrid, a list of roots and a member for registering a dragged object.
+HierarchyViews extend [RulesOrMappingEditorView](https://github.com/Mari-Wie/ArchCNL/wiki/RulesOrMappingEditorView) to have a common "New <Concept|Relation> button. The View is Templated to allow Concepts and Relations to use the same mechanics.
+The OutputView uses a plain HierarchyView where the Input needs additional features for adding and editing Concepts and Relations.
+This is realized through the Class EditableHierarchyView which extends the HierarchyView by overriding the function seen in
+
 
 ## Hierarchy Domain Design
 
