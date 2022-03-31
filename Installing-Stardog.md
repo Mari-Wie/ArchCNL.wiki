@@ -28,4 +28,4 @@ If you need more information, view the [Stardog documentation](https://docs.star
 
 ## Stardog Studio
 
-Stardog Studio allows to explore the Stardog database and to execute SPARQL queries (example queries are provided in the repository). It is browser-based. Its usage is documented [here](https://docs.stardog.com/studio/browser-based-studio). 
+Stardog Studio allows to explore the Stardog database and to execute SPARQL queries (example queries are provided in the repository). It is browser-based. Its usage is documented [here](https://docs.stardog.com/stardog-applications/studio/). 
