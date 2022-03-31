@@ -31,8 +31,8 @@
 * [Relation](https://github.com/Mari-Wie/ArchCNL/wiki/Concept-and-Relations)
 * [HierarchyNode](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#hierarchy-domain-design)
 * [HierarchyManager](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies/#hierarchy-domain-design)
-* [ConceptManager](https://github.com/Mari-Wie/ArchCNL/wiki/Domain-Managers#conceptmanager)
-* [RelationManager](https://github.com/Mari-Wie/ArchCNL/wiki/Domain-Managers#relationmanager)
+* [ConceptManager](https://github.com/Mari-Wie/ArchCNL/wiki/Concept-and-Relations#managers)
+* [RelationManager](https://github.com/Mari-Wie/ArchCNL/wiki/Concept-and-Relations#managers)
 * [Type-Tracker](https://github.com/Mari-Wie/ArchCNL/wiki/The-Type-Tracker:-Checking-of-Mapping-and-Query-Syntax)
 ## GUI
 ### Events
