@@ -45,4 +45,5 @@
 * [HierarchyEntryLayout](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
 * [HierarchyEntryLayoutFactory](https://github.com/Mari-Wie/ArchCNL/wiki/Hierarchies)
 * [ConceptAndRelationView](https://github.com/Mari-Wie/ArchCNL/wiki/ConceptAndRelationView)
+* [RulesOrMappingEditorView](https://github.com/Mari-Wie/ArchCNL/wiki/RulesOrMappingEditorView)
 
