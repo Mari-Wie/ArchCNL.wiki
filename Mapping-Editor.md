@@ -11,14 +11,16 @@ This way the editor enforces conformance to the Apache Jena syntax of mappings. 
 * [MappingEditorPresenter](https://github.com/Mari-Wie/ArchCNL/blob/master/web-ui/src/main/java/org/archcnl/ui/inputview/rulesormappingeditorview/mappingeditor/MappingEditorPresenter.java)
 * [MappingEditorView](https://github.com/Mari-Wie/ArchCNL/blob/master/web-ui/src/main/java/org/archcnl/ui/inputview/rulesormappingeditorview/mappingeditor/MappingEditorView.java)
 
+# Concept and Editor View
+These extensions of the [MappingEditor] classes define how the specific editors are constructed and how to verify and get the results.
 
-# Concept Editor
+## Concept Editor
 * [ConceptEditorPresenter](https://github.com/Mari-Wie/ArchCNL/blob/master/web-ui/src/main/java/org/archcnl/ui/inputview/rulesormappingeditorview/mappingeditor/concepteditor/ConceptEditorPresenter.java)
 * [ConceptEditorView](https://github.com/Mari-Wie/ArchCNL/blob/master/web-ui/src/main/java/org/archcnl/ui/inputview/rulesormappingeditorview/mappingeditor/concepteditor/ConceptEditorView.java)
 ![image](https://user-images.githubusercontent.com/4548437/161052439-418de62a-57fe-43fd-8455-6cdf3087b2dc.png)
 
 
-# Relation Editor
+## Relation Editor
 * [RelationEditorPresenter](https://github.com/Mari-Wie/ArchCNL/blob/master/web-ui/src/main/java/org/archcnl/ui/inputview/rulesormappingeditorview/mappingeditor/relationeditor/RelationEditorPresenter.java)
 * [RelationEditorView](https://github.com/Mari-Wie/ArchCNL/blob/master/web-ui/src/main/java/org/archcnl/ui/inputview/rulesormappingeditorview/mappingeditor/relationeditor/RelationEditorView.java)
 ![image](https://user-images.githubusercontent.com/4548437/161052451-cffe0183-fdac-4969-ab85-4ae22b8a7257.png)
