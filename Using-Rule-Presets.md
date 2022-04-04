@@ -35,7 +35,7 @@ In the following the options that can be entered by a user are described per arc
 ![image](https://user-images.githubusercontent.com/27962057/161598717-ef69fccb-cf0b-4093-b1c9-930d6a6e1d59.png)
 
 
-These to fields are used in order to define the microservices for your microservice application. 
+These to fields are used in order to define the microservices for your microservice application. **After entering both, please make sure to add the microservice-information to the list by clicking the +-Button on the right.**
 
 * Microservice Name: The name of your microservice
 * Microservice Main Class Ending: The ending of the class name that is the main class for that microservice. In Java and Kotlin Applications, which can currently be checked with ArchCNL, this is the class that contains the main-method of the microservice.
