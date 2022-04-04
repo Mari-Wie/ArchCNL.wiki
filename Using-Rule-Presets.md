@@ -47,7 +47,12 @@ These fields are used to make sure that every microservice manages it's own data
 * DB-Access Mechanism Ending: For each DB-Access Mechanism the user needs to enter the ending of the classes that represent such a mechanism. For spring data repositories this could for example be _Repository_.
 
 
+![image](https://user-images.githubusercontent.com/27962057/161600792-e0e4df3f-2ab0-4f91-8375-2903c25bec03.png)
 
+In order to make sure that every microservice has an API which it can be accessed through, the user needs to define the API-Mechanism that are used within the application. Therefore the following textfields need to be filled out:
+
+* API-Mechanism Name: The name of the API-Mechanism. This can for example be a Rest Controller.
+* API-Mechanism Name Ending: The ending of each class, that represents such an API-Mechanism. In case of a rest controller this could for example be _conroller_, if every rest controller class within the application ends with that string.
 
 
 
