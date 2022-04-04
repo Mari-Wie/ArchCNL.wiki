@@ -32,12 +32,21 @@ In the following the options that can be entered by a user are described per arc
 
 ### Microservice Architecture
 
-* _Microservice Name_ and _Microservice Main Class Name Ending_
+![image](https://user-images.githubusercontent.com/27962057/161598717-ef69fccb-cf0b-4093-b1c9-930d6a6e1d59.png)
+
 
 These to fields are used in order to define the microservices for your microservice application. 
 
-Microservice Name: The name of your microservice <br>
-Microservice Main Class Name Ending: The ending of the class name that is the main class for that microservice. In Java and Kotlin Applications, which can currently be checked with ArchCNL, this is the class that contains the main-method of the microservice.
+* Microservice Name: The name of your microservice
+* Microservice Main Class Ending: The ending of the class name that is the main class for that microservice. In Java and Kotlin Applications, which can currently be checked with ArchCNL, this is the class that contains the main-method of the microservice.
+
+![image](https://user-images.githubusercontent.com/27962057/161599683-8c0d8063-a5e0-45f1-b0bf-5dbd8023d802.png)
+
+These fields are used to make sure that every microservice manages it's own data (decentralized persistence).
+
+* DB-Access Mechanism: The name of the mechanism that is used within your microservices to manage the communication with any kind of database. This can for example be a spring data repository or a DAO. In general any class that manages the access to any database should be listed here.
+* DB-Access Mechanism Ending: For each DB-Access Mechanism the user needs to enter the ending of the classes that represent such a mechanism. For spring data repositories this could for example be _Repository_.
+
 
 
 
