@@ -8,6 +8,7 @@
 - [Code Model Ontology](https://github.com/Mari-Wie/ArchCNL/wiki/Code-Model-Ontology)
 - [Exploring the Ontology](https://github.com/Mari-Wie/ArchCNL/wiki/Exploring-the-Ontology)
 - [Run in Docker](https://github.com/Mari-Wie/ArchCNL/wiki/Run-Docker)
+- [Using Rule Presets](https://github.com/Mari-Wie/ArchCNL/wiki/Using-Rule-Presets)
 
 [Developer Guide](https://github.com/Mari-Wie/ArchCNL/wiki/Developer-Guide)
 - [Building ArchCNL](https://github.com/Mari-Wie/ArchCNL/wiki/Building-ArchCNL)
