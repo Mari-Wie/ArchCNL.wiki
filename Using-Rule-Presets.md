@@ -36,23 +36,37 @@ In the following the options that can be entered by a user are described per arc
 
 These to fields are used in order to define the microservices for your microservice application. **After entering both, please make sure to add the microservice-information to the list by clicking the +-Button on the right.**
 
-* Microservice Name: The name of your microservice
-* Microservice Main Class Ending: The ending of the class name that is the main class for that microservice. In Java and Kotlin Applications, which can currently be checked with ArchCNL, this is the class that contains the main-method of the microservice.
+* **Microservice Name**: The name of your microservice
+* **Microservice Main Class Ending**: The ending of the class name that is the main class for that microservice. In Java and Kotlin Applications, which can currently be checked with ArchCNL, this is the class that contains the main-method of the microservice.
 
 ![image](https://user-images.githubusercontent.com/27962057/161600716-49180232-0c86-4432-ba47-bc3fb5b0c38a.png)
 
 These fields are used to make sure that every microservice manages it's own data (decentralized persistence).
 
-* DB-Access Mechanism: The name of the mechanism that is used within your microservices to manage the communication with any kind of database. This can for example be a spring data repository or a DAO. In general any class that manages the access to any database should be listed here.
-* DB-Access Mechanism Ending: For each DB-Access Mechanism the user needs to enter the ending of the classes that represent such a mechanism. For spring data repositories this could for example be _Repository_.
+* **DB-Access Mechanism**: The name of the mechanism that is used within your microservices to manage the communication with any kind of database. This can for example be a spring data repository or a DAO. In general any class that manages the access to any database should be listed here.
+* **DB-Access Mechanism Ending**: For each DB-Access Mechanism the user needs to enter the ending of the classes that represent such a mechanism. For spring data repositories this could for example be _Repository_.
 
 
 ![image](https://user-images.githubusercontent.com/27962057/161600792-e0e4df3f-2ab0-4f91-8375-2903c25bec03.png)
 
 In order to make sure that every microservice has an API which it can be accessed through, the user needs to define the API-Mechanism that are used within the application. Therefore the following textfields need to be filled out:
 
-* API-Mechanism Name: The name of the API-Mechanism. This can for example be a Rest Controller.
-* API-Mechanism Name Ending: The ending of each class, that represents such an API-Mechanism. In case of a rest controller this could for example be _conroller_, if every rest controller class within the application ends with that string.
+* **API-Mechanism Name**: The name of the API-Mechanism. This can for example be a Rest Controller.
+* **API-Mechanism Name Ending**: The ending of each class, that represents such an API-Mechanism. In case of a rest controller this could for example be _conroller_, if every rest controller class within the application ends with that string.
+
+![image](https://user-images.githubusercontent.com/27962057/161603610-763728c8-ee94-4721-8c31-4c7a5fa43b0a.png)
+
+Additionally the following information need to entered by the user:
+
+* API Gateway Package: The name of the package that includes the class(es) that are used for the API-Gateway of the microservice-application.
+* MS-App Package Structure: The first two levels of the package structure of the microservice-application. Usually this is something like _com.example_ or similar.
+* Service Registry Class Name: The Name of the class that represents your service registry within the application.
+* Service Registry Import Class Name: When a microservice registers at the service registry it is assumed that this actions requires some sort of method call from a certain class. This class would therefore be imported by each microservice that registers at the service registry in order to call it's methods. The name of the imported class needs to entered here.
+* Circuit Breaker Import Name: The name of the class that is imported by a microservice in order to use a circuit breaker.
+
+## Step 4: Create Rules & Mappings
+
+Once all the needed information is entered by the user the customized architecture rules and mappings can be created. This can be achieved by clicking the "Create Rules & Mappings" Button at the bottom of the dialog. Afterwards the Rules will be presented on the main-page of ArchCNLs UI. From here, the architecture conformance checking process can be processed. Also it is possible to look at the created concepts & relations and edit them, if needed.
 
 
 
