@@ -1,0 +1,24 @@
+This section describes the most important technical details of creating architecture rules and options from presets. The process on how to use this feature is described [here](https://github.com/Mari-Wie/ArchCNL/wiki/Using-Rule-Presets). You should be familiar with the process in order to understand the following description of the more technical details. Within this wiki-page the steps from the process will be referred
+
+As the UI of ArchCNL is build using the Model View Presenter Pattern, this is also used within the process of using presets. Therefore the implementation consists of three main components: 
+
+* Model-Classes: All Model Classes that are used within the process of using presets are stored [here](https://github.com/Mari-Wie/ArchCNL/tree/master/web-ui/src/main/java/org/archcnl/domain/input/model/presets).
+* [PresetsDialogView](https://github.com/Mari-Wie/ArchCNL/blob/master/web-ui/src/main/java/org/archcnl/ui/inputview/presets/PresetsDialogView.java): Within the process, the view is a [dialog](https://vaadin.com/docs/v14/ds/components/dialog) using three [tabs](https://vaadin.com/docs/v14/ds/components/tabs). The view is firing events that are handled by the presenter.
+* The [PresetsDialogPresenter](https://github.com/Mari-Wie/ArchCNL/blob/master/web-ui/src/main/java/org/archcnl/ui/inputview/presets/PresetsDialogPresenter.java): This presenter is used for handling most of the events that are fired from the PresetsDialogView, which will be described throughout this page.
+
+Within the process of importing architecture rules and mappings from presets, there are 4 events that are fired from the View and handled by presenters. These events will be described in the following.
+
+# ArchitecturalStyleSelectedEvent
+
+This event is fired whenever the user clicks on a specific architecture style in order to know about the currently selected style at all times.
+
+It is fired from the [ArchitectureStyleSelection](https://github.com/Mari-Wie/ArchCNL/blob/master/web-ui/src/main/java/org/archcnl/ui/inputview/presets/ArchitectureStyleSelection.java) UI-Component. 
+
+# RuleSelectionTabRequestedEvent
+
+When the user clicks the "next" button after selecting the architectural style, this event is fired from [here](https://github.com/Mari-Wie/ArchCNL/blob/097fd0e05f60b6ddc078c9bf7cbe2b9747d963a2/web-ui/src/main/java/org/archcnl/ui/inputview/presets/PresetsDialogView.java#L64).
+
+Once handled, this will open up a [ArchitectureRuleSelection](https://github.com/Mari-Wie/ArchCNL/blob/097fd0e05f60b6ddc078c9bf7cbe2b9747d963a2/web-ui/src/main/java/org/archcnl/ui/inputview/presets/ArchitectureRuleSelection.java) Component on a dedicated tab.
+
+As it can be seen in the constructor of the ArchitectureRuleSelection this class takes an [ArchitecturalStyleConfig](https://github.com/Mari-Wie/ArchCNL/blob/097fd0e05f60b6ddc078c9bf7cbe2b9747d963a2/web-ui/src/main/java/org/archcnl/domain/input/model/presets/ArchitecturalStyleConfig.java) as a [parameter to the constructor](https://github.com/Mari-Wie/ArchCNL/blob/097fd0e05f60b6ddc078c9bf7cbe2b9747d963a2/web-ui/src/main/java/org/archcnl/ui/inputview/presets/ArchitectureRuleSelection.java#L32-L35).
+
