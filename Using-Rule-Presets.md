@@ -36,7 +36,7 @@ In the following the options that can be entered by a user are described per arc
 
 These to fields are used in order to define the microservices for your microservice application. 
 
-Microservice Name: The name of your microservice
+Microservice Name: The name of your microservice <br>
 Microservice Main Class Name Ending: The ending of the class name that is the main class for that microservice. In Java and Kotlin Applications, which can currently be checked with ArchCNL, this is the class that contains the main-method of the microservice.
 
 
