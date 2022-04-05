@@ -24,3 +24,16 @@ Once handled, this will open up a [ArchitectureRuleSelection](https://github.com
 
 As it can be seen in the constructor of the ArchitectureRuleSelection this class takes an [ArchitecturalStyleConfig](https://github.com/Mari-Wie/ArchCNL/blob/097fd0e05f60b6ddc078c9bf7cbe2b9747d963a2/web-ui/src/main/java/org/archcnl/domain/input/model/presets/ArchitecturalStyleConfig.java) as a [parameter to the constructor](https://github.com/Mari-Wie/ArchCNL/blob/097fd0e05f60b6ddc078c9bf7cbe2b9747d963a2/web-ui/src/main/java/org/archcnl/ui/inputview/presets/ArchitectureRuleSelection.java#L32-L35).
 
+The ArchitecturalStyleConfig defines the following information:
+
+1. the defined architecture rules for the architectural style.
+2. the variable parts of the architecture style (the parts of the rules and mappings that need to be customized to check the conformance of a specific application).
+3. which variable parts are used within which architecture rules.
+
+These information are defined in a json-file and are then processed into java objects. This is done [here](https://github.com/Mari-Wie/ArchCNL/blob/master/web-ui/src/main/java/org/archcnl/domain/input/model/presets/ArchitecturalStyleConfigManager.java).
+
+When the "architecture rules" tab is opened ArchCNL will read the defined rules from this configuration and display them in the UI.
+
+# ArchitectureRulesSelectedEvent
+
+This event is fired from [here](https://github.com/Mari-Wie/ArchCNL/blob/097fd0e05f60b6ddc078c9bf7cbe2b9747d963a2/web-ui/src/main/java/org/archcnl/ui/inputview/presets/PresetsDialogView.java#L70) after the user has selected the architecture rules that should be applied.
