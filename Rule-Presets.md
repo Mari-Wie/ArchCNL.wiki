@@ -37,3 +37,17 @@ When the "architecture rules" tab is opened ArchCNL will read the defined rules 
 # ArchitectureRulesSelectedEvent
 
 This event is fired from [here](https://github.com/Mari-Wie/ArchCNL/blob/097fd0e05f60b6ddc078c9bf7cbe2b9747d963a2/web-ui/src/main/java/org/archcnl/ui/inputview/presets/PresetsDialogView.java#L70) after the user has selected the architecture rules that should be applied.
+
+Based on the selected rules, only the relevant input-options (textfields, grids etc) will be rendered within the dialog. That way the user will not be confused with input options that are not relevant based on the architecture rules that have been selected.
+
+# ValidateArchitecturalStyleFormEvent
+
+This event is also fired from the PresetsDialogView after confirming the inputs that have been entered on the architecture information tab of the dialog. It will validate the inputs made by the user or raise a notification on the ui in case not all inputs have been entered. The method behind can be found [here](https://github.com/Mari-Wie/ArchCNL/blob/097fd0e05f60b6ddc078c9bf7cbe2b9747d963a2/web-ui/src/main/java/org/archcnl/ui/inputview/presets/ArchitecturalStyleForm.java#L170). 
+
+In case the form is valid the Presenter will create the Rules, Concepts and Relations for the architectural style selected at the beginning. How this is done for the microservice architecture can be seen by following the method calls from [here](https://github.com/Mari-Wie/ArchCNL/blob/097fd0e05f60b6ddc078c9bf7cbe2b9747d963a2/web-ui/src/main/java/org/archcnl/ui/inputview/presets/PresetsDialogPresenter.java#L199)
+
+# UpdateRulesConceptsAndRelationsRequestedEvent
+
+The last event that is fired from the UI updated the main view of archcnl because this view holds the ui components for the rules, concepts and relations. Therefore the [MainPresenter](https://github.com/Mari-Wie/ArchCNL/blob/097fd0e05f60b6ddc078c9bf7cbe2b9747d963a2/web-ui/src/main/java/org/archcnl/ui/MainPresenter.java) will handle this event. The method handling the event can be found [here](https://github.com/Mari-Wie/ArchCNL/blob/097fd0e05f60b6ddc078c9bf7cbe2b9747d963a2/web-ui/src/main/java/org/archcnl/ui/MainPresenter.java#L216).
+
+After this event has been handled, the custom concepts and relations will be visible in the ui. Also the rules that have been selected will be shown.
