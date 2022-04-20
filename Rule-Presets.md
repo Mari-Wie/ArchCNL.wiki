@@ -1,5 +1,3 @@
-**Please note: This page is still work in progress.**
-
 This section describes the most important technical details of creating architecture rules and options from presets. The process on how to use this feature is described [here](https://github.com/Mari-Wie/ArchCNL/wiki/Using-Rule-Presets). You should be familiar with the process in order to understand the following description of the more technical details. Within this wiki-page the steps from the process will be referred
 
 As the UI of ArchCNL is build using the Model View Presenter Pattern, this is also used within the process of using presets. Therefore the implementation consists of three main components: 
