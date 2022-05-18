@@ -17,7 +17,7 @@ They should be visible as separate projects in the `Package Explorer` view. If t
 
 6. ArchCNL uses Maven for dependency management and build configuration. 
 Make sure to have an active internet connection as Maven will download the dependencies automatically.
-* You can build ArchCNL by executing `mvn clean install` in a terminal from the project's root directory (you must install Maven for this approach)
+* You can build ArchCNL by executing `mvn clean install` in a terminal from the project's root directory (you must install Maven for this approach) (see Troubleshooting!)
 * Or you can build ArchCNL by right-clicking on the `archcnl` project in the Eclipse `Project Explorer`, then selecting `Run As...->Maven build...`, and typing `clean package` into the `Goals` field. This does not require that Maven is installed locally as recent Eclipse versions come with Maven out of the box. 
 
 
@@ -37,7 +37,10 @@ Another way is to execute the [integration tests](https://github.com/Mari-Wie/Ar
 ## Troubleshooting
 
 - `UnboundClasspathContainer` is thrown: Change the JRE to Java SE 1.8 (as of 2020-11-30) in the Eclipse `Build path->Libraries` dialogue. 
-- '
-[ERROR] Failed to execute goal com.diffplug.spotless:spotless-maven-plugin:2.9.0:check (default) on project archcnl: The following files had format violations:
+- If you get the following error when running `mvn clean install`:  `[ERROR] Failed to execute goal com.diffplug.spotless:spotless-maven-plugin:2.9.0:check (default) on project archcnl: The following files had format violations:
 [ERROR]     CONTRIBUTING.md
-... '
+...
+...
+` 
+Then run `mvn spotless:apply` before running `mvn clean install`.
+
