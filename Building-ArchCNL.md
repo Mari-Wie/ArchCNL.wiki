@@ -37,3 +37,7 @@ Another way is to execute the [integration tests](https://github.com/Mari-Wie/Ar
 ## Troubleshooting
 
 - `UnboundClasspathContainer` is thrown: Change the JRE to Java SE 1.8 (as of 2020-11-30) in the Eclipse `Build path->Libraries` dialogue. 
+- '
+[ERROR] Failed to execute goal com.diffplug.spotless:spotless-maven-plugin:2.9.0:check (default) on project archcnl: The following files had format violations:
+[ERROR]     CONTRIBUTING.md
+... '
