@@ -31,11 +31,11 @@ Make sure that your system satisfies the following requirements:
 
 - at least JRE 1.8 must be installed
 - a Stardog database instance must be available (see [here](https://github.com/Mari-Wie/ArchCNL/wiki/Installing-Stardog) for how to obtain one)
-- ArchCNL must be present as a JAR file in folder \toolchain\target (follow [these](https://github.com/Mari-Wie/ArchCNL/wiki/Building-ArchCNL) instructions for building one from source)
+- ArchCNL must be present as a JAR file in folder `\toolchain\target` (follow [these](https://github.com/Mari-Wie/ArchCNL/wiki/Building-ArchCNL) instructions for building one from source)
 
 ## Start the ArchCNL GUI
 
-1. Switch to folder \web-ui 
+1. Switch to folder `\web-ui`
 2. Execute `mvn jetty:run -P develop` 
    => Use Git Bash, if Win Cmd does not end (dead loop). The warnings may create an overflow in the console.
 3. Start a web browser and call localhost:8080 
