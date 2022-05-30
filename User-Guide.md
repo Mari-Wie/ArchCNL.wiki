@@ -11,10 +11,10 @@ Once these rules have been specified, ArchCNL can be used to validate them. It s
 - [Start the ArchCNL GUI](#start-the-archcnl-gui)
 - [Use Rule Pre-Sets](#use-rule-presets)
 - [Execute ArchCNL via command line](#execute-ArchCNL-via-command-line)
-- [Testing your Installation](#Testing-your-Installation)
 - [Command-Line Arguments](#Command-Line-Arguments)
-- [Writing Architectural Rules](#Writing-Architectural-Rules)
-- [Retrieving Results](#Retrieving-Results)
+- [Testing your Installation](#Testing-your-Installation)
+- [Writing Architectural Rules in an adoc file](#Writing-Architectural-Rules-in-an-adoc-file)
+- [Retrieving Results manually from the Stardog DB](#Retrieving-Results-manually-from-the-Stardog-DB)
 - [Troubleshooting](#Troubleshooting)
 
 ## Overview
@@ -57,16 +57,6 @@ To use presets follow [[these instructions|Using-Rule-Presets]] after [starting 
    - `<options>` are zero or more of the available arguments, see below.
 3. ArchCNL stores any identified architecture violations in the Stardog database. For instance, Stardog Studio can be used to query them. Some example queries (written in SPARQL) are contained in the directory `SPARQL-Queries` of this repository.
 
-## Testing your Installation
-
-An example project is provided [here](https://github.com/Mari-Wie/OnionArchitectureDemo). After cloning the project, execute ArchCNL:
-
-```bash
-java --add-opens java.base/java.lang=ALL-UNNAMED -jar <name-of-the-jar> <options> <path-to-the-example-project>/src <path-to-the-example-project>/architecture-documentation-onion.adoc
-```
-
-The rule file (`architecture-documentation-onion.adoc`) defines two architecture rules, both are violated by the implementation. ArchCNL should detect both violations. Use Stardog Studio to explore the resulting ontology in the database. Further information on these violations is found there.
-
 ## Command-Line Arguments
 
 **Note:** An up-to-date list and explanation of arguments can be retrieved by executing the ArchCNL JAR file with the `-h` options.
@@ -88,19 +78,29 @@ Usage: ArchCNL CLI [-hvV] [-c=<context>] [-d=<database>] [-p=<password>]
   --parsers                 Specify the enabled parsers (comma-separated list), e.g. java,kotlin
 ```
 
-## Writing Architectural Rules
+## Testing your Installation
+
+An example project is provided [here](https://github.com/Mari-Wie/OnionArchitectureDemo). After cloning the project, execute ArchCNL:
+
+```bash
+java --add-opens java.base/java.lang=ALL-UNNAMED -jar <name-of-the-jar> <options> <path-to-the-example-project>/src <path-to-the-example-project>/architecture-documentation-onion.adoc
+```
+
+The rule file (`architecture-documentation-onion.adoc`) defines two architecture rules, both are violated by the implementation. ArchCNL should detect both violations. Use Stardog Studio to explore the resulting ontology in the database. Further information on these violations is found there.
+
+## Writing Architectural Rules in an adoc file
 
 How the architecture to check can be specified is explained [here](https://github.com/Mari-Wie/ArchCNL/wiki/Writing-Architecture-Rules).
 
-## Retrieving Results
+## Retrieving Results manually from the Stardog DB
 
-ArchCNL stores an unified code and architecture model as well as detected architecture violations in an OWL ontology. This ontology is uploaded to the Stardog database. These results can be queried and/or inspected using either Stardog Studio or other OWL reasoners. More information is provided on [this page](https://github.com/Mari-Wie/ArchCNL/wiki/Conformance-Check-Ontology).
+ArchCNL stores a unified code and architecture model as well as detected architecture violations in an OWL ontology. This ontology is uploaded to the Stardog database. These results can be queried and/or inspected using either Stardog Studio or other OWL reasoners. More information is provided on [this page](https://github.com/Mari-Wie/ArchCNL/wiki/Conformance-Check-Ontology).
 
 ## Troubleshooting
 
 By default, the ArchCNL toolchain displays only limited information on the console. This reduces the "clutter" on the screen.
 
-If you need more information on some error you have encountered, more detailed information can be found in the log files. When you execute the JAR file from some directory, the log files will be placed in a subdirectory `logs` in the same location.
+If you need more information on some errors you have encountered, more detailed information can be found in the log files. When you execute the JAR file from some directory, the log files will be placed in a subdirectory `logs` in the same location.
 
 Alternatively, the verbose flag `-v` can be used to output all logging information to the console
 
