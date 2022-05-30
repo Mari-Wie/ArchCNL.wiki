@@ -9,6 +9,7 @@ Once these rules have been specified, ArchCNL can be used to validate them. It s
 - [Overview](#overview)
 - [System Requirements](#system-requirements)
 - [Use the ArchCNL GUI](#use-the-archcnl-gui)
+- [Use Rule Pre-Sets](#use-rule-pre-sets)
 - [Execute the ArchCNL JAR](#execute-the-archcnl-jar)
 - [Testing your Installation](#Testing-your-Installation)
 - [Command-Line Arguments](#Command-Line-Arguments)
@@ -38,6 +39,9 @@ Make sure that your system satisfies the following requirements:
 2. Execute `mvn jetty:run -P develop` 
 3. Start a web-browser and call localhost:8080 
 4. Use the ArchCnl GUI
+
+## Use Rule Pre-Sets
+To use pre sets of ArchCNL rules for particular architecture pattern or styles, follow these instructions.
 
 ## Execute the ArchCNL JAR
 
