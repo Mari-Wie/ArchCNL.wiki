@@ -31,7 +31,7 @@ Make sure that your system satisfies the following requirements:
 
 - at least JRE 1.8 must be installed
 - a Stardog database instance must be available (see [here](https://github.com/Mari-Wie/ArchCNL/wiki/Installing-Stardog) for how to obtain one)
-- ArchCNL must be present as a JAR file (follow [these](https://github.com/Mari-Wie/ArchCNL/wiki/Building-ArchCNL) instructions for building one from source)
+- ArchCNL must be present as a JAR file in folder \toolchain\target (follow [these](https://github.com/Mari-Wie/ArchCNL/wiki/Building-ArchCNL) instructions for building one from source)
 
 ## Start the ArchCNL GUI
 
