@@ -36,8 +36,8 @@ Make sure that your system satisfies the following requirements:
 ## Start the ArchCNL GUI
 
 1. Switch to folder \web-ui 
-2. Execute `mvn jetty:run -P develop` (==> Use Git Bash, if Win cmd does not end (dead loop). The warnings may create an overflow in the console.)
-3. Start a web browser and call localhost:8080 
+2. Execute `mvn jetty:run -P develop` 
+   => Use Git Bash, if Win Cmd does not end (dead loop). The warnings may create an overflow in the console.)3. Start a web browser and call localhost:8080 
 4. Use the ArchCnl GUI
 
 ## Use Rule Presets
