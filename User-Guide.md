@@ -10,7 +10,7 @@ Once these rules have been specified, ArchCNL can be used to validate them. It s
 - [System Requirements](#system-requirements)
 - [Start the ArchCNL GUI](#start-the-archcnl-gui)
 - [Use Rule Pre-Sets](#use-rule-presets)
-- [Execute the ArchCNL JAR](#execute-the-archcnl-jar)
+- [Execute ArchCNL via command line](#execute-ArchCNL-via-command-line)
 - [Testing your Installation](#Testing-your-Installation)
 - [Command-Line Arguments](#Command-Line-Arguments)
 - [Writing Architectural Rules](#Writing-Architectural-Rules)
@@ -47,7 +47,7 @@ ArchCNL supports the architect by providing predefined rules for specific archit
 Variables, e.g., naming conventions of the particular architecture, are gathered in the Web GUI.
 To use presets follow [[these instructions|Using-Rule-Presets]] after [starting the ArchCNL GUI](#start-the-archcnl-gui).
 
-## Execute the ArchCNL JAR
+## Execute ArchCNL via command line
 
 1. Open a terminal and switch to the directory in which the ArchCNL JAR is stored.
 2. Type `java --add-opens java.base/java.lang=ALL-UNNAMED -jar <name-of-the-jar> <options> <project-path> <rules-file>` where
