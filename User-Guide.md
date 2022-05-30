@@ -7,6 +7,8 @@ Once these rules have been specified, ArchCNL can be used to validate them. It s
 ## Contents of this Page
 
 - [Overview](#overview)
+- [System Requirements](#system-requirements)
+- [Use the ArchCNL GUI](#use-the-archcnl-gui)
 - [Execute the ArchCNL JAR](#execute-the-archcnl-jar)
 - [Testing your Installation](#Testing-your-Installation)
 - [Command-Line Arguments](#Command-Line-Arguments)
@@ -31,6 +33,7 @@ Make sure that your system satisfies the following requirements:
 - ArchCNL must be present as a JAR file (follow [these](https://github.com/Mari-Wie/ArchCNL/wiki/Building-ArchCNL) instructions for building one from source)
 
 ## Use the ArchCNL GUI
+
 1. Switch to folder \web-ui 
 2. Execute `mvn jetty:run -P develop` 
 3. Start a web-browser and call localhost:8080 
@@ -47,6 +50,7 @@ Make sure that your system satisfies the following requirements:
 3. ArchCNL stores any identified architecture violations in the Stardog database. For instance, Stardog Studio can be used to query them. Some example queries (written in SPARQL) are contained in the directory `SPARQL-Queries` of this repository.
 
 ## Testing your Installation
+
 An example project is provided [here](https://github.com/Mari-Wie/OnionArchitectureDemo). After cloning the project, execute ArchCNL:
 
 ```bash
