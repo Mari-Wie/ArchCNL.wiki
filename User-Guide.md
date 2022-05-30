@@ -30,6 +30,12 @@ Make sure that your system satisfies the following requirements:
 - a Stardog database instance must be available (see [here](https://github.com/Mari-Wie/ArchCNL/wiki/Installing-Stardog) for how to obtain one)
 - ArchCNL must be present as a JAR file (follow [these](https://github.com/Mari-Wie/ArchCNL/wiki/Building-ArchCNL) instructions for building one from source)
 
+## Use the ArchCNL GUI
+1. Switch to folder \web-ui 
+2. Execute `mvn jetty:run -P develop` 
+3. Start a web-browser and call localhost:8080 
+4. Use the ArchCnl GUI
+
 ## Execute the ArchCNL JAR
 
 1. Open a terminal and switch to the directory in which the ArchCNL JAR is stored.
@@ -41,7 +47,6 @@ Make sure that your system satisfies the following requirements:
 3. ArchCNL stores any identified architecture violations in the Stardog database. For instance, Stardog Studio can be used to query them. Some example queries (written in SPARQL) are contained in the directory `SPARQL-Queries` of this repository.
 
 ## Testing your Installation
-
 An example project is provided [here](https://github.com/Mari-Wie/OnionArchitectureDemo). After cloning the project, execute ArchCNL:
 
 ```bash
