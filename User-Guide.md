@@ -36,7 +36,7 @@ Make sure that your system satisfies the following requirements:
 ## Start the ArchCNL GUI
 
 1. Switch to folder \web-ui 
-2. Execute `mvn jetty:run -P develop` 
+2. Execute `mvn jetty:run -P develop` (==> Use Git Bash, if Win cmd does not end (dead loop). The warnings may create an overflow in the console.)
 3. Start a web browser and call localhost:8080 
 4. Use the ArchCnl GUI
 
@@ -102,3 +102,4 @@ By default, the ArchCNL toolchain displays only limited information on the conso
 If you need more information on some error you have encountered, more detailed information can be found in the log files. When you execute the JAR file from some directory, the log files will be placed in a subdirectory `logs` in the same location.
 
 Alternatively, the verbose flag `-v` can be used to output all logging information to the console
+
