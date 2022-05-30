@@ -8,8 +8,8 @@ Once these rules have been specified, ArchCNL can be used to validate them. It s
 
 - [Overview](#overview)
 - [System Requirements](#system-requirements)
-- [Use the ArchCNL GUI](#use-the-archcnl-gui)
-- [Use Rule Pre-Sets](#use-rule-pre-sets)
+- [Start the ArchCNL GUI](#start-the-archcnl-gui)
+- [Use Rule Pre-Sets](#use-rule-presets)
 - [Execute the ArchCNL JAR](#execute-the-archcnl-jar)
 - [Testing your Installation](#Testing-your-Installation)
 - [Command-Line Arguments](#Command-Line-Arguments)
@@ -33,15 +33,18 @@ Make sure that your system satisfies the following requirements:
 - a Stardog database instance must be available (see [here](https://github.com/Mari-Wie/ArchCNL/wiki/Installing-Stardog) for how to obtain one)
 - ArchCNL must be present as a JAR file (follow [these](https://github.com/Mari-Wie/ArchCNL/wiki/Building-ArchCNL) instructions for building one from source)
 
-## Use the ArchCNL GUI
+## Start the ArchCNL GUI
 
 1. Switch to folder \web-ui 
 2. Execute `mvn jetty:run -P develop` 
-3. Start a web-browser and call localhost:8080 
+3. Start a web browser and call localhost:8080 
 4. Use the ArchCnl GUI
 
-## Use Rule Pre-Sets
-To use pre sets of ArchCNL rules for particular architecture pattern or styles, follow these instructions.
+## Use Rule Presets
+
+ArchCNL supports the architect by providing predefined rules for specific architecture patterns and styles.
+Variables, e.g., naming conventions of the particular architecture, are gathered in the Web GUI.
+To use presets follow [[these instructions|Using-Rule-Presets]] after [starting the ArchCNL GUI](#start-the-archcnl-gui).
 
 ## Execute the ArchCNL JAR
 
