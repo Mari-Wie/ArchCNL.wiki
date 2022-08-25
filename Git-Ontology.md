@@ -1,0 +1,1 @@
+Building the Git Ontology can be relevant, in case the architect wants to extract historical information from files.
