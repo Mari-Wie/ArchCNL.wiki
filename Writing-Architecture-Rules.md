@@ -30,6 +30,15 @@ The syntax of the CNL is defined [here](https://github.com/Mari-Wie/ArchCNL/wiki
   No LayerTwo can use LayerOne.
   ```
 
+### Rule validity
+The existing rule tag can be extended by a validity to store a validity of rules in the ontology as well.
+Only valid rules would be considered for validation. This can support architecture evolution.
+Following example can be used:
+  ```Text
+  [role="rule", validFrom="2022-08-17", validUntil="2022-09-08"]
+  No LayerTwo can use LayerOne.
+  ```
+
 ## Mapping Rules
 
 The mapping rules are logical predicates. They state under which conditions some code artifact is one of your architectural concepts, and under which conditions some artifacts have some of your relations.
