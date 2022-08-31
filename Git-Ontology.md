@@ -31,5 +31,5 @@ Sample owl code:
         >1</j.1:hasVersionNumber>
       </j.1:Version>
     </j.1:hasVersion>
-  </j.2:SoftwareArtifactFile>```
+  </j.2:SoftwareArtifactFile>
 
