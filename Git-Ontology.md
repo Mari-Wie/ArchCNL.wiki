@@ -9,6 +9,8 @@ The properties and classes are defined in the OWL namespace `http://arch-ont.org
 # Parsers
 
 Apart from the object-oriented programming language parsers, there can be new parses implemented f.e. Git Parsing.
+For Parsing an Git-Ontology, Eclipse jgit is used (https://www.eclipse.org/jgit/). In this extraction, the transformer will create an ontology for: Repository, Branches, Tags, Commits. The search for a git file will be based on the source path, that will be given in the start of the validation. 
+It will search for a ".git" file recursivley. If no file will be found, no git ontology can be used.
 
 In the following, all properties and classes are defined in the OWL namespace `http://arch-ont.org/ontologies/git.owl#` and `http://arch-ont.org/ontologies/history.owl#`.
 
