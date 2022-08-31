@@ -21,7 +21,8 @@ Git Ontology was extended by a lastModifiedOn Property. This property was intend
 ArchCNL".
 Sample owl code:
 
-`<j.2:SoftwareArtifactFile rdf:about="http://arch-ont.org/ontologies/main.owl#SoftwareArtifactFile/C:\Users\Felix\cnlTest\cnlTest\src\cnlTest\Test2Repository.java">
+`
+<j.2:SoftwareArtifactFile rdf:about="http://arch-ont.org/ontologies/main.owl#SoftwareArtifactFile/C:\Users\Felix\cnlTest\cnlTest\src\cnlTest\Test2Repository.java">
     <j.2:hasPath>C:\Users\Felix\cnlTest\cnlTest\src\cnlTest\Test2Repository.java</j.2:hasPath>
     <j.2:containsArtifact rdf:resource="http://arch-ont.org/ontologies/famix.owl#FamixClass/cnlTest.Test2Repository"/>
     <j.1:lastModifiedOn>Fri Jun 24 15:54:59 CEST 2022</j.1:lastModifiedOn>
@@ -31,4 +32,5 @@ Sample owl code:
         >1</j.1:hasVersionNumber>
       </j.1:Version>
     </j.1:hasVersion>
-  </j.2:SoftwareArtifactFile>`
+  </j.2:SoftwareArtifactFile>
+`
