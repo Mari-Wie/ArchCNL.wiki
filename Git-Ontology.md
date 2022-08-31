@@ -14,3 +14,9 @@ In the following, all properties and classes are defined in the OWL namespace `h
 
 ## Git
 ![image](https://user-images.githubusercontent.com/44804265/186596911-ca225cd5-ffee-4c5d-a48d-20dfa814d008.png)
+
+
+## lastModified
+Git Ontology was extended by a lastModifiedOn Property. This property was intended to relate it to the introducted rule validity. Concretely, the part of the code should only be checked/validated, if the rule validity fits into that date. The implementation/configuration of rules + mappings was not successful, but there are maybe other ways of doing it. The results were documented in the master thesis with the title: "Support of architecture evolution through architecture monitoring with
+ArchCNL".
+
