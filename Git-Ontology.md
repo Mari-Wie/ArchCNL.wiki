@@ -20,6 +20,7 @@ In the following, all properties and classes are defined in the OWL namespace `h
 Git Ontology was extended by a lastModifiedOn Property. This property was intended to relate it to the introducted rule validity. Concretely, the part of the code should only be checked/validated, if the rule validity fits into that date. The implementation/configuration of rules + mappings was not successful, but there are maybe other ways of doing it. The results were documented in the master thesis with the title: "Support of architecture evolution through architecture monitoring with
 ArchCNL".
 Sample owl code:
+
 `<j.2:SoftwareArtifactFile rdf:about="http://arch-ont.org/ontologies/main.owl#SoftwareArtifactFile/C:\Users\Felix\cnlTest\cnlTest\src\cnlTest\Test2Repository.java">
     <j.2:hasPath>C:\Users\Felix\cnlTest\cnlTest\src\cnlTest\Test2Repository.java</j.2:hasPath>
     <j.2:containsArtifact rdf:resource="http://arch-ont.org/ontologies/famix.owl#FamixClass/cnlTest.Test2Repository"/>
