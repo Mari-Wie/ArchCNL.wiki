@@ -9,7 +9,7 @@
 - [Exploring the Ontology](https://github.com/Mari-Wie/ArchCNL/wiki/Exploring-the-Ontology)
 - [Run in Docker](https://github.com/Mari-Wie/ArchCNL/wiki/Run-Docker)
 - [Using Rule Presets](https://github.com/Mari-Wie/ArchCNL/wiki/Using-Rule-Presets)
-- [Visualization of rules and mappings](https://github.com/Mari-Wie/ArchCNL/wiki/Visualization---User-Guide)
+- [Visualization of rules and mappings](https://github.com/Mari-Wie/ArchCNL/wiki/Visualization--User-Guide)
 
 [Developer Guide](https://github.com/Mari-Wie/ArchCNL/wiki/Developer-Guide)
 - [Building ArchCNL](https://github.com/Mari-Wie/ArchCNL/wiki/Building-ArchCNL)
