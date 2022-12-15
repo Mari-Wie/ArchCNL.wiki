@@ -32,5 +32,6 @@
 - [WebUI](https://github.com/Mari-Wie/ArchCNL/wiki/Web-UI)
 - [Git, FeatureBranch](https://github.com/Mari-Wie/ArchCNL/wiki/FeatureBranch)
 - [Rule Presets](https://github.com/Mari-Wie/ArchCNL/wiki/Rule-Presets)
+- [Arch2UML](https://github.com/Mari-Wie/ArchCNL/wiki/Visualization-Developer-Guide)
 
 [Scientific Publications](https://github.com/Mari-Wie/ArchCNL/wiki/Scientific-Publications)
