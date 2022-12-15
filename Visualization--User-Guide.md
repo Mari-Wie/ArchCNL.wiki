@@ -80,5 +80,15 @@ In this case, the diagram needs to be read as follows:
 
 ## Limitations
 
+Despite our best efforts, Arch2UML is not yet able to visualize all possible architecture rules. The two images below show a visualization of the rule grammar. A valid architecture rule starts at the top left and ends at the top right. The second image shows the makeup of a relative clause initiated by the _that_ keyword. The red areas mark the parts of the rule grammar that are currently not supported by Arch2UML. Most notably this includes any structures involving the _equal-to_ keyword. Additionally, relative clauses may not include the word _or_ like in "that (use a Controller **or** use a Service)".
+
 ![Rule - Abdeckung](https://user-images.githubusercontent.com/49919484/207842132-795ac948-728c-42a0-b0c7-33d122375457.png)
 ![Statement - Abdeckung](https://user-images.githubusercontent.com/49919484/207842170-512f8341-4bb1-4fc3-a893-2af3cb34d5d6.png)
+
+Additionally, some concepts and relations are also not supported at the moment and thus may not be included in mappings intended for visualization.
+
+* The _LocalVariable_ concept and the related _definesVariable_ relation are not supported as local variables are below the focus of the class diagram
+* _SoftwareArtifact_, _hasPath_, and _containsArtifact_ are not supported as PlantUML can't include artifacts/files in a class diagram
+* _isExternal_, _isLocatedAt_, and _hasSignature_ are not directly representable in the UML and thus not supported
+* Complex regex expressions that go beyond `(?class famix:hasName ?name) regex(?name, '*.Controller')` are not supported as the UML lacks the tools to represent the possible relationships between the involved strings.
+* Only architecture relations with concept variables (like `(?class architecture:use ?class2)`) are supported. This limitation is caused by the inability to represent unbounded strings, boolean, etc. in the UML. This prevents the visualization of architecture relations that for example relate t strings like `(?class architecture:hasManualName 'ManuallyNamedClass')`.
