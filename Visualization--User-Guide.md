@@ -5,6 +5,8 @@ Arch2UML turns rules and mappings into class diagrams in the textual notation of
 
 The visualization employs colors to signal the content of the visualized architecture rule. Orange-red is used to show violations of the underlying architecture rule while royal blue is used to signal conformance.
 
+The developer guide to Arch2UML can be found [here](https://github.com/Mari-Wie/ArchCNL/wiki/Visualization-Developer-Guide).
+
 ## Example
 
 ![Every Aggregate must resideIn a DomainRing](https://user-images.githubusercontent.com/49919484/207832152-afb3bc2e-6325-4d68-aad7-430001f5aaec.png)
