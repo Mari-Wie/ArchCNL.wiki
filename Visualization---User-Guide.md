@@ -27,6 +27,21 @@ resideInMapping: (?class rdf:type famix:FamixClass) (?package rdf:type famix:Nam
 
 ## Usage
 
+### Access the visualization window
+
+Diagrams can be created for architecture rules, concept mappings, and relation mappings. To initiate the visualization process and open the Arch2UML window you have to press an image icon button. The button appears next to rules, custom concepts, and custom relations in the user interface (see red squared in the image below). If the visualization completes successfully, the visualization window shows up. Otherwise, an error message is shown detailing the encountered problem.
+
+![ArchCNL_homepage](https://user-images.githubusercontent.com/49919484/207844329-e4d5f004-d8ea-4c00-8a8a-838b5646b0cb.png)
+
+### How to use the visualization window
+
+The image below shows the visualization window of Arch2UML containing the mapping visualization of _ApplicationService_ given by the mapping `(?class rdf:type famix:FamixClass) (?package rdf:type famix:Namespace) (?package famix:hasName ?name) regex(?name, 'api') (?package famix:namespaceContains ?class) -> (?class rdf:type architecture:ApplicationService)` from the onion example.
+
+![Arch2UML](https://user-images.githubusercontent.com/49919484/207848450-72390162-ee68-4031-b74f-b674c5f080b1.png)
+
+On the top, the generated diagram can be found. It can be exported using the copy image function of your browser or by pressing the `download` link.
+The textual description of the diagram in PlantUML syntax is located below the diagram. It can be copied and modified in a different application to customize the diagram to your needs, correct errors, or manually adjust the layout.
+
 ## How to read the diagrams
 
 ## Limitations
