@@ -62,12 +62,16 @@ The visualization is initialized by calling one of the public methods of the _Pl
 
 ### Translation of architecture rules
 
-!!!The process of turning an architecture rule into a rule mapping is complicated by the fact that the web-ui is currently missing a proper rule model. Once this is added steps 1 and 2 can be replaced.!!!
+> The process of turning an architecture rule into a rule mapping is complicated by the fact that the web-ui is currently missing a proper rule model. Once this is added steps 1 and 2 can be replaced.
 
 1. **Identify rule type** The _RuleParser_ identifies the rule type of the given CNL-string by looking for a rule-type-specific regex match.
 2. **Parse CNL-string** The rule is parsed and stored in lists of triplets for the subject and object or a _RulePredicate_ for the predicate of the rule. This requires a rather complicated algorithm as it must be capable of dealing with the recursive nature of the rule grammar. The _RuleParser_ provides default methods for parsing the common rule building blocks. However, rules might employ a slightly different process depending on their specific makeup. Each rule type has its own _RuleParser_  for this purpose. The conditional rule parser for example needs to take care of the second predicate and ensure that the first and second objects are equal.
 3. **Create visualization variants** Each _RuleParser_ provides a factory method to create an instance of the corresponding _RuleVisualizer_. Rule subject, object, and predicate are then assembled in a way that communicates the meaning of the rule type. This includes creating possibly incomplete copies of them and coloring different parts. For this, the flexible _RuleVariant_ class is used.
 4. **Aggregate rule mapping** Finally, the rule variants are transformed into lists of triplets that are in return combined into the rule mapping. The rule mapping then runs through the same steps as a normal mapping on its way to becoming a UML diagram.
 
-## Adding concepts and relations to the ontology
+## Adding support for new concepts and relations
 
+This section describes how additional concepts and relations can be added to the visualization. This is necessary when the famix ontology receives additional members. In order to support their visualization two steps are necessary:
+
+1. Add the concept or the relation to the list of supported elements, properties, or connections. For concepts, this is done in the _ConceptMapper_. Relations that describe properties must be added to the _ElementProperty_ enum, while all other relations need to be added to the _ElementConnection_ enum.
+2. The UML representation of the concept or relation must be added. For concepts, a class inheriting from _PlantUmlElement_ must be created. This class must then be linked to the concept in the _ConceptMapper_. Similarly, a sub-class of _PlantUmlConnection_ must be linked to every connection relation in _ElementConnection_. Sometimes this might require introducing a new sub-class although often existing connection types can be reused. Properties are handled somewhat differently. An entry accepting the property must be added to every _PlantUmlElement_ that supports the new property relation. In the same place it must also be specified how the new property is integrated into the textual representation of the element.
